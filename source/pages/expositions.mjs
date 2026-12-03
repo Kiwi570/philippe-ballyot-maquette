@@ -17,7 +17,7 @@ export default (c) => {
       <p class="expo-tete-actions" data-anime>${c.lien('contact', { params: 'sujet=exposition', classe: 'bouton', texte: c.t('expos.prevenir'), attrs: 'data-action-principale' })}<span class="expo-prochaine" data-info-cle>${c.t('expos.prochaine')}</span></p>
     </div>
     <div class="expo-date" data-iris-centre>
-      <p class="expo-date-annee" aria-hidden="true">2026</p>
+      <p class="expo-date-annee" aria-hidden="true" data-effet="annee">2026</p>
       <div class="expo-date-fiche" data-anime>
         <p class="expo-date-statut"><span class="pastille">${c.t('expos.terminee')}</span></p>
         <p class="expo-date-jours">${c.t('expos.derniereDates')}</p>

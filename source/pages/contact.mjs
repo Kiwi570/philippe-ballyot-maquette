@@ -41,6 +41,10 @@ export default (c) => {
     <p class="mention-donnees">${c.t('contact.formulaire.donnees')}</p>
     <button type="submit" class="bouton">${c.t('contact.formulaire.envoyer')}</button>
     <p data-message-envoi role="status" tabindex="-1" hidden></p>
+    <div class="bateau-eau" data-effet="bateau" aria-hidden="true">
+      <svg class="bateau" viewBox="0 0 80 48" focusable="false"><path d="M6 30 L74 30 L60 44 L20 44 Z" fill="#f7f4ee" stroke="#16344a" stroke-width="2"/><path d="M40 4 L40 30 M40 4 L60 28 L40 28 M40 8 L24 28 L40 28" fill="#ffffff" stroke="#16344a" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="vaguelettes" viewBox="0 0 400 20" preserveAspectRatio="none" focusable="false"><path d="M0 10 Q 25 2 50 10 T 100 10 T 150 10 T 200 10 T 250 10 T 300 10 T 350 10 T 400 10 L 400 20 L 0 20 Z"/></svg>
+    </div>
   </form>
   <aside class="rencontre">
     <h2 data-anime="lignes">${c.t('contact.rencontre.titre')}</h2>

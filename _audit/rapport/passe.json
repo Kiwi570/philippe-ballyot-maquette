@@ -1,15 +1,16 @@
 {
- "id": "20261203-164332-standard-cible-partiel",
- "date": "2026-12-03T16:46:01.445Z",
+ "id": "20261203-172744-standard-partiel",
+ "date": "2026-12-03T17:33:35.236Z",
  "niveau": "standard",
- "pages": "/,/aquarelles",
+ "pages": "toutes",
  "etapes": [
   "fichiers",
+  "mesures",
   "parcours"
  ],
- "version": "3",
+ "version": "4",
  "echecs": 0,
- "aRegarder": 5,
+ "aRegarder": 11,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

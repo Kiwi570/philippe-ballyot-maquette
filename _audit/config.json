@@ -1,5 +1,20 @@
 {
   "siteActuel": "ballyot.wixsite.com",
-  "pagesTypes": ["/", "/aquarelles", "/expositions", "/l-artiste", "/contact"],
-  "effets": ["maree", "lavis", "signature"]
+  "pagesTypes": [
+    "/",
+    "/aquarelles",
+    "/expositions",
+    "/l-artiste",
+    "/contact"
+  ],
+  "effets": [
+    "maree",
+    "lavis",
+    "signature",
+    "distribution",
+    "fil-a-linge",
+    "annee",
+    "dechirure",
+    "bateau"
+  ]
 }

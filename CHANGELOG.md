@@ -1,5 +1,14 @@
 # Journal des versions
 
+## v4 · 3 décembre 2026
+
+Une petite animation tirée du contenu dans chaque section (retour de l'utilisateur : moins d'effets qu'avec la skill précédente).
+- Accueil : un trait de pinceau souligne la citation ; les cinq salles sont distribuées sur la table comme des feuilles ; le chiffre 18 compte ; les affiches de Barbâtre sont épinglées sur un fil à linge et se balancent, puis se calment (et au survol).
+- Aquarelles : la feuille de papier de l'ouverture se dévoile comme déchirée.
+- Expositions : l'année géante défile de 2008 à 2026 à l'ouverture ; les affiches de la frise se balancent au survol.
+- L'artiste : chaque lieu a son icône qui se dessine (chevalet, soleil, arbre, balise).
+- Contact : à l'envoi simulé, un bateau en papier traverse une bande d'eau sous le formulaire.
+
 ## v3 · 3 décembre 2026
 
 Accueil, scène « Marée basse » refaite (retour sur la v2 : pas assez fluide ni ludique).

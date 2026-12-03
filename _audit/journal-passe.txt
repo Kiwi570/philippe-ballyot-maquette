@@ -1,15 +1,22 @@
 … fichiers
   fait en 0 s
+… mesures
+  20/66
+  40/66
+  64/66
+  fait en 96 s
+… mesures:balayage
+  fait en 30 s
 … parcours:intro
-  fait en 28 s
+  fait en 58 s
 … parcours:menu
   fait en 4 s
 … parcours:liens
-  fait en 98 s
+  fait en 122 s
 … parcours:hauteur
-  fait en 17 s
+  fait en 39 s
 … parcours:projet
   fait en 0 s
 
-Échecs : 0 · À regarder : 5 · Non lancé : 0
-Rapport : /home/claude/philippe-ballyot-maquette/_audit/rapport/rapport.md (passe 20261203-164332-standard-cible-partiel)
+Échecs : 0 · À regarder : 11 · Non lancé : 0
+Rapport : /home/claude/philippe-ballyot-maquette/_audit/rapport/rapport.md (passe 20261203-172744-standard-partiel)

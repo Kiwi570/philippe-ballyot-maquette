@@ -8,7 +8,7 @@ export default (c) => {
   const { salles, oeuvres } = c.donnees.oeuvres;
   return html`
 <section class="galerie-tete" id="debut">
-  ${c.media({ nom: 'grok/papier', alt: '', classe: 'galerie-tete-papier', sizes: '100vw', priorite: true })}
+  ${c.media({ nom: 'grok/papier', alt: '', classe: 'galerie-tete-papier', sizes: '100vw', priorite: true, attrs: 'data-effet="dechirure"' })}
   <div class="conteneur galerie-tete-texte" data-iris-centre>
     <h1 data-anime="lignes">${c.t('aquarelles.titre')}</h1>
     <p data-anime>${c.t('aquarelles.texte')}</p>

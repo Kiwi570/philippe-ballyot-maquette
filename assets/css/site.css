@@ -156,7 +156,7 @@ html:not(.js) .maree-carte, html.secours .maree-carte { position: relative; left
 }
 
 /* Cinq salles. */
-.salles { padding-block: clamp(64px, 10vw, 140px); background: var(--sable); }
+.salles { padding-block: clamp(64px, 10vw, 140px); background: var(--sable); overflow-x: clip; }
 .salles-tete { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 8px 32px; margin-bottom: clamp(24px, 4vw, 48px); }
 .salles-tete p { max-width: 28em; margin: 0; }
 .salles-liste { list-style: none; padding: 0; margin-block: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 36px); align-items: end; width: min(100% - 2 * var(--gouttiere), 1440px); }
@@ -171,7 +171,7 @@ html:not(.js) .maree-carte, html.secours .maree-carte { position: relative; left
 @media (max-width: 760px) { .salles-liste { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* Barbâtre. */
-.barbatre { padding-block: clamp(64px, 10vw, 140px); }
+.barbatre { padding-block: clamp(64px, 10vw, 140px); overflow-x: clip; }
 .barbatre-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .85fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
 .barbatre-compte { display: flex; align-items: baseline; gap: 12px; font-weight: 600; }
 .barbatre-chiffre { font-family: var(--police-titres); font-size: clamp(3.4rem, 2.4rem + 4vw, 6rem); line-height: 1.05; color: var(--gois); font-weight: 400; }
@@ -181,8 +181,8 @@ html:not(.js) .maree-carte, html.secours .maree-carte { position: relative; left
 .barbatre-prochaine { margin: 0; padding-top: 12px; border-top: 1px solid var(--ligne); }
 .barbatre-affiches { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .affiche { display: block; background: #fff; padding: 6px; box-shadow: var(--ombre-feuille); transition: transform .4s var(--courbe); }
-.affiche:nth-child(1) { transform: rotate(-3deg); } .affiche:nth-child(3) { transform: rotate(2.5deg); }
-.affiche:hover, .affiche:focus-visible { transform: rotate(0) translateY(-6px); }
+.barbatre-affiches .affiche:nth-of-type(1) { transform: rotate(-3deg); } .barbatre-affiches .affiche:nth-of-type(3) { transform: rotate(2.5deg); }
+.frise-affiche:hover, .expo-date-affiche:hover { transform: translateY(-4px); }
 .affiche .media { margin: 0; }
 @media (max-width: 1000px) { .barbatre-grille { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .barbatre-affiches { grid-column: 1 / -1; max-width: 520px; } }
 @media (max-width: 760px) { .barbatre-grille { grid-template-columns: minmax(0, 1fr); } }
@@ -396,3 +396,32 @@ html:not(.js) .artiste-tete { min-height: calc(100svh - 140px); }
 @media (max-width: 760px) { html:not(.js) .artiste-tete { min-height: calc(84svh - 140px); } }
 .frise-annee { scroll-margin-top: calc(var(--entete-h) + 28px); }
 .oeuvre { scroll-margin-top: calc(var(--entete-h) + 76px); }
+
+/* ———— v4 : petites animations tirées du contenu ———— */
+/* Trait de pinceau sous la citation. */
+.trait-pinceau { display: block; width: min(420px, 90%); height: 26px; margin: -6px 0 18px; overflow: visible; }
+.trait-pinceau path { fill: none; stroke: var(--ciel); stroke-width: 6; stroke-linecap: round; }
+/* Cinq salles distribuées sur la table : l'élément animé est la carte, la feuille garde sa rotation propre. */
+.salle-carte { will-change: transform; }
+/* Affiches épinglées sur un fil à linge. */
+.barbatre-affiches { padding-top: 26px; }
+.barbatre-affiches .fil { position: absolute; left: -4%; right: -4%; top: 4px; width: 108%; height: 36px; overflow: visible; pointer-events: none; }
+.barbatre-affiches .fil path { fill: none; stroke: #8a7f62; stroke-width: 2; }
+.barbatre-affiches .affiche { position: relative; transform-origin: 50% -14px; }
+.pince { position: absolute; left: 50%; top: -14px; width: 10px; height: 22px; margin-left: -5px; border-radius: 2px; background: #c9a56a; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .15); z-index: 1; }
+.barbatre-affiches .affiche:nth-of-type(1) { margin-top: 14px; } .barbatre-affiches .affiche:nth-of-type(2) { margin-top: 22px; } .barbatre-affiches .affiche:nth-of-type(3) { margin-top: 14px; }
+@keyframes balancier { 0%, 100% { transform: rotate(0deg); } 30% { transform: rotate(4deg); } 70% { transform: rotate(-3deg); } }
+.barbatre-affiches .affiche:hover, .barbatre-affiches .affiche:focus-visible, .frise-affiche:hover, .frise-affiche:focus-visible { animation: balancier 1.1s ease-in-out; }
+.frise-affiche { transform-origin: 50% 0; }
+/* L'année qui défile : boîte de taille fixe. */
+.expo-date-annee { font-variant-numeric: tabular-nums; min-height: 1em; }
+/* Icônes des lieux qui se dessinent. */
+.lieu-icone { width: 52px; height: 54px; overflow: visible; margin-bottom: 4px; }
+.lieu-icone path, .lieu-icone circle { fill: none; stroke: var(--ciel); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+/* Bateau en papier qui part à l'envoi simulé. */
+.bateau-eau { position: relative; height: 64px; margin-top: 8px; overflow: hidden; border-radius: var(--rayon); background: linear-gradient(180deg, rgba(141, 182, 204, 0) 0%, rgba(141, 182, 204, .18) 60%, rgba(141, 182, 204, .32) 100%); }
+.bateau-eau .vaguelettes { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 18px; }
+.bateau-eau .vaguelettes path { fill: rgba(31, 90, 128, .28); }
+.bateau-eau .bateau { position: absolute; left: 0; bottom: 8px; width: 64px; height: 40px; transform: translateX(-80px); }
+html.js[data-arrivee="intro"]:not(.secours) .galerie-tete-papier, html.js[data-arrivee="voile"]:not(.secours) .galerie-tete-papier { clip-path: inset(0 100% 0 0); }
+html.dechire .galerie-tete-papier { clip-path: none !important; }

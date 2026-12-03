@@ -3,7 +3,7 @@
    lavis     : une œuvre apparaît par une tache d'eau qui s'étend (masque), puis reste nette, sans filtre.
    signature : le nom se trace (intro) et le trait de pinceau se dessine (pied de page).
    Le reste vient de la bibliothèque du socle, posé par attributs dans les pages. */
-import { demarrer, versObjet, boucle, suivre, lacher, bloquerDefilement, debloquerDefilement } from './socle/index.js?v=3';
+import { demarrer, versObjet, boucle, suivre, lacher, bloquerDefilement, debloquerDefilement } from './socle/index.js?v=4';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -265,12 +265,75 @@ function affiches() {
   }));
 }
 
+/* ———— Petites animations tirées du contenu (v4) ———— */
+const retourOuSecours = () => html.dataset.arrivee === 'retour' || html.classList.contains('secours');
+
+/* Cinq salles : les feuilles sont distribuées sur la table, une à une. */
+function distribution() {
+  const liste = $('[data-effet="distribution"]');
+  if (!liste || !gsap || !ST || retourOuSecours()) return;
+  const cartes = $$('.salle-carte', liste);
+  let fait = false;
+  const ecart = window.innerWidth <= 760 ? 0 : 70;
+  gsap.set(cartes, { opacity: 0, y: -90, x: (i) => (2 - i) * ecart, rotation: (i) => (i - 2) * 9 });
+  ST.create({ trigger: '.salles', start: 'top 72%', onEnter: () => {
+    if (fait) return; fait = true;
+    gsap.to(cartes, { opacity: 1, y: 0, x: 0, rotation: 0, duration: 0.95, ease: 'back.out(1.5)', stagger: 0.11 });
+  } });
+}
+
+/* Barbâtre : les affiches se balancent sur leur fil, puis se calment. */
+function filALinge() {
+  const fil = $('[data-effet="fil-a-linge"]');
+  if (!fil || !gsap || !ST || retourOuSecours()) return;
+  const affiches = $$('.affiche', fil);
+  const fin = [-3, 0, 2.5];
+  let fait = false;
+  gsap.set(affiches, { opacity: 0, rotation: (i) => [-26, 20, -16][i] || 0, transformOrigin: '50% -14px' });
+  ST.create({ trigger: '.barbatre', start: 'top 70%', onEnter: () => {
+    if (fait) return; fait = true;
+    gsap.to(affiches, { opacity: 1, duration: 0.3, stagger: 0.14 });
+    gsap.to(affiches, { rotation: (i) => fin[i] || 0, duration: 1.8, ease: 'elastic.out(1, 0.32)', stagger: 0.14 });
+  } });
+}
+
+/* Expositions : l'année défile de 2008 (la première) à 2026 (la dernière). */
+function compterAnnee() {
+  const el = $('[data-effet="annee"]');
+  if (!el || !gsap) return;
+  const o = { v: 2008 };
+  gsap.to(o, { v: 2026, duration: 1.5, ease: 'power2.out', onUpdate: () => { el.textContent = String(Math.round(o.v)); } });
+}
+
+/* Aquarelles : la feuille de papier se dévoile comme si on la déchirait. */
+function dechirer(delai = 0) {
+  const p = $('.galerie-tete-papier');
+  if (!p || !gsap) return;
+  gsap.fromTo(p, { clipPath: 'inset(0% 100% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.1, ease: 'power2.inOut', delay: delai, onComplete: () => html.classList.add('dechire') });
+}
+
+/* Contact : à l'envoi simulé, un bateau en papier part sur l'eau. */
+function bateau() {
+  const eauB = $('[data-effet="bateau"]'), msg = $('[data-message-envoi]');
+  if (!eauB || !msg || !gsap) return;
+  const b = $('.bateau', eauB);
+  const partir = () => {
+    gsap.killTweensOf(b);
+    gsap.fromTo(b, { x: -80 }, { x: eauB.clientWidth + 20, duration: 4.2, ease: 'sine.inOut' });
+    gsap.fromTo(b, { y: 0, rotation: -3 }, { y: -5, rotation: 4, duration: 0.55, yoyo: true, repeat: 7, ease: 'sine.inOut' });
+  };
+  new MutationObserver(() => { if (!msg.hidden) partir(); }).observe(msg, { attributes: true, attributeFilter: ['hidden'] });
+}
+
 demarrer({
   preparer() {
     maree();
     signature();
     visionneuse();
     affiches();
+    distribution();
+    filALinge();
+    bateau();
   },
   /* Intro (moins de 3 s) : le nom s'écrit sur le papier, le trait de pinceau se trace, puis le logo glisse
      jusqu'à l'aquarelle d'ouverture et le papier s'ouvre en cercle depuis elle ; l'œuvre apparaît en lavis. */
@@ -286,15 +349,19 @@ demarrer({
         .fromTo('.hero-intro, .hero-actions, .hero-legende', { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, stagger: 0.08 }, 1.65);
       lavis(tl, 1.2, 1.05);
     }
+    if ($('[data-effet="annee"]')) tl.call(() => compterAnnee(), null, 1.4);
+    if ($('.galerie-tete-papier')) tl.call(() => dechirer(0), null, 1.1);
     return tl;
   },
   etatFinal() {
-    html.classList.add('lavis-fini');
+    html.classList.add('lavis-fini', 'dechire');
     if (!gsap) return;
     gsap.set('.hero-ligne', { yPercent: 0, y: 0 });
     gsap.set('.hero-titre, .hero-intro, .hero-actions, .hero-legende', { opacity: 1, y: 0 });
   },
   arrivee() {
+    if ($('[data-effet="annee"]')) gsap.delayedCall(0.35, compterAnnee);
+    if ($('.galerie-tete-papier')) dechirer(0.1);
     if (!gsap || !$('.hero-ligne')) return;
     gsap.fromTo('.hero-ligne', { yPercent: 105, y: 0 }, { yPercent: 0, y: 0, duration: 0.8, stagger: 0.1, ease: 'power3.out', delay: 0.15 });
     gsap.fromTo('.hero-intro, .hero-actions, .hero-legende', { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, stagger: 0.08, delay: 0.3 });

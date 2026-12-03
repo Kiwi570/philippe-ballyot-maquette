@@ -110,6 +110,7 @@ export default (c) => {
   <div class="lumiere-texte">
     <h2 data-anime="lignes">${c.t('accueil.lumiere.titre')}</h2>
     <blockquote data-anime><p>«&nbsp;${c.t('accueil.lumiere.citation')}&nbsp;»</p></blockquote>
+    <svg class="trait-pinceau" viewBox="0 0 420 26" aria-hidden="true" focusable="false" data-fx="trace"><path d="M4 16 C 70 6, 140 22, 210 13 S 340 6, 416 15"/><path d="M30 21 C 120 15, 220 24, 330 18" opacity=".5"/></svg>
     <p data-anime>${c.t('accueil.lumiere.texte')}</p>
     <p data-anime>${c.lien('l-artiste', { classe: 'lien-fleche', texte: c.t('accueil.lumiere.lien') })}</p>
   </div>
@@ -123,7 +124,7 @@ ${maree(c)}
     <h2 data-anime="lignes">${c.t('accueil.salles.titre')}</h2>
     <p data-anime>${c.t('accueil.salles.texte')}</p>
   </div>
-  <ul class="conteneur salles-liste" data-anime="cascade">
+  <ul class="conteneur salles-liste" data-effet="distribution">
     ${Object.entries(SALLES).map(([id, num]) => {
       const o = oeuvre(c, num);
       const n = c.donnees.oeuvres.oeuvres.filter((x) => x.salle === id).length;
@@ -143,7 +144,7 @@ ${maree(c)}
     <div class="barbatre-texte">
       <h2 data-anime="lignes">${c.t('accueil.barbatre.titre')}</h2>
       <p data-anime>${c.t('accueil.barbatre.texte')}</p>
-      <p class="barbatre-compte" data-anime><span class="barbatre-chiffre">18</span> ${c.t('accueil.barbatre.compte')}</p>
+      <p class="barbatre-compte" data-anime><span class="barbatre-chiffre" data-compteur="18">18</span> ${c.t('accueil.barbatre.compte')}</p>
       <p data-anime>${c.lien('expositions', { classe: 'lien-fleche', texte: c.t('accueil.barbatre.lien') })}</p>
     </div>
     <div class="barbatre-fiche" data-anime>
@@ -152,8 +153,9 @@ ${maree(c)}
       <p>${c.t('accueil.barbatre.lieu')}<br>${c.t('accueil.barbatre.horaires')}</p>
       <p class="barbatre-prochaine">${c.t('accueil.barbatre.prochaine')}</p>
     </div>
-    <div class="barbatre-affiches" data-anime="cascade" aria-label="Affiches des expositions">
-      ${['2024', '2025', '2026'].map((a) => html`<a class="affiche" href="${c.url('expositions', 'expo-' + a)}" data-libelle="${c.libelle('expositions')}" aria-label="Exposition ${a}">${c.media({ nom: 'affiche-' + a, alt: `Affiche de l'exposition de Barbâtre ${a}`, sizes: '160px', classe: 'affiche-media' })}</a>`)}
+    <div class="barbatre-affiches" data-effet="fil-a-linge" aria-label="Affiches des expositions">
+      <svg class="fil" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 8 Q 200 40 400 8"/></svg>
+      ${['2024', '2025', '2026'].map((a) => html`<a class="affiche" href="${c.url('expositions', 'expo-' + a)}" data-libelle="${c.libelle('expositions')}" aria-label="Exposition ${a}"><span class="pince" aria-hidden="true"></span>${c.media({ nom: 'affiche-' + a, alt: `Affiche de l'exposition de Barbâtre ${a}`, sizes: '160px', classe: 'affiche-media' })}</a>`)}
     </div>
   </div>
 </section>
