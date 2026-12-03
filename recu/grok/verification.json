@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-03T14:30:31.910Z",
+  "plan": "/home/claude/philippe-ballyot-maquette/plan-images.json",
+  "attendus": 4,
+  "recus": 4,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "atelier-table-portrait.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in portrait format, 784×1168 pixels."
+    },
+    {
+      "fichier": "papier.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in landscape format, 1168×784 pixels."
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/atelier-table",
+      "attendu": "atelier-table.jpg",
+      "fichier": "atelier-table.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/atelier-table",
+      "mobile": true,
+      "attendu": "atelier-table-portrait.jpg",
+      "fichier": "atelier-table-portrait.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in portrait format, 784×1168 pixels."
+    },
+    {
+      "nom": "grok/papier",
+      "attendu": "papier.jpg",
+      "fichier": "papier.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in landscape format, 1168×784 pixels."
+    },
+    {
+      "nom": "grok/chevalet-vide",
+      "attendu": "chevalet-vide.jpg",
+      "fichier": "chevalet-vide.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    }
+  ]
+}

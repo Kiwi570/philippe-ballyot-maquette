@@ -1,0 +1,200 @@
+{
+  "avertissements": [
+    "logo pris dans assets/images (logo.svg) : aucun logo dans donnees/images.json, vérifier que ce n'est pas celui du socle"
+  ],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "aquarelle-01-1600.webp",
+      "poids": 72111,
+      "sujet": {
+        "x": 751,
+        "y": 205,
+        "l": 357,
+        "h": 311
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "aquarelles",
+      "langue": "fr",
+      "fichier": "assets/partage/aquarelles-fr.jpg",
+      "gabarit": "droite",
+      "image": "aquarelle-02-1600.webp",
+      "poids": 117652,
+      "sujet": {
+        "x": 623,
+        "y": 144,
+        "l": 554,
+        "h": 278
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "contact",
+      "langue": "fr",
+      "fichier": "assets/partage/contact-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/atelier-table-1280.webp",
+      "poids": 67872,
+      "sujet": {
+        "x": 600,
+        "y": 28,
+        "l": 600,
+        "h": 573
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "expositions",
+      "langue": "fr",
+      "fichier": "assets/partage/expositions-fr.jpg",
+      "gabarit": "droite",
+      "image": "affiche-2026-1200.webp",
+      "poids": 71409,
+      "sujet": {
+        "x": 657,
+        "y": 103,
+        "l": 192,
+        "h": 528
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 49,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "l-artiste",
+      "langue": "fr",
+      "fichier": "assets/partage/l-artiste-fr.jpg",
+      "gabarit": "droite",
+      "image": "photo-chevalet-1280.webp",
+      "poids": 76784,
+      "sujet": {
+        "x": 751,
+        "y": 308,
+        "l": 301,
+        "h": 207
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

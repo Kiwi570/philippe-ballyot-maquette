@@ -1,0 +1,12 @@
+… fichiers
+  fait en 0 s
+… mesures
+  19/78
+  45/78
+  72/78
+  fait en 99 s
+… mesures:balayage
+  fait en 19 s
+
+Échecs : 0 · À regarder : 4 · Non lancé : 0
+Rapport : /home/claude/philippe-ballyot-maquette/_audit/rapport/rapport.md (passe 20261203-153826-complet-cible-partiel)

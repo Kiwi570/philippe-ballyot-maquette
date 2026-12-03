@@ -1,0 +1,60 @@
+{
+  "client": "philippe-ballyot",
+  "activite": "culture",
+  "direction": "Marée basse",
+  "date": "2026-12-03T14:24:46.785Z",
+  "images": [
+    {
+      "nom": "atelier-table",
+      "fichier": "atelier-table.jpg",
+      "page": "contact",
+      "emplacement": "Contact : ouverture, à droite du formulaire (ordinateur)",
+      "role": "ouverture",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A worn wooden table by an open window facing a calm grey-blue sea, seen from slightly above: an open watercolour paint box with well-used colour pans, two round brushes resting on a folded cloth, a glass jar of clear water, and a blank sheet of white cold-press watercolour paper with deckled edges, nothing painted on it, morning light. Landscape composition, aspect ratio 3:2, generous empty space on the left third of the frame for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, calm, airy and luminous mood, palette of paper white, pale sand, soft sea blue and deep Prussian blue, soft late-summer Atlantic morning light, tactile white cold-press watercolour paper, weathered grey wood, wet sand, set in a small low-lying island on the French Atlantic coast on a late summer morning, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "atelier-table",
+      "fichier": "atelier-table-portrait.jpg",
+      "page": "contact",
+      "emplacement": "Contact : ouverture, à droite du formulaire (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A worn wooden table by an open window facing a calm grey-blue sea, seen from slightly above: an open watercolour paint box with well-used colour pans, two round brushes resting on a folded cloth, a glass jar of clear water, and a blank sheet of white cold-press watercolour paper with deckled edges, nothing painted on it, morning light. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, calm, airy and luminous mood, palette of paper white, pale sand, soft sea blue and deep Prussian blue, soft late-summer Atlantic morning light, tactile white cold-press watercolour paper, weathered grey wood, wet sand, set in a small low-lying island on the French Atlantic coast on a late summer morning, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "papier",
+      "fichier": "papier.jpg",
+      "page": "toutes",
+      "emplacement": "Grain du papier en fond de sections (très léger)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "texture",
+      "pieges": [],
+      "consigne": "Extreme close-up, seen from directly above, of a sheet of white cold-press watercolour paper, deep even grain, one torn deckled edge along the bottom, soft raking daylight from the left, completely blank, nothing drawn or painted, calm and abstract. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, calm, airy and luminous mood, palette of paper white, pale sand, soft sea blue and deep Prussian blue, soft late-summer Atlantic morning light, tactile white cold-press watercolour paper, weathered grey wood, wet sand, set in a small low-lying island on the French Atlantic coast on a late summer morning, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "chevalet-vide",
+      "fichier": "chevalet-vide.jpg",
+      "page": "404",
+      "emplacement": "Page 404 : image de tête",
+      "role": "404",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "An empty wooden field easel standing alone at the end of a weathered wooden jetty at low tide, wet sand and shallow tidal channels all around, a blank white board on the easel with nothing on it, soft Atlantic light, a gentle touch of humour. Landscape composition, aspect ratio 3:2, generous empty space on the left third of the frame for a title. Quiet contemporary fine-art photograph, like a plate in a museum exhibition catalogue, calm, airy and luminous mood, palette of paper white, pale sand, soft sea blue and deep Prussian blue, soft late-summer Atlantic morning light, tactile white cold-press watercolour paper, weathered grey wood, wet sand, set in a small low-lying island on the French Atlantic coast on a late summer morning, restrained colours so that the real artworks shown nearby will stand out, subtle film grain, generous negative space, photorealistic, no CGI look. No artwork, no painting, no drawing, no sculpture, no framed picture, no poster, no imitation of the artist's style, no people, no hands, nothing hanging on the walls. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

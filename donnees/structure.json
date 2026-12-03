@@ -1,0 +1,9 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Philippe Ballyot",
+  "jobTitle": "Peintre aquarelliste",
+  "email": "mailto:ballyot@yahoo.fr",
+  "url": "https://philippe-ballyot-maquette.vercel.app/",
+  "description": { "fr": "Peintre aquarelliste autodidacte : l'île de Noirmoutier, les Yvelines et l'Oise, à l'atelier et sur le motif." }
+}

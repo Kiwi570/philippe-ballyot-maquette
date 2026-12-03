@@ -1,0 +1,256 @@
+{
+ "commun": {
+  "navigation": "Navigation principale",
+  "menu": "Menu",
+  "fermer": "Fermer",
+  "actionEntete": "Écrire",
+  "sommaire": "Sommaire",
+  "retourHaut": "Retour en haut",
+  "maquette": "Maquette : les informations marquées « à compléter » seront fournies par l'artiste.",
+  "evitement": "Aller au contenu",
+  "mentionIa": "Illustration générée",
+  "pause": "Pause",
+  "lecture": "Lecture",
+  "introLigne": "Aquarelles de l'île de Noirmoutier",
+  "ecrire": "Lui écrire",
+  "email": "E-mail",
+  "mentions": "Mentions légales",
+  "confidentialite": "Politique de confidentialité",
+  "aCompleter": "à compléter",
+  "signature": "Ph. Ballyot",
+  "peintre": "Peintre aquarelliste",
+  "pied": "Aquarelles de l'île de Noirmoutier, des Yvelines et de l'Oise. Dix-huit expositions à Barbâtre depuis 2008.",
+  "voirAquarelles": "Voir les aquarelles"
+ },
+ "pages": {
+  "accueil": {
+   "titre": "Philippe Ballyot, aquarelles de l'île de Noirmoutier",
+   "description": "Les aquarelles de Philippe Ballyot : la lumière et les couleurs de l'île de Noirmoutier, qu'il peint depuis plus de trente ans. Dix-huit expositions à Barbâtre depuis 2008.",
+   "nav": "Accueil",
+   "partageAlt": "Aquarelle de Philippe Ballyot : vieux gréement aux voiles rouges",
+   "accroche": "L'île de Noirmoutier, à l'aquarelle"
+  },
+  "aquarelles": {
+   "titre": "Les aquarelles : Philippe Ballyot",
+   "description": "Trente-six aquarelles de l'île de Noirmoutier en cinq salles : voiles et ports, plages et dunes, bois et chemins, marais et moulins, lumières du soir.",
+   "nav": "Aquarelles",
+   "partageAlt": "Aquarelles de Philippe Ballyot",
+   "accroche": "Trente-six aquarelles, cinq salles"
+  },
+  "l-artiste": {
+   "titre": "L'artiste : Philippe Ballyot, peintre autodidacte",
+   "description": "Peintre autodidacte, Philippe Ballyot peint à l'atelier et sur le motif : l'île de Noirmoutier depuis plus de trente ans, les Yvelines et l'Oise.",
+   "nav": "L'artiste",
+   "partageAlt": "Chevalet planté au bord d'un chenal",
+   "accroche": "À l'atelier et sur le motif"
+  },
+  "expositions": {
+   "titre": "Expositions : Philippe Ballyot à Barbâtre",
+   "description": "Dix-huit expositions d'aquarelles à Barbâtre, sur l'île de Noirmoutier, depuis 2008. La dernière : du 17 au 23 août 2026, salle des Bourguignottes.",
+   "nav": "Expositions",
+   "partageAlt": "Affiche de l'exposition de Barbâtre 2026",
+   "accroche": "Barbâtre, au mois d'août"
+  },
+  "contact": {
+   "titre": "Contact : Philippe Ballyot, aquarelles",
+   "description": "Une aquarelle vous plaît ? Demandez son prix et ses dimensions à Philippe Ballyot.",
+   "nav": "Contact",
+   "partageAlt": "Boîte d'aquarelle et feuille blanche près d'une fenêtre",
+   "accroche": "Une aquarelle vous plaît ?"
+  },
+  "404": {
+   "titre": "Page introuvable : Philippe Ballyot",
+   "description": "Cette page n'existe pas ou plus.",
+   "nav": "Page introuvable",
+   "partageAlt": "Page introuvable",
+   "accroche": "Page introuvable"
+  }
+ },
+ "accueil": {
+  "hero": {
+   "titre1": "L'île de Noirmoutier,",
+   "titre2": "à l'aquarelle",
+   "texte": "Trente ans de lumière sur l'île : les voiles, les dunes, les bois et les marais, peints à l'atelier et sur le motif.",
+   "action": "Voir les aquarelles",
+   "info": "Exposition d'été à Barbâtre depuis 2008",
+   "infoDetail": "La dernière : du 17 au 23 août 2026",
+   "legende": "N° 01 · Voiles rouges"
+  },
+  "lumiere": {
+   "titre": "Trente ans de lumière",
+   "citation": "J'ai toujours eu du plaisir à dessiner et peindre.",
+   "texte": "Peintre autodidacte, Philippe Ballyot peint à l'atelier et sur le motif. Les Yvelines, l'Oise, les villages des impressionnistes, et surtout l'île de Noirmoutier, qui l'inspire depuis plus de trente ans.",
+   "lien": "Son parcours",
+   "legende": "Sur le motif, face au petit port"
+  },
+  "maree": {
+   "titre": "Marée basse",
+   "texte": "Deux fois par jour, la mer découvre le passage du Gois, la route de 4,2 km qui mène à l'île. Neuf balises-refuges la jalonnent : à chacune, une aquarelle.",
+   "depart": "Continent",
+   "arrivee": "Barbâtre",
+   "balises": "9 balises-refuges",
+   "fin": "Au bout du Gois, Barbâtre",
+   "finTexte": "Philippe Ballyot y a exposé dix-huit fois depuis 2008, au cœur de l'été. La dernière exposition s'est tenue du 17 au 23 août 2026, salle des Bourguignottes.",
+   "finAction": "Les 36 aquarelles",
+   "finExpo": "Les expositions",
+   "region": "Marée basse sur le passage du Gois"
+  },
+  "salles": {
+   "titre": "Cinq salles",
+   "texte": "Trente-six aquarelles, rangées comme on se promène sur l'île.",
+   "voir": "Entrer"
+  },
+  "barbatre": {
+   "titre": "Barbâtre, au mois d'août",
+   "texte": "Depuis 2008, il expose ses aquarelles à Barbâtre : à la mairie, à la salle Océane, aux Noures et, ces dernières années, à la salle des Bourguignottes.",
+   "derniere": "Dernière exposition",
+   "dates": "17 au 23 août 2026",
+   "lieu": "Salle des Bourguignottes, Barbâtre",
+   "horaires": "10 h 30-12 h 30 et 16 h 30-19 h",
+   "statut": "Terminée",
+   "prochaine": "Prochaine exposition : pas encore annoncée.",
+   "compte": "expositions depuis 2008",
+   "lien": "Toutes les expositions"
+  },
+  "fin": {
+   "titre": "Une aquarelle vous plaît ?",
+   "texte": "Les prix ne sont pas affichés : écrivez à Philippe Ballyot pour connaître le prix et les dimensions de l'aquarelle qui vous plaît.",
+   "action": "Demander une aquarelle",
+   "voir": "Parcourir les salles",
+   "alt": "Photo de Philippe Ballyot : soleil couchant sur l'estran mouillé"
+  }
+ },
+ "introuvable": {
+  "titre": "Partie avec la marée",
+  "texte": "Cette page n'existe pas ou plus. La route reste ouverte vers les aquarelles.",
+  "retour": "Revenir à l'accueil"
+ },
+ "aquarelles": {
+  "titre": "Trente-six aquarelles",
+  "texte": "L'île de Noirmoutier en cinq salles : les voiles et les ports, les plages et les dunes, les bois, les marais, les lumières du soir. Touchez une aquarelle pour la voir en grand.",
+  "demander": "Demander une aquarelle",
+  "demanderCelle": "Demander cette aquarelle",
+  "info": "Prix sur demande",
+  "prix": "Prix sur demande",
+  "salles": "Les cinq salles",
+  "visionneuse": "Aquarelle en grand",
+  "aide": "Flèches pour passer d'une œuvre à l'autre, Échap pour fermer. Survolez l'image pour la loupe.",
+  "precedente": "Aquarelle précédente",
+  "suivante": "Aquarelle suivante",
+  "fermer": "Fermer",
+  "intro": {
+   "voiles": "Vieux gréements aux voiles rouges, barques au mouillage, ports pavoisés.",
+   "plages": "Sentiers dans la dune, ganivelles, cabanes et plages de l'île.",
+   "bois": "Chemins sous les pins et les chênes verts, la mer au bout.",
+   "marais": "Étiers, ponts de pierre, moulins et maisons blanches.",
+   "soir": "Quand la lumière dore l'estran et les ports."
+  },
+  "fin": {
+   "titre": "Une aquarelle vous plaît ?",
+   "texte": "Notez son numéro et écrivez à Philippe Ballyot : il vous indiquera sa disponibilité, son prix et ses dimensions."
+  }
+ },
+ "artiste": {
+  "surtitre": "Peintre aquarelliste",
+  "titre": "À l'atelier et sur le motif",
+  "texte": "Peintre autodidacte, Philippe Ballyot peint l'île de Noirmoutier depuis plus de trente ans.",
+  "info": "Plus de trente ans d'île",
+  "citation": "J'ai toujours eu du plaisir à dessiner et peindre.",
+  "autodidacte": {
+   "titre": "Autodidacte",
+   "texte1": "Autodidacte, il a appris seul : il a toujours aimé dessiner et peindre.",
+   "texte2": "Il peint à l'atelier, et participe régulièrement à des sorties sur le motif, le chevalet planté devant le paysage."
+  },
+  "lieux": {
+   "titre": "Où il peint",
+   "atelier": {
+    "nom": "À l'atelier",
+    "texte": "Là où il travaille ses aquarelles."
+   },
+   "motif": {
+    "nom": "Sur le motif",
+    "texte": "Des sorties régulières, notamment dans les villages des impressionnistes."
+   },
+   "yvelines": {
+    "nom": "Yvelines et Oise",
+    "texte": "Parmi les paysages qu'il peint."
+   },
+   "noirmoutier": {
+    "nom": "L'île de Noirmoutier",
+    "texte": "Son grand sujet depuis plus de trente ans : les couleurs et la lumière de l'île."
+   }
+  },
+  "photos": {
+   "titre": "Son île en photos",
+   "texte": "Il photographie aussi l'île : l'estran, les balises, les marais, les goélands."
+  },
+  "fin": {
+   "texte": "Trente-six aquarelles de l'île, rangées en cinq salles.",
+   "action": "Voir les aquarelles",
+   "expo": "Ses expositions"
+  }
+ },
+ "expos": {
+  "surtitre": "Expositions",
+  "titre": "Barbâtre, au mois d'août",
+  "texte": "Depuis 2008, Philippe Ballyot expose ses aquarelles à Barbâtre, sur l'île de Noirmoutier : dix-huit expositions, à la mairie, à la salle Océane, aux Noures et à la salle des Bourguignottes.",
+  "prevenir": "Être prévenu de la prochaine",
+  "terminee": "Terminée",
+  "derniereDates": "Du 17 au 23 août 2026",
+  "derniereLieu": "Salle des Bourguignottes, Barbâtre",
+  "prochaine": "Prochaine exposition : pas encore annoncée.",
+  "voirAffiche": "Voir l'affiche de l'exposition",
+  "frise": {
+   "titre": "Dix-huit étés",
+   "texte": "Les dates et les salles, lues sur les affiches. Touchez une affiche pour la voir en grand."
+  },
+  "salles": {
+   "titre": "Les salles de Barbâtre",
+   "bourguignottes": {
+    "nom": "Salle des Bourguignottes",
+    "adresse": "L'ancienne mairie de Barbâtre",
+    "annees": "2017, 2019 à 2021, 2023 à 2026"
+   },
+   "noures": {
+    "nom": "Les Noures",
+    "adresse": "15 rue de l'Estacade, Barbâtre",
+    "annees": "2012, 2013, 2015, 2018, 2022"
+   },
+   "oceane": {
+    "nom": "Salle Océane",
+    "adresse": "Place de l'Église, Barbâtre",
+    "annees": "2009, 2010, 2011, 2014"
+   },
+   "paris": "Il expose aussi en région parisienne."
+  },
+  "fin": {
+   "texte": "Les dates de la prochaine exposition seront annoncées ici. Écrivez-lui pour être prévenu."
+  }
+ },
+ "contact": {
+  "titre": "Une aquarelle vous plaît ?",
+  "texte": "Les prix ne sont pas affichés. Écrivez à Philippe Ballyot avec le numéro de l'aquarelle : il vous indiquera sa disponibilité, son prix et ses dimensions.",
+  "ecrireIci": "Lui écrire ici",
+  "formulaire": {
+   "titre": "Votre message",
+   "sujet": "Sujet",
+   "sujetAquarelle": "Une aquarelle",
+   "sujetExpo": "Les expositions",
+   "sujetAutre": "Autre chose",
+   "oeuvre": "Aquarelle concernée",
+   "oeuvreAucune": "Aucune en particulier",
+   "nom": "Nom",
+   "email": "E-mail",
+   "message": "Message",
+   "envoyer": "Envoyer le message",
+   "donnees": "Vos coordonnées servent seulement à vous répondre. Politique de confidentialité : à compléter."
+  },
+  "rencontre": {
+   "titre": "Le rencontrer",
+   "legende": "Barbâtre, au bout du passage du Gois (dessin)",
+   "texte": "Ses expositions ont lieu à Barbâtre, en été. La dernière s'est tenue du 17 au 23 août 2026, salle des Bourguignottes.",
+   "lien": "Toutes les expositions",
+   "alt": "Dessin de Barbâtre au bout du passage du Gois : une balise-refuge, les maisons blanches et le clocher"
+  }
+ }
+}

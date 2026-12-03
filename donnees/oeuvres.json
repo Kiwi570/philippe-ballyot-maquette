@@ -1,0 +1,350 @@
+{
+ "salles": [
+  {
+   "id": "voiles",
+   "nom": "Voiles et ports"
+  },
+  {
+   "id": "plages",
+   "nom": "Plages et dunes"
+  },
+  {
+   "id": "bois",
+   "nom": "Bois et chemins"
+  },
+  {
+   "id": "marais",
+   "nom": "Marais et moulins"
+  },
+  {
+   "id": "soir",
+   "nom": "Lumières du soir"
+  }
+ ],
+ "oeuvres": [
+  {
+   "num": "01",
+   "nom": "aquarelle-01",
+   "titre": "Voiles rouges",
+   "salle": "voiles",
+   "alt": "Aquarelle de Philippe Ballyot : vieux gréement aux voiles rouges sur une mer calme, la côte au loin",
+   "orientation": "paysage",
+   "ratio": "2000 / 1568"
+  },
+  {
+   "num": "02",
+   "nom": "aquarelle-02",
+   "titre": "Le port pavoisé",
+   "salle": "voiles",
+   "alt": "Aquarelle de Philippe Ballyot : port aux maisons blanches et toits de tuiles, voilier à voile rouge et pavois",
+   "orientation": "paysage",
+   "ratio": "2000 / 1434"
+  },
+  {
+   "num": "03",
+   "nom": "aquarelle-03",
+   "titre": "Vieux gréements",
+   "salle": "voiles",
+   "alt": "Aquarelle de Philippe Ballyot : voiliers anciens aux voiles blanches et rouges, pavillons au vent",
+   "orientation": "paysage",
+   "ratio": "1671 / 1304"
+  },
+  {
+   "num": "04",
+   "nom": "aquarelle-04",
+   "titre": "Barques au mouillage",
+   "salle": "voiles",
+   "alt": "Aquarelle de Philippe Ballyot : barques au mouillage devant un bourg et son clocher",
+   "orientation": "paysage",
+   "ratio": "1858 / 1239"
+  },
+  {
+   "num": "05",
+   "nom": "aquarelle-05",
+   "titre": "Le long de l'estacade",
+   "salle": "voiles",
+   "alt": "Aquarelle de Philippe Ballyot : voilier amarré le long d'une estacade en bois",
+   "orientation": "paysage",
+   "ratio": "1846 / 1231"
+  },
+  {
+   "num": "06",
+   "nom": "aquarelle-06",
+   "titre": "Voiles dans le gros temps",
+   "salle": "voiles",
+   "alt": "Aquarelle de Philippe Ballyot : voiles rouges dans une mer agitée sous un ciel d'orage",
+   "orientation": "paysage",
+   "ratio": "2000 / 1333"
+  },
+  {
+   "num": "07",
+   "nom": "aquarelle-07",
+   "titre": "Le port en couleurs",
+   "salle": "voiles",
+   "alt": "Aquarelle de Philippe Ballyot : port aux couleurs vives, barques et reflets",
+   "orientation": "paysage",
+   "ratio": "2000 / 1534"
+  },
+  {
+   "num": "08",
+   "nom": "aquarelle-08",
+   "titre": "Voilier échoué",
+   "salle": "voiles",
+   "alt": "Aquarelle de Philippe Ballyot : voilier échoué sur le sable, moulins à l'horizon",
+   "orientation": "paysage",
+   "ratio": "2000 / 1333"
+  },
+  {
+   "num": "09",
+   "nom": "aquarelle-09",
+   "titre": "Chemin dans la dune",
+   "salle": "plages",
+   "alt": "Aquarelle de Philippe Ballyot : chemin de sable entre les dunes, vagues et piquets de bois",
+   "orientation": "paysage",
+   "ratio": "2000 / 1453"
+  },
+  {
+   "num": "10",
+   "nom": "aquarelle-10",
+   "titre": "Cabanes et vélos",
+   "salle": "plages",
+   "alt": "Aquarelle de Philippe Ballyot : cabanes blanches au bord de l'eau, deux cyclistes",
+   "orientation": "paysage",
+   "ratio": "2000 / 1492"
+  },
+  {
+   "num": "11",
+   "nom": "aquarelle-11",
+   "titre": "Les catamarans",
+   "salle": "plages",
+   "alt": "Aquarelle de Philippe Ballyot : plage aux catamarans, voile jaune et bleue, tracteur rouge",
+   "orientation": "paysage",
+   "ratio": "2000 / 1444"
+  },
+  {
+   "num": "12",
+   "nom": "aquarelle-12",
+   "titre": "Sentier fleuri",
+   "salle": "plages",
+   "alt": "Aquarelle de Philippe Ballyot : sentier de dune entre les ganivelles et les fleurs",
+   "orientation": "paysage",
+   "ratio": "2000 / 1575"
+  },
+  {
+   "num": "13",
+   "nom": "aquarelle-13",
+   "titre": "Passage vers la mer",
+   "salle": "plages",
+   "alt": "Aquarelle de Philippe Ballyot : passage dans la dune bordé de ganivelles, la mer derrière",
+   "orientation": "paysage",
+   "ratio": "1958 / 1305"
+  },
+  {
+   "num": "14",
+   "nom": "aquarelle-14",
+   "titre": "Ganivelles",
+   "salle": "plages",
+   "alt": "Aquarelle de Philippe Ballyot : ganivelles et maison au bord d'une plage",
+   "orientation": "paysage",
+   "ratio": "1831 / 1345"
+  },
+  {
+   "num": "15",
+   "nom": "aquarelle-15",
+   "titre": "L'anse et les rochers",
+   "salle": "plages",
+   "alt": "Aquarelle de Philippe Ballyot : plage, rochers et bois vert au-dessus de l'anse",
+   "orientation": "paysage",
+   "ratio": "2000 / 1512"
+  },
+  {
+   "num": "16",
+   "nom": "aquarelle-16",
+   "titre": "La plage entre les arbres",
+   "salle": "plages",
+   "alt": "Aquarelle de Philippe Ballyot : la plage vue entre les arbres, une cabine et des promeneurs",
+   "orientation": "paysage",
+   "ratio": "2000 / 1333"
+  },
+  {
+   "num": "17",
+   "nom": "aquarelle-17",
+   "titre": "Coup de mer",
+   "salle": "plages",
+   "alt": "Aquarelle de Philippe Ballyot : vague qui se brise sur la digue, moulin sur la côte",
+   "orientation": "paysage",
+   "ratio": "2000 / 1333"
+  },
+  {
+   "num": "18",
+   "nom": "aquarelle-18",
+   "titre": "Le banc face à la mer",
+   "salle": "plages",
+   "alt": "Aquarelle de Philippe Ballyot : banc face à la mer, une île et son phare au loin",
+   "orientation": "paysage",
+   "ratio": "2000 / 1417"
+  },
+  {
+   "num": "19",
+   "nom": "aquarelle-19",
+   "titre": "Pins et cabines",
+   "salle": "plages",
+   "alt": "Aquarelle de Philippe Ballyot : pins, rochers et cabines de plage au bord de l'eau",
+   "orientation": "portrait",
+   "ratio": "1396 / 2000"
+  },
+  {
+   "num": "20",
+   "nom": "aquarelle-20",
+   "titre": "Chemin sous les pins",
+   "salle": "bois",
+   "alt": "Aquarelle de Philippe Ballyot : chemin sous les pins, ombres et soleil, la mer au bout",
+   "orientation": "paysage",
+   "ratio": "1987 / 1480"
+  },
+  {
+   "num": "21",
+   "nom": "aquarelle-21",
+   "titre": "Allée de lumière",
+   "salle": "bois",
+   "alt": "Aquarelle de Philippe Ballyot : allée de pins dans la lumière jaune",
+   "orientation": "portrait",
+   "ratio": "1326 / 1841"
+  },
+  {
+   "num": "22",
+   "nom": "aquarelle-22",
+   "titre": "Sous-bois d'ocre",
+   "salle": "bois",
+   "alt": "Aquarelle de Philippe Ballyot : sous-bois de pins aux tons d'ocre",
+   "orientation": "portrait",
+   "ratio": "1333 / 2000"
+  },
+  {
+   "num": "23",
+   "nom": "aquarelle-23",
+   "titre": "Chemin vert",
+   "salle": "bois",
+   "alt": "Aquarelle de Philippe Ballyot : chemin forestier vert et bleu",
+   "orientation": "paysage",
+   "ratio": "1396 / 1396"
+  },
+  {
+   "num": "24",
+   "nom": "aquarelle-24",
+   "titre": "Lisière de chênes verts",
+   "salle": "bois",
+   "alt": "Aquarelle de Philippe Ballyot : lisière de chênes verts au bord de la mer",
+   "orientation": "paysage",
+   "ratio": "2000 / 1447"
+  },
+  {
+   "num": "25",
+   "nom": "aquarelle-25",
+   "titre": "Vers la maison",
+   "salle": "bois",
+   "alt": "Aquarelle de Philippe Ballyot : chemin entre les arbres vers une maison",
+   "orientation": "paysage",
+   "ratio": "2000 / 1334"
+  },
+  {
+   "num": "26",
+   "nom": "aquarelle-26",
+   "titre": "La porte rouge",
+   "salle": "bois",
+   "alt": "Aquarelle de Philippe Ballyot : ruelle vers la mer, porte rouge et grand arbre",
+   "orientation": "portrait",
+   "ratio": "1320 / 1917"
+  },
+  {
+   "num": "27",
+   "nom": "aquarelle-27",
+   "titre": "L'anse entre les arbres",
+   "salle": "bois",
+   "alt": "Aquarelle de Philippe Ballyot : anse aperçue entre les arbres, falaise et sable",
+   "orientation": "paysage",
+   "ratio": "1760 / 1173"
+  },
+  {
+   "num": "28",
+   "nom": "aquarelle-28",
+   "titre": "Le pont de pierre",
+   "salle": "marais",
+   "alt": "Aquarelle de Philippe Ballyot : pont de pierre sur un étier, fleurs jaunes et promeneurs",
+   "orientation": "paysage",
+   "ratio": "2000 / 1512"
+  },
+  {
+   "num": "29",
+   "nom": "aquarelle-29",
+   "titre": "Reflets dans l'étier",
+   "salle": "marais",
+   "alt": "Aquarelle de Philippe Ballyot : maison reflétée dans un canal bordé de roseaux dorés",
+   "orientation": "portrait",
+   "ratio": "1444 / 2000"
+  },
+  {
+   "num": "30",
+   "nom": "aquarelle-30",
+   "titre": "Moulin sur la colline",
+   "salle": "marais",
+   "alt": "Aquarelle de Philippe Ballyot : moulin blanc sur une colline verte",
+   "orientation": "paysage",
+   "ratio": "1978 / 1319"
+  },
+  {
+   "num": "31",
+   "nom": "aquarelle-31",
+   "titre": "Moulin parmi les arbres",
+   "salle": "marais",
+   "alt": "Aquarelle de Philippe Ballyot : moulin parmi les arbres et les maisons",
+   "orientation": "paysage",
+   "ratio": "2000 / 1333"
+  },
+  {
+   "num": "32",
+   "nom": "aquarelle-32",
+   "titre": "La tour blanche",
+   "salle": "marais",
+   "alt": "Aquarelle de Philippe Ballyot : tour blanche entre les arbres",
+   "orientation": "paysage",
+   "ratio": "2000 / 1337"
+  },
+  {
+   "num": "33",
+   "nom": "aquarelle-33",
+   "titre": "Maison entre les haies",
+   "salle": "marais",
+   "alt": "Aquarelle de Philippe Ballyot : maison entre les haies au bout d'un champ",
+   "orientation": "paysage",
+   "ratio": "2000 / 1481"
+  },
+  {
+   "num": "34",
+   "nom": "aquarelle-34",
+   "titre": "Plage dorée",
+   "salle": "soir",
+   "alt": "Aquarelle de Philippe Ballyot : plage et ganivelles dans la lumière dorée du soir",
+   "orientation": "paysage",
+   "ratio": "2000 / 1334"
+  },
+  {
+   "num": "35",
+   "nom": "aquarelle-35",
+   "titre": "La balise au couchant",
+   "salle": "soir",
+   "alt": "Aquarelle de Philippe Ballyot : coucher de soleil, deux silhouettes près d'une balise",
+   "orientation": "portrait",
+   "ratio": "1483 / 2000"
+  },
+  {
+   "num": "36",
+   "nom": "aquarelle-36",
+   "titre": "Port au soir",
+   "salle": "soir",
+   "alt": "Aquarelle de Philippe Ballyot : port au soir, couleurs franches et reflets",
+   "orientation": "paysage",
+   "ratio": "2000 / 1438"
+  }
+ ]
+}

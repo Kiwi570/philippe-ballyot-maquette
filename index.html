@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Philippe Ballyot, aquarelles de l&#39;île de Noirmoutier</title>
+<meta name="description" content="Les aquarelles de Philippe Ballyot : la lumière et les couleurs de l&#39;île de Noirmoutier, qu&#39;il peint depuis plus de trente ans. Dix-huit expositions à Barbâtre depuis 2008.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://philippe-ballyot-maquette.vercel.app/">
+<style>:root{--fond:#F7F4EE;--texte:#1B2A33;--voile-fond:#16344A;--ouverture-fond:#F7F4EE;--menu-fond:#16344A}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/castoro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/albert-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F7F4EE">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Philippe Ballyot">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Philippe Ballyot, aquarelles de l&#39;île de Noirmoutier">
+<meta property="og:description" content="Les aquarelles de Philippe Ballyot : la lumière et les couleurs de l&#39;île de Noirmoutier, qu&#39;il peint depuis plus de trente ans. Dix-huit expositions à Barbâtre depuis 2008.">
+<meta property="og:url" content="https://philippe-ballyot-maquette.vercel.app/">
+<meta property="og:image" content="https://philippe-ballyot-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aquarelle de Philippe Ballyot : vieux gréement aux voiles rouges">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Philippe Ballyot","jobTitle":"Peintre aquarelliste","email":"mailto:ballyot@yahoo.fr","url":"https://philippe-ballyot-maquette.vercel.app/","description":"Peintre aquarelliste autodidacte : l'île de Noirmoutier, les Yvelines et l'Oise, à l'atelier et sur le motif."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="glisse" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="64" height="64"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo.svg" alt="" width="72" height="72" data-ouverture-objet>
+  <p class="ouverture-nom"><span class="ouverture-nom-texte">Philippe Ballyot</span></p>
+  <svg class="ouverture-trait" viewBox="0 0 320 28" aria-hidden="true" focusable="false"><path d="M4 18 C 60 6, 120 26, 180 14 S 280 8, 316 16" /></svg>
+  <p class="ouverture-ligne">Aquarelles de l&#39;île de Noirmoutier</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Philippe Ballyot" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="logo-nom">Philippe Ballyot</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/aquarelles" data-libelle="Aquarelles">Aquarelles</a></li><li><a href="/l-artiste" data-libelle="L&#39;artiste">L&#39;artiste</a></li><li><a href="/expositions" data-libelle="Expositions">Expositions</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Écrire</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/aquarelles" class="menu-lien" data-libelle="Aquarelles">Aquarelles</a></li><li style="--i:2"><a href="/l-artiste" class="menu-lien" data-libelle="L&#39;artiste">L&#39;artiste</a></li><li style="--i:3"><a href="/expositions" class="menu-lien" data-libelle="Expositions">Expositions</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-contact"><a class="bouton" href="/contact" data-libelle="Contact">Lui écrire</a><span class="menu-email">ballyot@yahoo.fr</span></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="hero ecran" id="debut">
+  <div class="hero-texte">
+    <h1 class="hero-titre" data-anime="gsap"><span class="ligne-masque"><span class="hero-ligne">L&#39;île de Noirmoutier,</span></span><span class="ligne-masque"><span class="hero-ligne"><em>à l&#39;aquarelle</em></span></span></h1>
+    <p class="hero-intro" data-anime="gsap">Trente ans de lumière sur l&#39;île : les voiles, les dunes, les bois et les marais, peints à l&#39;atelier et sur le motif.</p>
+    <div class="hero-actions" data-anime="gsap">
+      <a href="/aquarelles" class="bouton" data-libelle="Aquarelles" data-action-principale data-survol="magnetique">Voir les aquarelles</a>
+      <p class="hero-info" data-info-cle><strong>Exposition d&#39;été à Barbâtre depuis 2008</strong><span>La dernière : du 17 au 23 août 2026</span></p>
+    </div>
+  </div>
+  <div class="hero-oeuvre" data-iris-centre>
+    <div class="feuille hero-feuille" data-effet="lavis">
+      <figure class="media hero-media" style="--cadrage:50% 50%;aspect-ratio:2000 / 1568">
+  <picture>
+    <img src="/assets/images/aquarelle-01-1600.webp" srcset="/assets/images/aquarelle-01-480.webp 480w, /assets/images/aquarelle-01-960.webp 960w, /assets/images/aquarelle-01-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 54vw" alt="Aquarelle de Philippe Ballyot : vieux gréement aux voiles rouges sur une mer calme, la côte au loin" width="1600" height="1254" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+    </div>
+    <p class="hero-legende" data-anime="gsap">N° 01 · Voiles rouges</p>
+  </div>
+</section>
+<section class="lumiere conteneur" id="lumiere">
+  <div class="lumiere-texte">
+    <h2 data-anime="lignes">Trente ans de lumière</h2>
+    <blockquote data-anime><p>«&nbsp;J&#39;ai toujours eu du plaisir à dessiner et peindre.&nbsp;»</p></blockquote>
+    <p data-anime>Peintre autodidacte, Philippe Ballyot peint à l&#39;atelier et sur le motif. Les Yvelines, l&#39;Oise, les villages des impressionnistes, et surtout l&#39;île de Noirmoutier, qui l&#39;inspire depuis plus de trente ans.</p>
+    <p data-anime><a href="/l-artiste" class="lien-fleche" data-libelle="L&#39;artiste">Son parcours</a></p>
+  </div>
+  <figure class="media lumiere-photo" data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/photo-chevalet-mobile-640.webp 640w, /assets/images/photo-chevalet-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 46vw">
+    <img src="/assets/images/photo-chevalet-1280.webp" srcset="/assets/images/photo-chevalet-640.webp 640w, /assets/images/photo-chevalet-1280.webp 1280w, /assets/images/photo-chevalet-1920.webp 1920w" sizes="(max-width: 760px) 92vw, 46vw" alt="Photo de Philippe Ballyot : chevalet planté au bord d&#39;un chenal, l&#39;aquarelle en cours face au petit port" width="1280" height="853" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Sur le motif, face au petit port</figcaption>
+</figure>
+</section>
+<section class="maree" id="maree" data-moment data-effet="maree" data-scene data-entete-cache aria-labelledby="maree-titre">
+  <div class="maree-cadre" data-collant>
+    <div class="maree-piste">
+      <img class="maree-pano" src="/assets/images/maree-pano-5900.webp" srcset="/assets/images/maree-pano-3933.webp 3933w, /assets/images/maree-pano-5900.webp 5900w" sizes="656vh" width="5900" height="900" alt="" loading="lazy" decoding="async">
+      <svg class="maree-eau" viewBox="0 0 5900 900" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="maree-fondu" gradientUnits="userSpaceOnUse" x1="-200" y1="0" x2="520" y2="0">
+      <stop offset="0" stop-color="#3f7596" stop-opacity="0"/><stop offset=".55" stop-color="#3f7596" stop-opacity=".45"/><stop offset="1" stop-color="#3f7596" stop-opacity=".7"/>
+    </linearGradient>
+    <linearGradient id="maree-reflet" gradientUnits="userSpaceOnUse" x1="-200" y1="0" x2="520" y2="0">
+      <stop offset="0" stop-color="#9cc0d3" stop-opacity="0"/><stop offset="1" stop-color="#9cc0d3" stop-opacity=".7"/>
+    </linearGradient>
+  </defs>
+  <g class="maree-eau-corps">
+    <path fill="url(#maree-fondu)" d="M-200 640 C 100 630, 300 650, 600 638 S 1100 626, 1400 640 S 2000 652, 2400 636 S 3100 626, 3500 640 S 4200 652, 4600 636 S 5400 630, 6800 640 L 6800 900 L -200 900 Z"/>
+    <path fill="url(#maree-reflet)" d="M-200 640 C 100 630, 300 650, 600 638 S 1100 626, 1400 640 S 2000 652, 2400 636 S 3100 626, 3500 640 S 4200 652, 4600 636 S 5400 630, 6800 640 L 6800 662 C 5600 654, 4800 662, 4000 656 S 2600 668, 1600 660 S 400 666, -200 664 Z"/>
+    <path fill="none" stroke="#ffffff" stroke-width="3" opacity=".5" d="M700 700 h 160 M1300 760 h 220 M1900 720 h 140 M2500 790 h 260 M3100 712 h 180 M3700 770 h 200 M4300 730 h 160 M4900 800 h 240 M5500 716 h 160"/>
+  </g>
+</svg>
+    </div>
+    <div class="maree-tete">
+      <h2 id="maree-titre">Marée basse</h2>
+      <p>Deux fois par jour, la mer découvre le passage du Gois, la route de 4,2 km qui mène à l&#39;île. Neuf balises-refuges la jalonnent : à chacune, une aquarelle.</p>
+    </div>
+    <div class="maree-cartes"><figure class="maree-carte maree-carte--paysage" data-balise="0">
+      <div class="maree-feuille"><figure class="media maree-oeuvre" style="--cadrage:50% 50%;aspect-ratio:2000 / 1453">
+  <picture>
+    <img src="/assets/images/aquarelle-09-1600.webp" srcset="/assets/images/aquarelle-09-480.webp 480w, /assets/images/aquarelle-09-960.webp 960w, /assets/images/aquarelle-09-1600.webp 1600w" sizes="(max-width: 760px) 84vw, 46vw" alt="Aquarelle de Philippe Ballyot : chemin de sable entre les dunes, vagues et piquets de bois" width="1600" height="1162" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+      <figcaption><span class="maree-num">N° 09 · Chemin dans la dune</span><span class="maree-salle">Plages et dunes</span></figcaption>
+    </figure><figure class="maree-carte maree-carte--paysage" data-balise="1">
+      <div class="maree-feuille"><figure class="media maree-oeuvre" style="--cadrage:50% 50%;aspect-ratio:1858 / 1239">
+  <picture>
+    <img src="/assets/images/aquarelle-04-1600.webp" srcset="/assets/images/aquarelle-04-480.webp 480w, /assets/images/aquarelle-04-960.webp 960w, /assets/images/aquarelle-04-1600.webp 1600w" sizes="(max-width: 760px) 84vw, 46vw" alt="Aquarelle de Philippe Ballyot : barques au mouillage devant un bourg et son clocher" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+      <figcaption><span class="maree-num">N° 04 · Barques au mouillage</span><span class="maree-salle">Voiles et ports</span></figcaption>
+    </figure><figure class="maree-carte maree-carte--paysage" data-balise="2">
+      <div class="maree-feuille"><figure class="media maree-oeuvre" style="--cadrage:50% 50%;aspect-ratio:2000 / 1512">
+  <picture>
+    <img src="/assets/images/aquarelle-28-1600.webp" srcset="/assets/images/aquarelle-28-480.webp 480w, /assets/images/aquarelle-28-960.webp 960w, /assets/images/aquarelle-28-1600.webp 1600w" sizes="(max-width: 760px) 84vw, 46vw" alt="Aquarelle de Philippe Ballyot : pont de pierre sur un étier, fleurs jaunes et promeneurs" width="1600" height="1210" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+      <figcaption><span class="maree-num">N° 28 · Le pont de pierre</span><span class="maree-salle">Marais et moulins</span></figcaption>
+    </figure><figure class="maree-carte maree-carte--paysage" data-balise="3">
+      <div class="maree-feuille"><figure class="media maree-oeuvre" style="--cadrage:50% 50%;aspect-ratio:1987 / 1480">
+  <picture>
+    <img src="/assets/images/aquarelle-20-1600.webp" srcset="/assets/images/aquarelle-20-480.webp 480w, /assets/images/aquarelle-20-960.webp 960w, /assets/images/aquarelle-20-1600.webp 1600w" sizes="(max-width: 760px) 84vw, 46vw" alt="Aquarelle de Philippe Ballyot : chemin sous les pins, ombres et soleil, la mer au bout" width="1600" height="1192" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+      <figcaption><span class="maree-num">N° 20 · Chemin sous les pins</span><span class="maree-salle">Bois et chemins</span></figcaption>
+    </figure><figure class="maree-carte maree-carte--paysage" data-balise="4">
+      <div class="maree-feuille"><figure class="media maree-oeuvre" style="--cadrage:50% 50%;aspect-ratio:2000 / 1492">
+  <picture>
+    <img src="/assets/images/aquarelle-10-1600.webp" srcset="/assets/images/aquarelle-10-480.webp 480w, /assets/images/aquarelle-10-960.webp 960w, /assets/images/aquarelle-10-1600.webp 1600w" sizes="(max-width: 760px) 84vw, 46vw" alt="Aquarelle de Philippe Ballyot : cabanes blanches au bord de l&#39;eau, deux cyclistes" width="1600" height="1194" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+      <figcaption><span class="maree-num">N° 10 · Cabanes et vélos</span><span class="maree-salle">Plages et dunes</span></figcaption>
+    </figure><figure class="maree-carte maree-carte--paysage" data-balise="5">
+      <div class="maree-feuille"><figure class="media maree-oeuvre" style="--cadrage:50% 50%;aspect-ratio:1671 / 1304">
+  <picture>
+    <img src="/assets/images/aquarelle-03-1600.webp" srcset="/assets/images/aquarelle-03-480.webp 480w, /assets/images/aquarelle-03-960.webp 960w, /assets/images/aquarelle-03-1600.webp 1600w" sizes="(max-width: 760px) 84vw, 46vw" alt="Aquarelle de Philippe Ballyot : voiliers anciens aux voiles blanches et rouges, pavillons au vent" width="1600" height="1249" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+      <figcaption><span class="maree-num">N° 03 · Vieux gréements</span><span class="maree-salle">Voiles et ports</span></figcaption>
+    </figure><figure class="maree-carte maree-carte--portrait" data-balise="6">
+      <div class="maree-feuille"><figure class="media maree-oeuvre" style="--cadrage:50% 50%;aspect-ratio:1444 / 2000">
+  <picture>
+    <img src="/assets/images/aquarelle-29-1600.webp" srcset="/assets/images/aquarelle-29-480.webp 480w, /assets/images/aquarelle-29-960.webp 960w, /assets/images/aquarelle-29-1600.webp 1600w" sizes="(max-width: 760px) 84vw, 46vw" alt="Aquarelle de Philippe Ballyot : maison reflétée dans un canal bordé de roseaux dorés" width="1600" height="2216" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+      <figcaption><span class="maree-num">N° 29 · Reflets dans l&#39;étier</span><span class="maree-salle">Marais et moulins</span></figcaption>
+    </figure><figure class="maree-carte maree-carte--paysage" data-balise="7">
+      <div class="maree-feuille"><figure class="media maree-oeuvre" style="--cadrage:50% 50%;aspect-ratio:1978 / 1319">
+  <picture>
+    <img src="/assets/images/aquarelle-30-1600.webp" srcset="/assets/images/aquarelle-30-480.webp 480w, /assets/images/aquarelle-30-960.webp 960w, /assets/images/aquarelle-30-1600.webp 1600w" sizes="(max-width: 760px) 84vw, 46vw" alt="Aquarelle de Philippe Ballyot : moulin blanc sur une colline verte" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+      <figcaption><span class="maree-num">N° 30 · Moulin sur la colline</span><span class="maree-salle">Marais et moulins</span></figcaption>
+    </figure><figure class="maree-carte maree-carte--portrait" data-balise="8">
+      <div class="maree-feuille"><figure class="media maree-oeuvre" style="--cadrage:50% 50%;aspect-ratio:1483 / 2000">
+  <picture>
+    <img src="/assets/images/aquarelle-35-1600.webp" srcset="/assets/images/aquarelle-35-480.webp 480w, /assets/images/aquarelle-35-960.webp 960w, /assets/images/aquarelle-35-1600.webp 1600w" sizes="(max-width: 760px) 84vw, 46vw" alt="Aquarelle de Philippe Ballyot : coucher de soleil, deux silhouettes près d&#39;une balise" width="1600" height="2158" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+      <figcaption><span class="maree-num">N° 35 · La balise au couchant</span><span class="maree-salle">Lumières du soir</span></figcaption>
+    </figure></div>
+    <div class="maree-fin">
+      <h3>Au bout du Gois, Barbâtre</h3>
+      <p>Philippe Ballyot y a exposé dix-huit fois depuis 2008, au cœur de l&#39;été. La dernière exposition s&#39;est tenue du 17 au 23 août 2026, salle des Bourguignottes.</p>
+      <p class="maree-fin-actions"><a href="/aquarelles" class="bouton" data-libelle="Aquarelles">Les 36 aquarelles</a><a href="/expositions" class="bouton bouton--contour" data-libelle="Expositions">Les expositions</a></p>
+    </div>
+    <div class="maree-route" aria-hidden="true">
+      <span class="maree-route-bout">Continent</span>
+      <span class="maree-route-ligne"><span class="maree-route-balises"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="maree-route-point"></span></span>
+      <span class="maree-route-bout">Barbâtre</span>
+    </div>
+  </div>
+</section>
+<section class="salles" id="salles">
+  <div class="conteneur salles-tete">
+    <h2 data-anime="lignes">Cinq salles</h2>
+    <p data-anime>Trente-six aquarelles, rangées comme on se promène sur l&#39;île.</p>
+  </div>
+  <ul class="conteneur salles-liste" data-anime="cascade">
+    <li class="salle-carte salle-carte--voiles">
+        <a href="/aquarelles#voiles" data-libelle="Aquarelles">
+          <span class="feuille salle-feuille"><figure class="media salle-media" style="--cadrage:50% 50%;aspect-ratio:2000 / 1434">
+  <picture>
+    <img src="/assets/images/aquarelle-02-1600.webp" srcset="/assets/images/aquarelle-02-480.webp 480w, /assets/images/aquarelle-02-960.webp 960w, /assets/images/aquarelle-02-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 22vw" alt="" width="1600" height="1147" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+          <span class="salle-nom">Voiles et ports</span>
+          <span class="salle-compte">8 aquarelles</span>
+        </a>
+      </li><li class="salle-carte salle-carte--plages">
+        <a href="/aquarelles#plages" data-libelle="Aquarelles">
+          <span class="feuille salle-feuille"><figure class="media salle-media" style="--cadrage:50% 50%;aspect-ratio:2000 / 1575">
+  <picture>
+    <img src="/assets/images/aquarelle-12-1600.webp" srcset="/assets/images/aquarelle-12-480.webp 480w, /assets/images/aquarelle-12-960.webp 960w, /assets/images/aquarelle-12-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 22vw" alt="" width="1600" height="1260" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+          <span class="salle-nom">Plages et dunes</span>
+          <span class="salle-compte">11 aquarelles</span>
+        </a>
+      </li><li class="salle-carte salle-carte--bois">
+        <a href="/aquarelles#bois" data-libelle="Aquarelles">
+          <span class="feuille salle-feuille"><figure class="media salle-media" style="--cadrage:50% 50%;aspect-ratio:1326 / 1841">
+  <picture>
+    <img src="/assets/images/aquarelle-21-1600.webp" srcset="/assets/images/aquarelle-21-480.webp 480w, /assets/images/aquarelle-21-960.webp 960w, /assets/images/aquarelle-21-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 22vw" alt="" width="1600" height="2221" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+          <span class="salle-nom">Bois et chemins</span>
+          <span class="salle-compte">8 aquarelles</span>
+        </a>
+      </li><li class="salle-carte salle-carte--marais">
+        <a href="/aquarelles#marais" data-libelle="Aquarelles">
+          <span class="feuille salle-feuille"><figure class="media salle-media" style="--cadrage:50% 50%;aspect-ratio:2000 / 1333">
+  <picture>
+    <img src="/assets/images/aquarelle-31-1600.webp" srcset="/assets/images/aquarelle-31-480.webp 480w, /assets/images/aquarelle-31-960.webp 960w, /assets/images/aquarelle-31-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 22vw" alt="" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+          <span class="salle-nom">Marais et moulins</span>
+          <span class="salle-compte">6 aquarelles</span>
+        </a>
+      </li><li class="salle-carte salle-carte--soir">
+        <a href="/aquarelles#soir" data-libelle="Aquarelles">
+          <span class="feuille salle-feuille"><figure class="media salle-media" style="--cadrage:50% 50%;aspect-ratio:2000 / 1438">
+  <picture>
+    <img src="/assets/images/aquarelle-36-1600.webp" srcset="/assets/images/aquarelle-36-480.webp 480w, /assets/images/aquarelle-36-960.webp 960w, /assets/images/aquarelle-36-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 22vw" alt="" width="1600" height="1150" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+          <span class="salle-nom">Lumières du soir</span>
+          <span class="salle-compte">3 aquarelles</span>
+        </a>
+      </li>
+  </ul>
+</section>
+<section class="barbatre" id="barbatre">
+  <div class="conteneur barbatre-grille">
+    <div class="barbatre-texte">
+      <h2 data-anime="lignes">Barbâtre, au mois d&#39;août</h2>
+      <p data-anime>Depuis 2008, il expose ses aquarelles à Barbâtre : à la mairie, à la salle Océane, aux Noures et, ces dernières années, à la salle des Bourguignottes.</p>
+      <p class="barbatre-compte" data-anime><span class="barbatre-chiffre">18</span> expositions depuis 2008</p>
+      <p data-anime><a href="/expositions" class="lien-fleche" data-libelle="Expositions">Toutes les expositions</a></p>
+    </div>
+    <div class="barbatre-fiche" data-anime>
+      <p class="barbatre-surtitre">Dernière exposition <span class="pastille">Terminée</span></p>
+      <p class="barbatre-dates">17 au 23 août 2026</p>
+      <p>Salle des Bourguignottes, Barbâtre<br>10 h 30-12 h 30 et 16 h 30-19 h</p>
+      <p class="barbatre-prochaine">Prochaine exposition : pas encore annoncée.</p>
+    </div>
+    <div class="barbatre-affiches" data-anime="cascade" aria-label="Affiches des expositions">
+      <a class="affiche" href="/expositions#expo-2024" data-libelle="Expositions" aria-label="Exposition 2024"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2024-1200.webp" srcset="/assets/images/affiche-2024-320.webp 320w, /assets/images/affiche-2024-640.webp 640w, /assets/images/affiche-2024-1200.webp 1200w" sizes="160px" alt="Affiche de l&#39;exposition de Barbâtre 2024" width="1200" height="1799" loading="lazy" decoding="async">
+  </picture>
+</figure></a><a class="affiche" href="/expositions#expo-2025" data-libelle="Expositions" aria-label="Exposition 2025"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2025-1200.webp" srcset="/assets/images/affiche-2025-320.webp 320w, /assets/images/affiche-2025-640.webp 640w, /assets/images/affiche-2025-1200.webp 1200w" sizes="160px" alt="Affiche de l&#39;exposition de Barbâtre 2025" width="1200" height="1799" loading="lazy" decoding="async">
+  </picture>
+</figure></a><a class="affiche" href="/expositions#expo-2026" data-libelle="Expositions" aria-label="Exposition 2026"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2026-1200.webp" srcset="/assets/images/affiche-2026-320.webp 320w, /assets/images/affiche-2026-640.webp 640w, /assets/images/affiche-2026-1200.webp 1200w" sizes="160px" alt="Affiche de l&#39;exposition de Barbâtre 2026" width="1200" height="1675" loading="lazy" decoding="async">
+  </picture>
+</figure></a>
+    </div>
+  </div>
+</section>
+<section class="fin-accueil" id="fin">
+  <figure class="media fin-fond" data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/photo-estran-soleil-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/photo-estran-soleil-1280.webp" srcset="/assets/images/photo-estran-soleil-640.webp 640w, /assets/images/photo-estran-soleil-1280.webp 1280w" sizes="100vw" alt="Photo de Philippe Ballyot : soleil couchant sur l&#39;estran mouillé" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <div class="fin-contenu conteneur">
+    <h2 data-anime="lignes">Une aquarelle vous plaît ?</h2>
+    <p data-anime>Les prix ne sont pas affichés : écrivez à Philippe Ballyot pour connaître le prix et les dimensions de l&#39;aquarelle qui vous plaît.</p>
+    <p class="fin-actions" data-anime><a href="/contact" class="bouton bouton--clair" data-libelle="Contact">Demander une aquarelle</a><a href="/aquarelles" class="bouton bouton--contour" data-libelle="Aquarelles">Parcourir les salles</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom" data-effet="signature"><span class="signature-texte">Ph. Ballyot</span><svg class="signature-trait" viewBox="0 0 320 28" aria-hidden="true" focusable="false"><path d="M4 18 C 60 6, 120 26, 180 14 S 280 8, 316 16" /></svg></p>
+      <p>Aquarelles de l&#39;île de Noirmoutier, des Yvelines et de l&#39;Oise. Dix-huit expositions à Barbâtre depuis 2008.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/aquarelles" data-libelle="Aquarelles">Aquarelles</a></li><li><a href="/l-artiste" data-libelle="L&#39;artiste">L&#39;artiste</a></li><li><a href="/expositions" data-libelle="Expositions">Expositions</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>E-mail</strong></p>
+      <p><a class="pied-email" href="mailto:ballyot@yahoo.fr">ballyot@yahoo.fr</a></p>
+      <p><a href="#haut" data-sans-transition>Retour en haut</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette : les informations marquées « à compléter » seront fournies par l&#39;artiste.</p><p>Mentions légales (à compléter) · Politique de confidentialité (à compléter) · © Philippe Ballyot</p></div>
+</footer>
+<div data-barre-fixe>
+  <a href="/aquarelles" class="bouton bouton--contour" data-libelle="Aquarelles">Voir les aquarelles</a>
+  <a href="/contact" class="bouton" data-libelle="Contact">Lui écrire</a>
+</div>
+</body>
+</html>

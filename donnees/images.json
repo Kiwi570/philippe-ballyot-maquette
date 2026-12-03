@@ -1,0 +1,5212 @@
+{
+  "aquarelle-01": {
+    "nom": "aquarelle-01",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-50.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : vieux gréement aux voiles rouges sur une mer calme, la côte au loin",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "d701b0f6babcaf40",
+    "ratio": "2000:1568",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "66% 63%",
+    "sujet": {
+      "x": 44.1,
+      "y": 32.5,
+      "l": 44.4,
+      "h": 49.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.82,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.78,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.5,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1568,
+      "source": [
+        2000,
+        1568
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-01-480.webp",
+      "aquarelle-01-960.webp",
+      "aquarelle-01-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-01-480.webp": 16466,
+      "aquarelle-01-960.webp": 56584,
+      "aquarelle-01-1600.webp": 138936
+    },
+    "media": "c.media({ nom: 'aquarelle-01', alt: \"Aquarelle de Philippe Ballyot : vieux gréement aux voiles rouges sur une mer calme, la côte au loin\", cadrage: '66% 63%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1568' })"
+  },
+  "aquarelle-02": {
+    "nom": "aquarelle-02",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-47.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : port aux maisons blanches et toits de tuiles, voilier à voile rouge et pavois",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "3b2324ec4644ae53",
+    "ratio": "2000:1434",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "47% 45%",
+    "sujet": {
+      "x": 10.6,
+      "y": 22.9,
+      "l": 63,
+      "h": 44.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.63,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.59,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.52,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1434,
+      "source": [
+        2000,
+        1434
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-02-480.webp",
+      "aquarelle-02-960.webp",
+      "aquarelle-02-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-02-480.webp": 37536,
+      "aquarelle-02-960.webp": 152248,
+      "aquarelle-02-1600.webp": 275286
+    },
+    "media": "c.media({ nom: 'aquarelle-02', alt: \"Aquarelle de Philippe Ballyot : port aux maisons blanches et toits de tuiles, voilier à voile rouge et pavois\", cadrage: '47% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1434' })"
+  },
+  "aquarelle-03": {
+    "nom": "aquarelle-03",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-64.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : voiliers anciens aux voiles blanches et rouges, pavillons au vent",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "82a0164a5cb53df0",
+    "ratio": "1671:1304",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "65% 51%",
+    "sujet": {
+      "x": 56.5,
+      "y": 12.9,
+      "l": 34.9,
+      "h": 68.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.77,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.7,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.46,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.46,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1671,
+      "height": 1304,
+      "source": [
+        1671,
+        1304
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-03-480.webp",
+      "aquarelle-03-960.webp",
+      "aquarelle-03-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-03-480.webp": 19866,
+      "aquarelle-03-960.webp": 106054,
+      "aquarelle-03-1600.webp": 264120
+    },
+    "media": "c.media({ nom: 'aquarelle-03', alt: \"Aquarelle de Philippe Ballyot : voiliers anciens aux voiles blanches et rouges, pavillons au vent\", cadrage: '65% 51%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1671 / 1304' })"
+  },
+  "aquarelle-04": {
+    "nom": "aquarelle-04",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-62.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : barques au mouillage devant un bourg et son clocher",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "bc2628d21eddf327",
+    "ratio": "1858:1239",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "59% 55%",
+    "sujet": {
+      "x": 30.9,
+      "y": 42.6,
+      "l": 47.1,
+      "h": 25
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.61,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.61,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1858,
+      "height": 1239,
+      "source": [
+        1858,
+        1239
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-04-480.webp",
+      "aquarelle-04-960.webp",
+      "aquarelle-04-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-04-480.webp": 31502,
+      "aquarelle-04-960.webp": 131980,
+      "aquarelle-04-1600.webp": 289600
+    },
+    "media": "c.media({ nom: 'aquarelle-04', alt: \"Aquarelle de Philippe Ballyot : barques au mouillage devant un bourg et son clocher\", cadrage: '59% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1858 / 1239' })"
+  },
+  "aquarelle-05": {
+    "nom": "aquarelle-05",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-63.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : voilier amarré le long d'une estacade en bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "70817f97ecc39118",
+    "ratio": "1846:1231",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "41% 71%",
+    "sujet": {
+      "x": 17.7,
+      "y": 58.9,
+      "l": 31.6,
+      "h": 27
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.8,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.78,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1846,
+      "height": 1231,
+      "source": [
+        1846,
+        1231
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-05-480.webp",
+      "aquarelle-05-960.webp",
+      "aquarelle-05-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-05-480.webp": 31078,
+      "aquarelle-05-960.webp": 130174,
+      "aquarelle-05-1600.webp": 291320
+    },
+    "media": "c.media({ nom: 'aquarelle-05', alt: \"Aquarelle de Philippe Ballyot : voilier amarré le long d'une estacade en bois\", cadrage: '41% 71%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1846 / 1231' })"
+  },
+  "aquarelle-06": {
+    "nom": "aquarelle-06",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-49.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : voiles rouges dans une mer agitée sous un ciel d'orage",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a455ff84c2959c92",
+    "ratio": "2000:1333",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "47% 45%",
+    "sujet": {
+      "x": 32.4,
+      "y": 33.8,
+      "l": 38.2,
+      "h": 22.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.73,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.56,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.51,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-06-480.webp",
+      "aquarelle-06-960.webp",
+      "aquarelle-06-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-06-480.webp": 30896,
+      "aquarelle-06-960.webp": 127842,
+      "aquarelle-06-1600.webp": 288858
+    },
+    "media": "c.media({ nom: 'aquarelle-06', alt: \"Aquarelle de Philippe Ballyot : voiles rouges dans une mer agitée sous un ciel d'orage\", cadrage: '47% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1333' })"
+  },
+  "aquarelle-07": {
+    "nom": "aquarelle-07",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-37.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : port aux couleurs vives, barques et reflets",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "debd98cdbf5c2393",
+    "ratio": "2000:1534",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "44% 49%",
+    "sujet": {
+      "x": 32.4,
+      "y": 38.2,
+      "l": 23.5,
+      "h": 22.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1534,
+      "source": [
+        2000,
+        1534
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-07-480.webp",
+      "aquarelle-07-960.webp",
+      "aquarelle-07-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-07-480.webp": 53944,
+      "aquarelle-07-960.webp": 213786,
+      "aquarelle-07-1600.webp": 304948
+    },
+    "media": "c.media({ nom: 'aquarelle-07', alt: \"Aquarelle de Philippe Ballyot : port aux couleurs vives, barques et reflets\", cadrage: '44% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1534' })"
+  },
+  "aquarelle-08": {
+    "nom": "aquarelle-08",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-44.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : voilier échoué sur le sable, moulins à l'horizon",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "eda4c802c61b22f7",
+    "ratio": "2000:1333",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "54% 66%",
+    "sujet": {
+      "x": 29.4,
+      "y": 42.6,
+      "l": 61.8,
+      "h": 47.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.84,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.63,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.62,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.45,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-08-480.webp",
+      "aquarelle-08-960.webp",
+      "aquarelle-08-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-08-480.webp": 18848,
+      "aquarelle-08-960.webp": 95460,
+      "aquarelle-08-1600.webp": 227354
+    },
+    "media": "c.media({ nom: 'aquarelle-08', alt: \"Aquarelle de Philippe Ballyot : voilier échoué sur le sable, moulins à l'horizon\", cadrage: '54% 66%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1333' })"
+  },
+  "aquarelle-09": {
+    "nom": "aquarelle-09",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-43.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : chemin de sable entre les dunes, vagues et piquets de bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "76878535c2833cbd",
+    "ratio": "2000:1453",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "59% 52%",
+    "sujet": {
+      "x": 36.8,
+      "y": 36.8,
+      "l": 44.1,
+      "h": 29.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.81,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.78,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1453,
+      "source": [
+        2000,
+        1453
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-09-480.webp",
+      "aquarelle-09-960.webp",
+      "aquarelle-09-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-09-480.webp": 26050,
+      "aquarelle-09-960.webp": 117838,
+      "aquarelle-09-1600.webp": 264122
+    },
+    "media": "c.media({ nom: 'aquarelle-09', alt: \"Aquarelle de Philippe Ballyot : chemin de sable entre les dunes, vagues et piquets de bois\", cadrage: '59% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1453' })"
+  },
+  "aquarelle-10": {
+    "nom": "aquarelle-10",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-52.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : cabanes blanches au bord de l'eau, deux cyclistes",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c94f9752d6e48f77",
+    "ratio": "2000:1492",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "65% 50%",
+    "sujet": {
+      "x": 38.2,
+      "y": 35.9,
+      "l": 61.4,
+      "h": 27.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.85,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.74,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.71,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.5,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1492,
+      "source": [
+        2000,
+        1492
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-10-480.webp",
+      "aquarelle-10-960.webp",
+      "aquarelle-10-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-10-480.webp": 18444,
+      "aquarelle-10-960.webp": 80600,
+      "aquarelle-10-1600.webp": 188488
+    },
+    "media": "c.media({ nom: 'aquarelle-10', alt: \"Aquarelle de Philippe Ballyot : cabanes blanches au bord de l'eau, deux cyclistes\", cadrage: '65% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1492' })"
+  },
+  "aquarelle-11": {
+    "nom": "aquarelle-11",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-38.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : plage aux catamarans, voile jaune et bleue, tracteur rouge",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "cd030950908a778d",
+    "ratio": "2000:1444",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "33% 66%",
+    "sujet": {
+      "x": 23.5,
+      "y": 54.4,
+      "l": 17.6,
+      "h": 22.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.61,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.34,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1444,
+      "source": [
+        2000,
+        1444
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-11-480.webp",
+      "aquarelle-11-960.webp",
+      "aquarelle-11-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-11-480.webp": 39184,
+      "aquarelle-11-960.webp": 170702,
+      "aquarelle-11-1600.webp": 294072
+    },
+    "media": "c.media({ nom: 'aquarelle-11', alt: \"Aquarelle de Philippe Ballyot : plage aux catamarans, voile jaune et bleue, tracteur rouge\", cadrage: '33% 66%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1444' })"
+  },
+  "aquarelle-12": {
+    "nom": "aquarelle-12",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-36.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : sentier de dune entre les ganivelles et les fleurs",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1d80ff6cb0f8586f",
+    "ratio": "2000:1575",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "56% 45%",
+    "sujet": {
+      "x": 35.3,
+      "y": 29.4,
+      "l": 48.5,
+      "h": 30.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.75,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.53,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1575,
+      "source": [
+        2000,
+        1575
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-12-480.webp",
+      "aquarelle-12-960.webp",
+      "aquarelle-12-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-12-480.webp": 45676,
+      "aquarelle-12-960.webp": 180270,
+      "aquarelle-12-1600.webp": 283068
+    },
+    "media": "c.media({ nom: 'aquarelle-12', alt: \"Aquarelle de Philippe Ballyot : sentier de dune entre les ganivelles et les fleurs\", cadrage: '56% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1575' })"
+  },
+  "aquarelle-13": {
+    "nom": "aquarelle-13",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-58.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : passage dans la dune bordé de ganivelles, la mer derrière",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f1afa195c973c7ee",
+    "ratio": "1958:1305",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "53% 64%",
+    "sujet": {
+      "x": 4.4,
+      "y": 41.7,
+      "l": 92.4,
+      "h": 58.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1958,
+      "height": 1305,
+      "source": [
+        1958,
+        1305
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-13-480.webp",
+      "aquarelle-13-960.webp",
+      "aquarelle-13-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-13-480.webp": 25668,
+      "aquarelle-13-960.webp": 105568,
+      "aquarelle-13-1600.webp": 255740
+    },
+    "media": "c.media({ nom: 'aquarelle-13', alt: \"Aquarelle de Philippe Ballyot : passage dans la dune bordé de ganivelles, la mer derrière\", cadrage: '53% 64%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1958 / 1305' })"
+  },
+  "aquarelle-14": {
+    "nom": "aquarelle-14",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-60.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : ganivelles et maison au bord d'une plage",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c4f253e2bfd5643b",
+    "ratio": "1831:1345",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "40% 48%",
+    "sujet": {
+      "x": 27.9,
+      "y": 36.8,
+      "l": 25,
+      "h": 22.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.81,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.7,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.48,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1831,
+      "height": 1345,
+      "source": [
+        1831,
+        1345
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-14-480.webp",
+      "aquarelle-14-960.webp",
+      "aquarelle-14-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-14-480.webp": 46116,
+      "aquarelle-14-960.webp": 163906,
+      "aquarelle-14-1600.webp": 265210
+    },
+    "media": "c.media({ nom: 'aquarelle-14', alt: \"Aquarelle de Philippe Ballyot : ganivelles et maison au bord d'une plage\", cadrage: '40% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1831 / 1345' })"
+  },
+  "aquarelle-15": {
+    "nom": "aquarelle-15",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-55.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : plage, rochers et bois vert au-dessus de l'anse",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d063cc12eb569fb1",
+    "ratio": "2000:1512",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "49% 62%",
+    "sujet": {
+      "x": 22.1,
+      "y": 42.6,
+      "l": 42.6,
+      "h": 38.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.79,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.72,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.51,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1512,
+      "source": [
+        2000,
+        1512
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-15-480.webp",
+      "aquarelle-15-960.webp",
+      "aquarelle-15-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-15-480.webp": 18758,
+      "aquarelle-15-960.webp": 75360,
+      "aquarelle-15-1600.webp": 157974
+    },
+    "media": "c.media({ nom: 'aquarelle-15', alt: \"Aquarelle de Philippe Ballyot : plage, rochers et bois vert au-dessus de l'anse\", cadrage: '49% 62%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1512' })"
+  },
+  "aquarelle-16": {
+    "nom": "aquarelle-16",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-34.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : la plage vue entre les arbres, une cabine et des promeneurs",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6e25a3a0d61df947",
+    "ratio": "2000:1333",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "41% 60%",
+    "sujet": {
+      "x": 14.7,
+      "y": 30.9,
+      "l": 55.9,
+      "h": 55.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-16-480.webp",
+      "aquarelle-16-960.webp",
+      "aquarelle-16-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-16-480.webp": 37352,
+      "aquarelle-16-960.webp": 146958,
+      "aquarelle-16-1600.webp": 297000
+    },
+    "media": "c.media({ nom: 'aquarelle-16', alt: \"Aquarelle de Philippe Ballyot : la plage vue entre les arbres, une cabine et des promeneurs\", cadrage: '41% 60%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1333' })"
+  },
+  "aquarelle-17": {
+    "nom": "aquarelle-17",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-35.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : vague qui se brise sur la digue, moulin sur la côte",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "fc297d7ac6968927",
+    "ratio": "2000:1333",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "48% 49%",
+    "sujet": {
+      "x": 14.7,
+      "y": 10.3,
+      "l": 77.9,
+      "h": 80.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.47,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-17-480.webp",
+      "aquarelle-17-960.webp",
+      "aquarelle-17-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-17-480.webp": 20028,
+      "aquarelle-17-960.webp": 78490,
+      "aquarelle-17-1600.webp": 180204
+    },
+    "media": "c.media({ nom: 'aquarelle-17', alt: \"Aquarelle de Philippe Ballyot : vague qui se brise sur la digue, moulin sur la côte\", cadrage: '48% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1333' })"
+  },
+  "aquarelle-18": {
+    "nom": "aquarelle-18",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-32.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : banc face à la mer, une île et son phare au loin",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a0440e57c3730835",
+    "ratio": "2000:1417",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "58% 56%",
+    "sujet": {
+      "x": 35.3,
+      "y": 39.7,
+      "l": 44.1,
+      "h": 30.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.78,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1417,
+      "source": [
+        2000,
+        1417
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-18-480.webp",
+      "aquarelle-18-960.webp",
+      "aquarelle-18-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-18-480.webp": 30650,
+      "aquarelle-18-960.webp": 134164,
+      "aquarelle-18-1600.webp": 289122
+    },
+    "media": "c.media({ nom: 'aquarelle-18', alt: \"Aquarelle de Philippe Ballyot : banc face à la mer, une île et son phare au loin\", cadrage: '58% 56%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1417' })"
+  },
+  "aquarelle-19": {
+    "nom": "aquarelle-19",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-2.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : pins, rochers et cabines de plage au bord de l'eau",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "090ccbc21c7f70f2",
+    "ratio": "1396:2000",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "55% 45%",
+    "sujet": {
+      "x": 42.6,
+      "y": 30.9,
+      "l": 23.5,
+      "h": 26.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.53,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.5,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1396,
+      "height": 2000,
+      "source": [
+        1396,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,15 fois (source de 1396 px après recadrage)"
+    ],
+    "fichiers": [
+      "aquarelle-19-480.webp",
+      "aquarelle-19-960.webp",
+      "aquarelle-19-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-19-480.webp": 34836,
+      "aquarelle-19-960.webp": 89032,
+      "aquarelle-19-1600.webp": 174198
+    },
+    "media": "c.media({ nom: 'aquarelle-19', alt: \"Aquarelle de Philippe Ballyot : pins, rochers et cabines de plage au bord de l'eau\", cadrage: '55% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1396 / 2000' })"
+  },
+  "aquarelle-20": {
+    "nom": "aquarelle-20",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-56.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : chemin sous les pins, ombres et soleil, la mer au bout",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "f045912d5e2e0bbe",
+    "ratio": "1987:1480",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 41.2,
+      "y": 39.7,
+      "l": 17.6,
+      "h": 23.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1987,
+      "height": 1480,
+      "source": [
+        1987,
+        1480
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-20-480.webp",
+      "aquarelle-20-960.webp",
+      "aquarelle-20-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-20-480.webp": 53342,
+      "aquarelle-20-960.webp": 186716,
+      "aquarelle-20-1600.webp": 297468
+    },
+    "media": "c.media({ nom: 'aquarelle-20', alt: \"Aquarelle de Philippe Ballyot : chemin sous les pins, ombres et soleil, la mer au bout\", cadrage: '50% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1987 / 1480' })"
+  },
+  "aquarelle-21": {
+    "nom": "aquarelle-21",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-61.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : allée de pins dans la lumière jaune",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "eeed084029c44f1f",
+    "ratio": "1326:1841",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "54% 55%",
+    "sujet": {
+      "x": 36.8,
+      "y": 41.2,
+      "l": 33.8,
+      "h": 27.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1326,
+      "height": 1841,
+      "source": [
+        1326,
+        1841
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1326 px après recadrage)"
+    ],
+    "fichiers": [
+      "aquarelle-21-480.webp",
+      "aquarelle-21-960.webp",
+      "aquarelle-21-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-21-480.webp": 119292,
+      "aquarelle-21-960.webp": 290742,
+      "aquarelle-21-1600.webp": 408744
+    },
+    "media": "c.media({ nom: 'aquarelle-21', alt: \"Aquarelle de Philippe Ballyot : allée de pins dans la lumière jaune\", cadrage: '54% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1326 / 1841' })"
+  },
+  "aquarelle-22": {
+    "nom": "aquarelle-22",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-42.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : sous-bois de pins aux tons d'ocre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9897dbb779db8a86",
+    "ratio": "1333:2000",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "65% 72%",
+    "sujet": {
+      "x": 32.4,
+      "y": 48.5,
+      "l": 64.7,
+      "h": 47.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,2 fois (source de 1333 px après recadrage)"
+    ],
+    "fichiers": [
+      "aquarelle-22-480.webp",
+      "aquarelle-22-960.webp",
+      "aquarelle-22-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-22-480.webp": 76126,
+      "aquarelle-22-960.webp": 234038,
+      "aquarelle-22-1600.webp": 294434
+    },
+    "media": "c.media({ nom: 'aquarelle-22', alt: \"Aquarelle de Philippe Ballyot : sous-bois de pins aux tons d'ocre\", cadrage: '65% 72%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1333 / 2000' })"
+  },
+  "aquarelle-23": {
+    "nom": "aquarelle-23",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-66.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : chemin forestier vert et bleu",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "4ed1d36606c11da4",
+    "ratio": "1396:1396",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "48% 58%",
+    "sujet": {
+      "x": 25,
+      "y": 39.7,
+      "l": 47.1,
+      "h": 35.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1396,
+      "height": 1396,
+      "source": [
+        1396,
+        1396
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,15 fois (source de 1396 px après recadrage)"
+    ],
+    "fichiers": [
+      "aquarelle-23-480.webp",
+      "aquarelle-23-960.webp",
+      "aquarelle-23-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-23-480.webp": 65654,
+      "aquarelle-23-960.webp": 204530,
+      "aquarelle-23-1600.webp": 294604
+    },
+    "media": "c.media({ nom: 'aquarelle-23', alt: \"Aquarelle de Philippe Ballyot : chemin forestier vert et bleu\", cadrage: '48% 58%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1396 / 1396' })"
+  },
+  "aquarelle-24": {
+    "nom": "aquarelle-24",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-31.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : lisière de chênes verts au bord de la mer",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5c0f0c60aa8767c3",
+    "ratio": "2000:1447",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "58% 61%",
+    "sujet": {
+      "x": 36.8,
+      "y": 38.2,
+      "l": 51.5,
+      "h": 52.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1447,
+      "source": [
+        2000,
+        1447
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-24-480.webp",
+      "aquarelle-24-960.webp",
+      "aquarelle-24-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-24-480.webp": 50012,
+      "aquarelle-24-960.webp": 172844,
+      "aquarelle-24-1600.webp": 288156
+    },
+    "media": "c.media({ nom: 'aquarelle-24', alt: \"Aquarelle de Philippe Ballyot : lisière de chênes verts au bord de la mer\", cadrage: '58% 61%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1447' })"
+  },
+  "aquarelle-25": {
+    "nom": "aquarelle-25",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-40.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : chemin entre les arbres vers une maison",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6c5de3926a699e7b",
+    "ratio": "2000:1334",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "44% 57%",
+    "sujet": {
+      "x": 33.8,
+      "y": 44.1,
+      "l": 19.1,
+      "h": 25
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1334,
+      "source": [
+        2000,
+        1334
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-25-480.webp",
+      "aquarelle-25-960.webp",
+      "aquarelle-25-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-25-480.webp": 47234,
+      "aquarelle-25-960.webp": 179066,
+      "aquarelle-25-1600.webp": 291132
+    },
+    "media": "c.media({ nom: 'aquarelle-25', alt: \"Aquarelle de Philippe Ballyot : chemin entre les arbres vers une maison\", cadrage: '44% 57%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1334' })"
+  },
+  "aquarelle-26": {
+    "nom": "aquarelle-26",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-59.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : ruelle vers la mer, porte rouge et grand arbre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6ccc58335c1f0931",
+    "ratio": "1320:1917",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "77% 71%",
+    "sujet": {
+      "x": 69.7,
+      "y": 62.6,
+      "l": 29,
+      "h": 32.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.64,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.45,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1917,
+      "source": [
+        1320,
+        1917
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "aquarelle-26-480.webp",
+      "aquarelle-26-960.webp",
+      "aquarelle-26-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-26-480.webp": 58758,
+      "aquarelle-26-960.webp": 140338,
+      "aquarelle-26-1600.webp": 248968
+    },
+    "media": "c.media({ nom: 'aquarelle-26', alt: \"Aquarelle de Philippe Ballyot : ruelle vers la mer, porte rouge et grand arbre\", cadrage: '77% 71%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1320 / 1917' })"
+  },
+  "aquarelle-27": {
+    "nom": "aquarelle-27",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-65.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : anse aperçue entre les arbres, falaise et sable",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ee7aacd5f7a2e066",
+    "ratio": "1760:1173",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "52% 46%",
+    "sujet": {
+      "x": 33.8,
+      "y": 26.5,
+      "l": 35.3,
+      "h": 44.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1760,
+      "height": 1173,
+      "source": [
+        1760,
+        1173
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-27-480.webp",
+      "aquarelle-27-960.webp",
+      "aquarelle-27-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-27-480.webp": 40262,
+      "aquarelle-27-960.webp": 146744,
+      "aquarelle-27-1600.webp": 246484
+    },
+    "media": "c.media({ nom: 'aquarelle-27', alt: \"Aquarelle de Philippe Ballyot : anse aperçue entre les arbres, falaise et sable\", cadrage: '52% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1760 / 1173' })"
+  },
+  "aquarelle-28": {
+    "nom": "aquarelle-28",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-39.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : pont de pierre sur un étier, fleurs jaunes et promeneurs",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "80c2cec7c61df5f5",
+    "ratio": "2000:1512",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "59% 56%",
+    "sujet": {
+      "x": 33.9,
+      "y": 47.4,
+      "l": 37.1,
+      "h": 23
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.78,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.49,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1512,
+      "source": [
+        2000,
+        1512
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-28-480.webp",
+      "aquarelle-28-960.webp",
+      "aquarelle-28-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-28-480.webp": 38718,
+      "aquarelle-28-960.webp": 156036,
+      "aquarelle-28-1600.webp": 270640
+    },
+    "media": "c.media({ nom: 'aquarelle-28', alt: \"Aquarelle de Philippe Ballyot : pont de pierre sur un étier, fleurs jaunes et promeneurs\", cadrage: '59% 56%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1512' })"
+  },
+  "aquarelle-29": {
+    "nom": "aquarelle-29",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-54.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : maison reflétée dans un canal bordé de roseaux dorés",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f07aa19877611ba4",
+    "ratio": "1444:2000",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "54% 35%",
+    "sujet": {
+      "x": 19.1,
+      "y": 25,
+      "l": 58.8,
+      "h": 20.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.65,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.59,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.55,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.54,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1444,
+      "height": 2000,
+      "source": [
+        1444,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1444 px après recadrage)"
+    ],
+    "fichiers": [
+      "aquarelle-29-480.webp",
+      "aquarelle-29-960.webp",
+      "aquarelle-29-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-29-480.webp": 67508,
+      "aquarelle-29-960.webp": 222940,
+      "aquarelle-29-1600.webp": 303200
+    },
+    "media": "c.media({ nom: 'aquarelle-29', alt: \"Aquarelle de Philippe Ballyot : maison reflétée dans un canal bordé de roseaux dorés\", cadrage: '54% 35%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1444 / 2000' })"
+  },
+  "aquarelle-30": {
+    "nom": "aquarelle-30",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-57.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : moulin blanc sur une colline verte",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a06fd0f816fece69",
+    "ratio": "1978:1319",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "38% 61%",
+    "sujet": {
+      "x": 26.5,
+      "y": 47.1,
+      "l": 23.5,
+      "h": 26.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.81,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.55,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.52,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1978,
+      "height": 1319,
+      "source": [
+        1978,
+        1319
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-30-480.webp",
+      "aquarelle-30-960.webp",
+      "aquarelle-30-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-30-480.webp": 20488,
+      "aquarelle-30-960.webp": 77446,
+      "aquarelle-30-1600.webp": 192024
+    },
+    "media": "c.media({ nom: 'aquarelle-30', alt: \"Aquarelle de Philippe Ballyot : moulin blanc sur une colline verte\", cadrage: '38% 61%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1978 / 1319' })"
+  },
+  "aquarelle-31": {
+    "nom": "aquarelle-31",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-41.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : moulin parmi les arbres et les maisons",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "24bba3b085dc21a8",
+    "ratio": "2000:1333",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "54% 49%",
+    "sujet": {
+      "x": 27.9,
+      "y": 33.8,
+      "l": 44.1,
+      "h": 29.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-31-480.webp",
+      "aquarelle-31-960.webp",
+      "aquarelle-31-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-31-480.webp": 32216,
+      "aquarelle-31-960.webp": 130852,
+      "aquarelle-31-1600.webp": 257838
+    },
+    "media": "c.media({ nom: 'aquarelle-31', alt: \"Aquarelle de Philippe Ballyot : moulin parmi les arbres et les maisons\", cadrage: '54% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1333' })"
+  },
+  "aquarelle-32": {
+    "nom": "aquarelle-32",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-51.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : tour blanche entre les arbres",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ccf4b7b9f551616c",
+    "ratio": "2000:1337",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "57% 56%",
+    "sujet": {
+      "x": 33.8,
+      "y": 27.9,
+      "l": 55.9,
+      "h": 63.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1337,
+      "source": [
+        2000,
+        1337
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-32-480.webp",
+      "aquarelle-32-960.webp",
+      "aquarelle-32-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-32-480.webp": 28242,
+      "aquarelle-32-960.webp": 108804,
+      "aquarelle-32-1600.webp": 252342
+    },
+    "media": "c.media({ nom: 'aquarelle-32', alt: \"Aquarelle de Philippe Ballyot : tour blanche entre les arbres\", cadrage: '57% 56%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1337' })"
+  },
+  "aquarelle-33": {
+    "nom": "aquarelle-33",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-45.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : maison entre les haies au bout d'un champ",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "dc95f8fb8b806d03",
+    "ratio": "2000:1481",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "53% 49%",
+    "sujet": {
+      "x": 32.4,
+      "y": 36.8,
+      "l": 39.7,
+      "h": 23.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.72,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.55,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.46,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1481,
+      "source": [
+        2000,
+        1481
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-33-480.webp",
+      "aquarelle-33-960.webp",
+      "aquarelle-33-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-33-480.webp": 33952,
+      "aquarelle-33-960.webp": 115934,
+      "aquarelle-33-1600.webp": 243650
+    },
+    "media": "c.media({ nom: 'aquarelle-33', alt: \"Aquarelle de Philippe Ballyot : maison entre les haies au bout d'un champ\", cadrage: '53% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1481' })"
+  },
+  "aquarelle-34": {
+    "nom": "aquarelle-34",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-48.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : plage et ganivelles dans la lumière dorée du soir",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "f708fff95913b98b",
+    "ratio": "2000:1334",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "65% 49%",
+    "sujet": {
+      "x": 42.6,
+      "y": 35.3,
+      "l": 42.6,
+      "h": 26.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.64,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1334,
+      "source": [
+        2000,
+        1334
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-34-480.webp",
+      "aquarelle-34-960.webp",
+      "aquarelle-34-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-34-480.webp": 31632,
+      "aquarelle-34-960.webp": 136028,
+      "aquarelle-34-1600.webp": 250088
+    },
+    "media": "c.media({ nom: 'aquarelle-34', alt: \"Aquarelle de Philippe Ballyot : plage et ganivelles dans la lumière dorée du soir\", cadrage: '65% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1334' })"
+  },
+  "aquarelle-35": {
+    "nom": "aquarelle-35",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-33.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : coucher de soleil, deux silhouettes près d'une balise",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2459c0556aa3cd8c",
+    "ratio": "1483:2000",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "57% 62%",
+    "sujet": {
+      "x": 20.6,
+      "y": 27.9,
+      "l": 69.1,
+      "h": 66.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.62,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1483,
+      "height": 2000,
+      "source": [
+        1483,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,08 fois (source de 1483 px après recadrage)"
+    ],
+    "fichiers": [
+      "aquarelle-35-480.webp",
+      "aquarelle-35-960.webp",
+      "aquarelle-35-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-35-480.webp": 85556,
+      "aquarelle-35-960.webp": 260236,
+      "aquarelle-35-1600.webp": 405186
+    },
+    "media": "c.media({ nom: 'aquarelle-35', alt: \"Aquarelle de Philippe Ballyot : coucher de soleil, deux silhouettes près d'une balise\", cadrage: '57% 62%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1483 / 2000' })"
+  },
+  "aquarelle-36": {
+    "nom": "aquarelle-36",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-46.jpg",
+    "role": "galerie",
+    "alt": "Aquarelle de Philippe Ballyot : port au soir, couleurs franches et reflets",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "979432e262b159c9",
+    "ratio": "2000:1438",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "37% 47%",
+    "sujet": {
+      "x": 14.7,
+      "y": 30.9,
+      "l": 51.5,
+      "h": 33.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.64,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.45,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1438,
+      "source": [
+        2000,
+        1438
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "aquarelle-36-480.webp",
+      "aquarelle-36-960.webp",
+      "aquarelle-36-1600.webp"
+    ],
+    "poids": {
+      "aquarelle-36-480.webp": 29392,
+      "aquarelle-36-960.webp": 135116,
+      "aquarelle-36-1600.webp": 296542
+    },
+    "media": "c.media({ nom: 'aquarelle-36', alt: \"Aquarelle de Philippe Ballyot : port au soir, couleurs franches et reflets\", cadrage: '37% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2000 / 1438' })"
+  },
+  "photo-chevalet": {
+    "nom": "photo-chevalet",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-67.jpg",
+    "role": "ouverture",
+    "alt": "Photo de Philippe Ballyot : chevalet planté au bord d'un chenal, l'aquarelle en cours face au petit port",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "b7cf811c8e6dca79",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "35% 60%"
+    },
+    "cadrage": "30% 60%",
+    "sujet": {
+      "x": 22.5,
+      "y": 48.9,
+      "l": 31.8,
+      "h": 32.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.78,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photo-chevalet-640.webp",
+      "photo-chevalet-1280.webp",
+      "photo-chevalet-1920.webp",
+      "photo-chevalet-mobile-640.webp",
+      "photo-chevalet-mobile-1080.webp"
+    ],
+    "poids": {
+      "photo-chevalet-640.webp": 41226,
+      "photo-chevalet-1280.webp": 136614,
+      "photo-chevalet-1920.webp": 251696,
+      "photo-chevalet-mobile-640.webp": 58892,
+      "photo-chevalet-mobile-1080.webp": 108306
+    },
+    "media": "c.media({ nom: 'photo-chevalet', alt: \"Photo de Philippe Ballyot : chevalet planté au bord d'un chenal, l'aquarelle en cours face au petit port\", cadrage: '30% 60%', cadrageMobile: '35% 60%', sizes: '100vw', priorite: true })"
+  },
+  "photo-estran-soleil": {
+    "nom": "photo-estran-soleil",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-29.jpg",
+    "role": "section-fond",
+    "alt": "Photo de Philippe Ballyot : soleil couchant sur l'estran mouillé",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d4966d500390287a",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 38%"
+    },
+    "cadrage": "51% 45%",
+    "sujet": {
+      "x": 32.4,
+      "y": 19.2,
+      "l": 48.5,
+      "h": 54
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.5,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.4,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1368,
+      "height": 770,
+      "source": [
+        1368,
+        912
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)"
+    ],
+    "fichiers": [
+      "photo-estran-soleil-640.webp",
+      "photo-estran-soleil-1280.webp",
+      "photo-estran-soleil-mobile-640.webp"
+    ],
+    "poids": {
+      "photo-estran-soleil-640.webp": 41186,
+      "photo-estran-soleil-1280.webp": 154752,
+      "photo-estran-soleil-mobile-640.webp": 114496
+    },
+    "media": "c.media({ nom: 'photo-estran-soleil', alt: \"Photo de Philippe Ballyot : soleil couchant sur l'estran mouillé\", cadrage: '51% 45%', cadrageMobile: '50% 38%', sizes: '100vw' })"
+  },
+  "photo-cheval": {
+    "nom": "photo-cheval",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-27.jpg",
+    "role": "galerie",
+    "alt": "Photo de Philippe Ballyot : cavalier au pas sur l'estran dans la brume du matin",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "eed680cbcb395a46",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "51% 52%",
+    "sujet": {
+      "x": 35.4,
+      "y": 40.1,
+      "l": 29.8,
+      "h": 36.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.7,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.55,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 6,
+      "width": 1569,
+      "height": 1046,
+      "source": [
+        1569,
+        1052
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photo-cheval-640.webp",
+      "photo-cheval-1280.webp"
+    ],
+    "poids": {
+      "photo-cheval-640.webp": 35862,
+      "photo-cheval-1280.webp": 111090
+    },
+    "media": "c.media({ nom: 'photo-cheval', alt: \"Photo de Philippe Ballyot : cavalier au pas sur l'estran dans la brume du matin\", cadrage: '51% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "photo-estran-or": {
+    "nom": "photo-estran-or",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-28.jpg",
+    "role": "galerie",
+    "alt": "Photo de Philippe Ballyot : soleil sur l'estran à marée basse",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "aac16fd77f117656",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 37%",
+    "sujet": {
+      "x": 30.9,
+      "y": 5.9,
+      "l": 48.5,
+      "h": 67.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1368,
+      "height": 912,
+      "source": [
+        1368,
+        912
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photo-estran-or-640.webp",
+      "photo-estran-or-1280.webp"
+    ],
+    "poids": {
+      "photo-estran-or-640.webp": 78512,
+      "photo-estran-or-1280.webp": 264892
+    },
+    "media": "c.media({ nom: 'photo-estran-or', alt: \"Photo de Philippe Ballyot : soleil sur l'estran à marée basse\", cadrage: '50% 37%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "photo-bateau": {
+    "nom": "photo-bateau",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-14.jpg",
+    "role": "galerie",
+    "alt": "Photo de Philippe Ballyot : bateau de pêche en contre-jour sur l'eau scintillante",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "188cf60604a46012",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "54% 57%",
+    "sujet": {
+      "x": 35.4,
+      "y": 50.9,
+      "l": 46.5,
+      "h": 23.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.95,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.69,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 167,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photo-bateau-640.webp",
+      "photo-bateau-1280.webp"
+    ],
+    "poids": {
+      "photo-bateau-640.webp": 28994,
+      "photo-bateau-1280.webp": 119694
+    },
+    "media": "c.media({ nom: 'photo-bateau', alt: \"Photo de Philippe Ballyot : bateau de pêche en contre-jour sur l'eau scintillante\", cadrage: '54% 57%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "photo-balise": {
+    "nom": "photo-balise",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-15.jpg",
+    "role": "galerie",
+    "alt": "Photo de Philippe Ballyot : balise en treillis devant le soleil couchant",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5aaabde100afb687",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "52% 36%",
+    "sujet": {
+      "x": 30.9,
+      "y": 11.8,
+      "l": 38.2,
+      "h": 50
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.87,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.65,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.61,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.5,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photo-balise-640.webp",
+      "photo-balise-1280.webp"
+    ],
+    "poids": {
+      "photo-balise-640.webp": 8528,
+      "photo-balise-1280.webp": 23670
+    },
+    "media": "c.media({ nom: 'photo-balise', alt: \"Photo de Philippe Ballyot : balise en treillis devant le soleil couchant\", cadrage: '52% 36%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "photo-marais": {
+    "nom": "photo-marais",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-16.jpg",
+    "role": "galerie",
+    "alt": "Photo de Philippe Ballyot : marais au soir, cabane au bord de l'eau",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "003cf4409d031bec",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "62% 44%",
+    "sujet": {
+      "x": 51.5,
+      "y": 32.4,
+      "l": 20.6,
+      "h": 23.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.95,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.39,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photo-marais-640.webp",
+      "photo-marais-1280.webp"
+    ],
+    "poids": {
+      "photo-marais-640.webp": 28570,
+      "photo-marais-1280.webp": 99552
+    },
+    "media": "c.media({ nom: 'photo-marais', alt: \"Photo de Philippe Ballyot : marais au soir, cabane au bord de l'eau\", cadrage: '62% 44%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "photo-cabines": {
+    "nom": "photo-cabines",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-18.jpg",
+    "role": "galerie",
+    "alt": "Photo de Philippe Ballyot : cabines de plage sous les chênes verts",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "59bcb00791eda96f",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "51% 50%",
+    "sujet": {
+      "x": 35.3,
+      "y": 37.1,
+      "l": 32.4,
+      "h": 26.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.56,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 167,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photo-cabines-640.webp",
+      "photo-cabines-1280.webp"
+    ],
+    "poids": {
+      "photo-cabines-640.webp": 46334,
+      "photo-cabines-1280.webp": 138438
+    },
+    "media": "c.media({ nom: 'photo-cabines', alt: \"Photo de Philippe Ballyot : cabines de plage sous les chênes verts\", cadrage: '51% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "photo-goelands": {
+    "nom": "photo-goelands",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-13.jpg",
+    "role": "galerie",
+    "alt": "Photo de Philippe Ballyot : goélands sur le sable mouillé au bord des vagues",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5107b0b39e5b17b8",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 16.2,
+      "y": 35.2,
+      "l": 58.8,
+      "h": 32.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 2,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1335
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photo-goelands-640.webp",
+      "photo-goelands-1280.webp"
+    ],
+    "poids": {
+      "photo-goelands-640.webp": 50632,
+      "photo-goelands-1280.webp": 157100
+    },
+    "media": "c.media({ nom: 'photo-goelands', alt: \"Photo de Philippe Ballyot : goélands sur le sable mouillé au bord des vagues\", cadrage: '50% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "photo-poteaux": {
+    "nom": "photo-poteaux",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-21.jpg",
+    "role": "galerie",
+    "alt": "Photo de Philippe Ballyot : rochers et lignes de poteaux dans l'eau à marée basse",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "bfb0a6137aee9ae2",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "37% 31%",
+    "sujet": {
+      "x": 13.2,
+      "y": 16.5,
+      "l": 42.6,
+      "h": 29.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1600,
+      "height": 1067,
+      "source": [
+        1600,
+        1200
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photo-poteaux-640.webp",
+      "photo-poteaux-1280.webp"
+    ],
+    "poids": {
+      "photo-poteaux-640.webp": 26302,
+      "photo-poteaux-1280.webp": 79318
+    },
+    "media": "c.media({ nom: 'photo-poteaux', alt: \"Photo de Philippe Ballyot : rochers et lignes de poteaux dans l'eau à marée basse\", cadrage: '37% 31%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "photo-ponton": {
+    "nom": "photo-ponton",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-24.jpg",
+    "role": "galerie",
+    "alt": "Photo de Philippe Ballyot : ponton en bois aperçu entre les branches",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e19b9ada27936220",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "74% 60%",
+    "sujet": {
+      "x": 66.3,
+      "y": 51.2,
+      "l": 29.1,
+      "h": 27.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 1,
+      "top": 0,
+      "width": 1599,
+      "height": 1066,
+      "source": [
+        1600,
+        1066
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photo-ponton-640.webp",
+      "photo-ponton-1280.webp"
+    ],
+    "poids": {
+      "photo-ponton-640.webp": 91216,
+      "photo-ponton-1280.webp": 305916
+    },
+    "media": "c.media({ nom: 'photo-ponton', alt: \"Photo de Philippe Ballyot : ponton en bois aperçu entre les branches\", cadrage: '74% 60%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "photo-epaves": {
+    "nom": "photo-epaves",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-30.jpg",
+    "role": "galerie",
+    "alt": "Photo de Philippe Ballyot : vieilles coques échouées sur la vase",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f530d7b6d7c82e86",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "35% 54%",
+    "sujet": {
+      "x": 8.1,
+      "y": 40.7,
+      "l": 35.7,
+      "h": 37.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1368,
+      "height": 912,
+      "source": [
+        1368,
+        912
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photo-epaves-640.webp",
+      "photo-epaves-1280.webp"
+    ],
+    "poids": {
+      "photo-epaves-640.webp": 51856,
+      "photo-epaves-1280.webp": 191848
+    },
+    "media": "c.media({ nom: 'photo-epaves', alt: \"Photo de Philippe Ballyot : vieilles coques échouées sur la vase\", cadrage: '35% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "photo-herbes": {
+    "nom": "photo-herbes",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-23.jpg",
+    "role": "galerie",
+    "alt": "Photo de Philippe Ballyot : herbes en contre-jour dans un ciel rouge",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d0f3a8019b7e6894",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "52% 59%",
+    "sujet": {
+      "x": 25,
+      "y": 45.6,
+      "l": 57.4,
+      "h": 27.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.92,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.69,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.67,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.54,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 1,
+      "top": 0,
+      "width": 1599,
+      "height": 1066,
+      "source": [
+        1600,
+        1066
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photo-herbes-640.webp",
+      "photo-herbes-1280.webp"
+    ],
+    "poids": {
+      "photo-herbes-640.webp": 15346,
+      "photo-herbes-1280.webp": 41100
+    },
+    "media": "c.media({ nom: 'photo-herbes', alt: \"Photo de Philippe Ballyot : herbes en contre-jour dans un ciel rouge\", cadrage: '52% 59%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "photo-envol": {
+    "nom": "photo-envol",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-26.jpg",
+    "role": "galerie",
+    "alt": "Photo de Philippe Ballyot : goélands qui s'envolent au ras de l'eau",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "2c6666eacbb24780",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "49% 22%",
+    "sujet": {
+      "x": 22.1,
+      "y": 10.3,
+      "l": 48.5,
+      "h": 23.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1581,
+      "height": 1054,
+      "source": [
+        1581,
+        1054
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photo-envol-640.webp",
+      "photo-envol-1280.webp"
+    ],
+    "poids": {
+      "photo-envol-640.webp": 55278,
+      "photo-envol-1280.webp": 178040
+    },
+    "media": "c.media({ nom: 'photo-envol', alt: \"Photo de Philippe Ballyot : goélands qui s'envolent au ras de l'eau\", cadrage: '49% 22%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "affiche-2008": {
+    "nom": "affiche-2008",
+    "source": "recu/site/philippe-ballyot-recu/barbatre-2008.jpg",
+    "role": "vignette",
+    "alt": "Affiche de l'exposition de Barbâtre 2008",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4841b20d412dd203",
+    "ratio": "1191:1684",
+    "largeurs": [
+      320,
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "55% 51%",
+    "sujet": {
+      "x": 32.2,
+      "y": 17.6,
+      "l": 64.8,
+      "h": 76.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.06,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1191,
+      "height": 1684,
+      "source": [
+        1191,
+        1684
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1191 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "affiche-2008-320.webp",
+      "affiche-2008-640.webp",
+      "affiche-2008-1200.webp"
+    ],
+    "poids": {
+      "affiche-2008-320.webp": 19690,
+      "affiche-2008-640.webp": 54006,
+      "affiche-2008-1200.webp": 122082
+    },
+    "media": "c.media({ nom: 'affiche-2008', alt: \"Affiche de l'exposition de Barbâtre 2008\", cadrage: '55% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1191 / 1684' })"
+  },
+  "affiche-2009": {
+    "nom": "affiche-2009",
+    "source": "recu/site/philippe-ballyot-recu/barbatre-2009.jpg",
+    "role": "vignette",
+    "alt": "Affiche de l'exposition de Barbâtre 2009",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "97ce2e33c6e4de06",
+    "ratio": "1415:2000",
+    "largeurs": [
+      320,
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "48% 41%",
+    "sujet": {
+      "x": 17.6,
+      "y": 4.4,
+      "l": 55.9,
+      "h": 77.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.04,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1415,
+      "height": 2000,
+      "source": [
+        1415,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "affiche-2009-320.webp",
+      "affiche-2009-640.webp",
+      "affiche-2009-1200.webp"
+    ],
+    "poids": {
+      "affiche-2009-320.webp": 21028,
+      "affiche-2009-640.webp": 52228,
+      "affiche-2009-1200.webp": 113354
+    },
+    "media": "c.media({ nom: 'affiche-2009', alt: \"Affiche de l'exposition de Barbâtre 2009\", cadrage: '48% 41%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1415 / 2000' })"
+  },
+  "affiche-2010": {
+    "nom": "affiche-2010",
+    "source": "recu/site/philippe-ballyot-recu/barbatre-2010.jpg",
+    "role": "vignette",
+    "alt": "Affiche de l'exposition de Barbâtre 2010",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "dfd50d9c65f2d920",
+    "ratio": "1414:2000",
+    "largeurs": [
+      320,
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "52% 61%",
+    "sujet": {
+      "x": 21.5,
+      "y": 52.2,
+      "l": 67.8,
+      "h": 36.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1414,
+      "height": 2000,
+      "source": [
+        1414,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "affiche-2010-320.webp",
+      "affiche-2010-640.webp",
+      "affiche-2010-1200.webp"
+    ],
+    "poids": {
+      "affiche-2010-320.webp": 18256,
+      "affiche-2010-640.webp": 48724,
+      "affiche-2010-1200.webp": 109462
+    },
+    "media": "c.media({ nom: 'affiche-2010', alt: \"Affiche de l'exposition de Barbâtre 2010\", cadrage: '52% 61%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1414 / 2000' })"
+  },
+  "affiche-2011": {
+    "nom": "affiche-2011",
+    "source": "recu/site/philippe-ballyot-recu/barbatre-2011.jpg",
+    "role": "vignette",
+    "alt": "Affiche de l'exposition de Barbâtre 2011",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "93eb4c35156cb1f5",
+    "ratio": "1414:2000",
+    "largeurs": [
+      320,
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "43% 48%",
+    "sujet": {
+      "x": 7.4,
+      "y": 4.4,
+      "l": 67.6,
+      "h": 80.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.06,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.03,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1414,
+      "height": 2000,
+      "source": [
+        1414,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "affiche-2011-320.webp",
+      "affiche-2011-640.webp",
+      "affiche-2011-1200.webp"
+    ],
+    "poids": {
+      "affiche-2011-320.webp": 27592,
+      "affiche-2011-640.webp": 69620,
+      "affiche-2011-1200.webp": 150118
+    },
+    "media": "c.media({ nom: 'affiche-2011', alt: \"Affiche de l'exposition de Barbâtre 2011\", cadrage: '43% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1414 / 2000' })"
+  },
+  "affiche-2012": {
+    "nom": "affiche-2012",
+    "source": "recu/site/philippe-ballyot-recu/barbatre-2012.jpg",
+    "role": "vignette",
+    "alt": "Affiche de l'exposition de Barbâtre 2012",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "8cc65d2546855711",
+    "ratio": "1414:2000",
+    "largeurs": [
+      320,
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "39% 52%",
+    "sujet": {
+      "x": 7.2,
+      "y": 15.9,
+      "l": 63.9,
+      "h": 84
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1414,
+      "height": 2000,
+      "source": [
+        1414,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "affiche-2012-320.webp",
+      "affiche-2012-640.webp",
+      "affiche-2012-1200.webp"
+    ],
+    "poids": {
+      "affiche-2012-320.webp": 25618,
+      "affiche-2012-640.webp": 66264,
+      "affiche-2012-1200.webp": 147036
+    },
+    "media": "c.media({ nom: 'affiche-2012', alt: \"Affiche de l'exposition de Barbâtre 2012\", cadrage: '39% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1414 / 2000' })"
+  },
+  "affiche-2013": {
+    "nom": "affiche-2013",
+    "source": "recu/site/philippe-ballyot-recu/barbatre-2013.jpg",
+    "role": "vignette",
+    "alt": "Affiche de l'exposition de Barbâtre 2013",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "0a5b1a7885611f39",
+    "ratio": "1414:2000",
+    "largeurs": [
+      320,
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "49% 47%",
+    "sujet": {
+      "x": 24.1,
+      "y": 0,
+      "l": 52.8,
+      "h": 99.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.04,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1414,
+      "height": 2000,
+      "source": [
+        1414,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "affiche-2013-320.webp",
+      "affiche-2013-640.webp",
+      "affiche-2013-1200.webp"
+    ],
+    "poids": {
+      "affiche-2013-320.webp": 17238,
+      "affiche-2013-640.webp": 41790,
+      "affiche-2013-1200.webp": 88922
+    },
+    "media": "c.media({ nom: 'affiche-2013', alt: \"Affiche de l'exposition de Barbâtre 2013\", cadrage: '49% 47%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1414 / 2000' })"
+  },
+  "affiche-2014": {
+    "nom": "affiche-2014",
+    "source": "recu/site/philippe-ballyot-recu/barbatre-2014.jpg",
+    "role": "vignette",
+    "alt": "Affiche de l'exposition de Barbâtre 2014",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ad3871cf665eff6d",
+    "ratio": "1414:2000",
+    "largeurs": [
+      320,
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "44% 63%",
+    "sujet": {
+      "x": 14.7,
+      "y": 41.2,
+      "l": 58.8,
+      "h": 38.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1414,
+      "height": 2000,
+      "source": [
+        1414,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "affiche-2014-320.webp",
+      "affiche-2014-640.webp",
+      "affiche-2014-1200.webp"
+    ],
+    "poids": {
+      "affiche-2014-320.webp": 24278,
+      "affiche-2014-640.webp": 66162,
+      "affiche-2014-1200.webp": 154616
+    },
+    "media": "c.media({ nom: 'affiche-2014', alt: \"Affiche de l'exposition de Barbâtre 2014\", cadrage: '44% 63%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1414 / 2000' })"
+  },
+  "affiche-2015": {
+    "nom": "affiche-2015",
+    "source": "recu/site/philippe-ballyot-recu/barbatre-2015.jpg",
+    "role": "vignette",
+    "alt": "Affiche de l'exposition de Barbâtre 2015",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ff2e706a8d38e19d",
+    "ratio": "1422:2000",
+    "largeurs": [
+      320,
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "42% 36%",
+    "sujet": {
+      "x": 25,
+      "y": 4.4,
+      "l": 35.3,
+      "h": 72.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1422,
+      "height": 2000,
+      "source": [
+        1422,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "affiche-2015-320.webp",
+      "affiche-2015-640.webp",
+      "affiche-2015-1200.webp"
+    ],
+    "poids": {
+      "affiche-2015-320.webp": 20438,
+      "affiche-2015-640.webp": 60568,
+      "affiche-2015-1200.webp": 159338
+    },
+    "media": "c.media({ nom: 'affiche-2015', alt: \"Affiche de l'exposition de Barbâtre 2015\", cadrage: '42% 36%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1422 / 2000' })"
+  },
+  "affiche-2017": {
+    "nom": "affiche-2017",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-3.jpg",
+    "role": "vignette",
+    "alt": "Affiche de l'exposition de Barbâtre 2017",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "698755760a5a6e01",
+    "ratio": "1422:2000",
+    "largeurs": [
+      320,
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "53% 46%",
+    "sujet": {
+      "x": 22.2,
+      "y": 23.9,
+      "l": 68.7,
+      "h": 54.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1422,
+      "height": 2000,
+      "source": [
+        1422,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "affiche-2017-320.webp",
+      "affiche-2017-640.webp",
+      "affiche-2017-1200.webp"
+    ],
+    "poids": {
+      "affiche-2017-320.webp": 19908,
+      "affiche-2017-640.webp": 53404,
+      "affiche-2017-1200.webp": 128246
+    },
+    "media": "c.media({ nom: 'affiche-2017', alt: \"Affiche de l'exposition de Barbâtre 2017\", cadrage: '53% 46%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1422 / 2000' })"
+  },
+  "affiche-2018": {
+    "nom": "affiche-2018",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-11.png",
+    "role": "vignette",
+    "alt": "Affiche de l'exposition de Barbâtre 2018",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f89c681bbfd39d9c",
+    "ratio": "480:672",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "42% 30%",
+    "sujet": {
+      "x": 9.6,
+      "y": 4,
+      "l": 67.4,
+      "h": 65.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.67,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.03,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 480,
+      "height": 672,
+      "source": [
+        480,
+        672
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1200",
+      "480 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 480 px après recadrage)"
+    ],
+    "fichiers": [
+      "affiche-2018-320.webp",
+      "affiche-2018-640.webp"
+    ],
+    "poids": {
+      "affiche-2018-320.webp": 16358,
+      "affiche-2018-640.webp": 38516
+    },
+    "media": "c.media({ nom: 'affiche-2018', alt: \"Affiche de l'exposition de Barbâtre 2018\", cadrage: '42% 30%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '480 / 672' })"
+  },
+  "affiche-2019": {
+    "nom": "affiche-2019",
+    "source": "recu/site/philippe-ballyot-recu/barbatre-2019.jpg",
+    "role": "vignette",
+    "alt": "Affiche de l'exposition de Barbâtre 2019",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "af38a5232f77f777",
+    "ratio": "1422:2000",
+    "largeurs": [
+      320,
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "42% 36%",
+    "sujet": {
+      "x": 23.5,
+      "y": 4.4,
+      "l": 36.8,
+      "h": 67.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1422,
+      "height": 2000,
+      "source": [
+        1422,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "affiche-2019-320.webp",
+      "affiche-2019-640.webp",
+      "affiche-2019-1200.webp"
+    ],
+    "poids": {
+      "affiche-2019-320.webp": 21402,
+      "affiche-2019-640.webp": 59716,
+      "affiche-2019-1200.webp": 163368
+    },
+    "media": "c.media({ nom: 'affiche-2019', alt: \"Affiche de l'exposition de Barbâtre 2019\", cadrage: '42% 36%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1422 / 2000' })"
+  },
+  "affiche-2020": {
+    "nom": "affiche-2020",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-10.jpg",
+    "role": "vignette",
+    "alt": "Affiche de l'exposition de Barbâtre 2020",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "19c92308dca844c1",
+    "ratio": "794:1123",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "51% 27%",
+    "sujet": {
+      "x": 23.5,
+      "y": 11.4,
+      "l": 67.6,
+      "h": 28.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.07,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 794,
+      "height": 1123,
+      "source": [
+        794,
+        1123
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1200",
+      "794 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "affiche-2020-320.webp",
+      "affiche-2020-640.webp"
+    ],
+    "poids": {
+      "affiche-2020-320.webp": 17788,
+      "affiche-2020-640.webp": 45106
+    },
+    "media": "c.media({ nom: 'affiche-2020', alt: \"Affiche de l'exposition de Barbâtre 2020\", cadrage: '51% 27%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '794 / 1123' })"
+  },
+  "affiche-2021": {
+    "nom": "affiche-2021",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-6.jpg",
+    "role": "vignette",
+    "alt": "Affiche de l'exposition de Barbâtre 2021",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "0b7f26ac96195248",
+    "ratio": "1434:2000",
+    "largeurs": [
+      320,
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "48% 29%",
+    "sujet": {
+      "x": 12.1,
+      "y": 10.9,
+      "l": 81.8,
+      "h": 38.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.03,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1434,
+      "height": 2000,
+      "source": [
+        1434,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "affiche-2021-320.webp",
+      "affiche-2021-640.webp",
+      "affiche-2021-1200.webp"
+    ],
+    "poids": {
+      "affiche-2021-320.webp": 17034,
+      "affiche-2021-640.webp": 45310,
+      "affiche-2021-1200.webp": 111954
+    },
+    "media": "c.media({ nom: 'affiche-2021', alt: \"Affiche de l'exposition de Barbâtre 2021\", cadrage: '48% 29%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1434 / 2000' })"
+  },
+  "affiche-2022": {
+    "nom": "affiche-2022",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-7.jpg",
+    "role": "vignette",
+    "alt": "Affiche de l'exposition de Barbâtre 2022",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "5bb10f1fc880c7ef",
+    "ratio": "1414:2000",
+    "largeurs": [
+      320,
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "44% 46%",
+    "sujet": {
+      "x": 21.2,
+      "y": 0,
+      "l": 72.3,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1414,
+      "height": 2000,
+      "source": [
+        1414,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "affiche-2022-320.webp",
+      "affiche-2022-640.webp",
+      "affiche-2022-1200.webp"
+    ],
+    "poids": {
+      "affiche-2022-320.webp": 32066,
+      "affiche-2022-640.webp": 98610,
+      "affiche-2022-1200.webp": 215242
+    },
+    "media": "c.media({ nom: 'affiche-2022', alt: \"Affiche de l'exposition de Barbâtre 2022\", cadrage: '44% 46%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1414 / 2000' })"
+  },
+  "affiche-2023": {
+    "nom": "affiche-2023",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-8.jpg",
+    "role": "vignette",
+    "alt": "Affiche de l'exposition de Barbâtre 2023",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "fe1e1b70b9973a2e",
+    "ratio": "1071:1606",
+    "largeurs": [
+      320,
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "49% 47%",
+    "sujet": {
+      "x": 17.6,
+      "y": 8.8,
+      "l": 57.4,
+      "h": 69.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1071,
+      "height": 1606,
+      "source": [
+        1071,
+        1606
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1071 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,12 fois (source de 1071 px après recadrage)"
+    ],
+    "fichiers": [
+      "affiche-2023-320.webp",
+      "affiche-2023-640.webp",
+      "affiche-2023-1200.webp"
+    ],
+    "poids": {
+      "affiche-2023-320.webp": 22004,
+      "affiche-2023-640.webp": 66360,
+      "affiche-2023-1200.webp": 165986
+    },
+    "media": "c.media({ nom: 'affiche-2023', alt: \"Affiche de l'exposition de Barbâtre 2023\", cadrage: '49% 47%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1071 / 1606' })"
+  },
+  "affiche-2024": {
+    "nom": "affiche-2024",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-5.jpg",
+    "role": "vignette",
+    "alt": "Affiche de l'exposition de Barbâtre 2024",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "6065e94f3cb7d1df",
+    "ratio": "1334:2000",
+    "largeurs": [
+      320,
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "45% 42%",
+    "sujet": {
+      "x": 11.8,
+      "y": 4.4,
+      "l": 67.6,
+      "h": 72.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1334,
+      "height": 2000,
+      "source": [
+        1334,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "affiche-2024-320.webp",
+      "affiche-2024-640.webp",
+      "affiche-2024-1200.webp"
+    ],
+    "poids": {
+      "affiche-2024-320.webp": 22130,
+      "affiche-2024-640.webp": 55012,
+      "affiche-2024-1200.webp": 107144
+    },
+    "media": "c.media({ nom: 'affiche-2024', alt: \"Affiche de l'exposition de Barbâtre 2024\", cadrage: '45% 42%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1334 / 2000' })"
+  },
+  "affiche-2025": {
+    "nom": "affiche-2025",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles-4.jpg",
+    "role": "vignette",
+    "alt": "Affiche de l'exposition de Barbâtre 2025",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "a5682f48285a75ba",
+    "ratio": "1334:2000",
+    "largeurs": [
+      320,
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "49% 43%",
+    "sujet": {
+      "x": 10.7,
+      "y": 2.9,
+      "l": 71.4,
+      "h": 91.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.06,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.02,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1334,
+      "height": 2000,
+      "source": [
+        1334,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "affiche-2025-320.webp",
+      "affiche-2025-640.webp",
+      "affiche-2025-1200.webp"
+    ],
+    "poids": {
+      "affiche-2025-320.webp": 29398,
+      "affiche-2025-640.webp": 85064,
+      "affiche-2025-1200.webp": 205886
+    },
+    "media": "c.media({ nom: 'affiche-2025', alt: \"Affiche de l'exposition de Barbâtre 2025\", cadrage: '49% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1334 / 2000' })"
+  },
+  "affiche-2026": {
+    "nom": "affiche-2026",
+    "source": "recu/site/philippe-ballyot-recu/philippe-ballyot-aquarelles.jpg",
+    "role": "vignette",
+    "alt": "Affiche de l'exposition de Barbâtre 2026",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "7f1a8f5c7d227fa8",
+    "ratio": "1362:1901",
+    "largeurs": [
+      320,
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "34% 50%",
+    "sujet": {
+      "x": 9.5,
+      "y": 27.6,
+      "l": 32,
+      "h": 67.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1362,
+      "height": 1901,
+      "source": [
+        1362,
+        1901
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "affiche-2026-320.webp",
+      "affiche-2026-640.webp",
+      "affiche-2026-1200.webp"
+    ],
+    "poids": {
+      "affiche-2026-320.webp": 19626,
+      "affiche-2026-640.webp": 47054,
+      "affiche-2026-1200.webp": 97846
+    },
+    "media": "c.media({ nom: 'affiche-2026', alt: \"Affiche de l'exposition de Barbâtre 2026\", cadrage: '34% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1362 / 1901' })"
+  },
+  "grok/atelier-table": {
+    "nom": "grok/atelier-table",
+    "source": "recu/grok/atelier-table.jpg",
+    "role": "ouverture",
+    "alt": "Boîte d'aquarelle ouverte, pinceaux et feuille blanche sur une table près d'une fenêtre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "984f636cddf0215e",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "32% 74%"
+    },
+    "cadrage": "57% 66%",
+    "sujet": {
+      "x": 18.8,
+      "y": 4.5,
+      "l": 81.2,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/atelier-table-640.webp",
+      "grok/atelier-table-1280.webp",
+      "grok/atelier-table-1920.webp",
+      "grok/atelier-table-mobile-640.webp",
+      "grok/atelier-table-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/atelier-table-640.webp": 29916,
+      "grok/atelier-table-1280.webp": 94796,
+      "grok/atelier-table-1920.webp": 159578,
+      "grok/atelier-table-mobile-640.webp": 70862,
+      "grok/atelier-table-mobile-1080.webp": 144196
+    },
+    "media": "c.media({ nom: 'grok/atelier-table', alt: \"Boîte d'aquarelle ouverte, pinceaux et feuille blanche sur une table près d'une fenêtre\", cadrage: '57% 66%', cadrageMobile: '32% 74%', sizes: '100vw', priorite: true })"
+  },
+  "grok/papier": {
+    "nom": "grok/papier",
+    "source": "recu/grok/papier.jpg",
+    "role": "section-fond",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "13149657f7617a68",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": null,
+    "cadrage": "65% 90%",
+    "sujet": {
+      "x": 6.3,
+      "y": 77.8,
+      "l": 93.7,
+      "h": 22.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.91,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.68,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/papier-640.webp",
+      "grok/papier-1280.webp",
+      "grok/papier-1920.webp",
+      "grok/papier-2560.webp"
+    ],
+    "poids": {
+      "grok/papier-640.webp": 20920,
+      "grok/papier-1280.webp": 115678,
+      "grok/papier-1920.webp": 216108,
+      "grok/papier-2560.webp": 239638
+    },
+    "media": "c.media({ nom: 'grok/papier', alt: \"\", cadrage: '65% 90%', sizes: '100vw' })"
+  },
+  "grok/chevalet-vide": {
+    "nom": "grok/chevalet-vide",
+    "source": "recu/grok/chevalet-vide.jpg",
+    "role": "404",
+    "alt": "Chevalet vide sur un ponton à marée basse",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "79d8d8741eec7137",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 79%"
+    },
+    "cadrage": "64% 79%",
+    "sujet": {
+      "x": 3.1,
+      "y": 40.9,
+      "l": 93.8,
+      "h": 54.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.92,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.5,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/chevalet-vide-640.webp",
+      "grok/chevalet-vide-1280.webp",
+      "grok/chevalet-vide-1920.webp",
+      "grok/chevalet-vide-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/chevalet-vide-640.webp": 23196,
+      "grok/chevalet-vide-1280.webp": 82662,
+      "grok/chevalet-vide-1920.webp": 144022,
+      "grok/chevalet-vide-mobile-640.webp": 50990
+    },
+    "media": "c.media({ nom: 'grok/chevalet-vide', alt: \"Chevalet vide sur un ponton à marée basse\", cadrage: '64% 79%', cadrageMobile: '50% 79%', sizes: '100vw' })"
+  },
+  "maree-pano": {
+    "nom": "maree-pano",
+    "source": "recu/dessins/maree-pano.webp",
+    "role": "section-fond",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "4d579a03998c7fbb",
+    "ratio": "5900:900",
+    "largeurs": [
+      3933,
+      5900
+    ],
+    "mobile": null,
+    "cadrage": "55% 52%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.33,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 5900,
+      "height": 900,
+      "source": [
+        5900,
+        900
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "maree-pano-3933.webp",
+      "maree-pano-5900.webp"
+    ],
+    "poids": {
+      "maree-pano-3933.webp": 62716,
+      "maree-pano-5900.webp": 98214
+    },
+    "media": "c.media({ nom: 'maree-pano', alt: \"\", cadrage: '55% 52%', sizes: '100vw' })"
+  },
+  "barbatre-dessin": {
+    "nom": "barbatre-dessin",
+    "source": "recu/dessins/barbatre-dessin.webp",
+    "role": "galerie",
+    "alt": "Dessin de Barbâtre au bout du passage du Gois : une balise-refuge, les maisons blanches et le clocher",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "79a541357a6922ca",
+    "ratio": "1520:560",
+    "largeurs": [
+      760,
+      1520
+    ],
+    "mobile": null,
+    "cadrage": "54% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 16.7,
+      "l": 100,
+      "h": 66.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.64,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.5,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1520,
+      "height": 560,
+      "source": [
+        1520,
+        560
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "barbatre-dessin-760.webp",
+      "barbatre-dessin-1520.webp"
+    ],
+    "poids": {
+      "barbatre-dessin-760.webp": 10168,
+      "barbatre-dessin-1520.webp": 22656
+    },
+    "media": "c.media({ nom: 'barbatre-dessin', alt: \"Dessin de Barbâtre au bout du passage du Gois : une balise-refuge, les maisons blanches et le clocher\", cadrage: '54% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1520 / 560' })"
+  }
+}

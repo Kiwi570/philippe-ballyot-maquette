@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Expositions : Philippe Ballyot à Barbâtre</title>
+<meta name="description" content="Dix-huit expositions d&#39;aquarelles à Barbâtre, sur l&#39;île de Noirmoutier, depuis 2008. La dernière : du 17 au 23 août 2026, salle des Bourguignottes.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://philippe-ballyot-maquette.vercel.app/expositions">
+<style>:root{--fond:#F7F4EE;--texte:#1B2A33;--voile-fond:#16344A;--ouverture-fond:#F7F4EE;--menu-fond:#16344A}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/castoro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/albert-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F7F4EE">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Philippe Ballyot">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Expositions : Philippe Ballyot à Barbâtre">
+<meta property="og:description" content="Dix-huit expositions d&#39;aquarelles à Barbâtre, sur l&#39;île de Noirmoutier, depuis 2008. La dernière : du 17 au 23 août 2026, salle des Bourguignottes.">
+<meta property="og:url" content="https://philippe-ballyot-maquette.vercel.app/expositions">
+<meta property="og:image" content="https://philippe-ballyot-maquette.vercel.app/assets/partage/expositions-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Affiche de l&#39;exposition de Barbâtre 2026">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Philippe Ballyot","jobTitle":"Peintre aquarelliste","email":"mailto:ballyot@yahoo.fr","url":"https://philippe-ballyot-maquette.vercel.app/","description":"Peintre aquarelliste autodidacte : l'île de Noirmoutier, les Yvelines et l'Oise, à l'atelier et sur le motif."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="glisse" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="64" height="64"><span data-voile-libelle>Expositions</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo.svg" alt="" width="72" height="72" data-ouverture-objet>
+  <p class="ouverture-nom"><span class="ouverture-nom-texte">Philippe Ballyot</span></p>
+  <svg class="ouverture-trait" viewBox="0 0 320 28" aria-hidden="true" focusable="false"><path d="M4 18 C 60 6, 120 26, 180 14 S 280 8, 316 16" /></svg>
+  <p class="ouverture-ligne">Aquarelles de l&#39;île de Noirmoutier</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Philippe Ballyot" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="logo-nom">Philippe Ballyot</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/aquarelles" data-libelle="Aquarelles">Aquarelles</a></li><li><a href="/l-artiste" data-libelle="L&#39;artiste">L&#39;artiste</a></li><li><a href="/expositions" data-libelle="Expositions" aria-current="page">Expositions</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Écrire</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/aquarelles" class="menu-lien" data-libelle="Aquarelles">Aquarelles</a></li><li style="--i:2"><a href="/l-artiste" class="menu-lien" data-libelle="L&#39;artiste">L&#39;artiste</a></li><li style="--i:3"><a href="/expositions" class="menu-lien" data-libelle="Expositions" aria-current="page">Expositions</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-contact"><a class="bouton" href="/contact" data-libelle="Contact">Lui écrire</a><span class="menu-email">ballyot@yahoo.fr</span></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="expo-tete" id="debut">
+  <div class="conteneur expo-tete-grille">
+    <div class="expo-tete-texte">
+      <p class="surtitre masque-ecran-bas" data-anime>Expositions</p>
+      <h1 data-anime="lignes">Barbâtre, au mois d&#39;août</h1>
+      <p class="masque-ecran-bas" data-anime>Depuis 2008, Philippe Ballyot expose ses aquarelles à Barbâtre, sur l&#39;île de Noirmoutier : dix-huit expositions, à la mairie, à la salle Océane, aux Noures et à la salle des Bourguignottes.</p>
+      <p class="expo-tete-actions" data-anime><a href="/contact?sujet=exposition" class="bouton" data-libelle="Contact" data-action-principale>Être prévenu de la prochaine</a><span class="expo-prochaine" data-info-cle>Prochaine exposition : pas encore annoncée.</span></p>
+    </div>
+    <div class="expo-date" data-iris-centre>
+      <p class="expo-date-annee" aria-hidden="true">2026</p>
+      <div class="expo-date-fiche" data-anime>
+        <p class="expo-date-statut"><span class="pastille">Terminée</span></p>
+        <p class="expo-date-jours">Du 17 au 23 août 2026</p>
+        <p>Salle des Bourguignottes, Barbâtre<br>10 h 30-12 h 30 et 16 h 30-19 h</p>
+      </div>
+      <a class="affiche expo-date-affiche" href="/assets/images/affiche-2026-1200.webp" data-sans-transition data-affiche="2026" aria-label="Voir l&#39;affiche de l&#39;exposition 2026"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2026-1200.webp" srcset="/assets/images/affiche-2026-320.webp 320w, /assets/images/affiche-2026-640.webp 640w, /assets/images/affiche-2026-1200.webp 1200w" sizes="200px" alt="Affiche de l&#39;exposition de Barbâtre 2026" width="1200" height="1675" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure></a>
+    </div>
+  </div>
+</section>
+<section class="frise" id="frise">
+  <div class="conteneur frise-tete">
+    <h2 data-anime="lignes">Dix-huit étés</h2>
+    <p data-anime>Les dates et les salles, lues sur les affiches. Touchez une affiche pour la voir en grand.</p>
+  </div>
+  <ol class="conteneur frise-liste">
+    <li class="frise-annee" id="expo-2026">
+      <p class="frise-an" data-anime>2026</p>
+      <div class="frise-infos" data-anime>
+        <p class="frise-dates">Du lundi 17 au dimanche 23 août 2026</p>
+        <p class="frise-lieu">Salle des Bourguignottes</p>
+        <p class="frise-horaires">10 h 30-12 h 30 et 16 h 30-19 h</p>
+        <p class="frise-note">« Couleurs et lumières de l&#39;île »</p>
+      </div>
+      <a class="affiche frise-affiche" href="/assets/images/affiche-2026-1200.webp" data-sans-transition data-affiche="2026" aria-label="Voir l&#39;affiche de l&#39;exposition 2026"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2026-1200.webp" srcset="/assets/images/affiche-2026-320.webp 320w, /assets/images/affiche-2026-640.webp 640w, /assets/images/affiche-2026-1200.webp 1200w" sizes="120px" alt="Affiche de l&#39;exposition de Barbâtre 2026" width="1200" height="1675" loading="lazy" decoding="async">
+  </picture>
+</figure></a>
+    </li><li class="frise-annee" id="expo-2025">
+      <p class="frise-an" data-anime>2025</p>
+      <div class="frise-infos" data-anime>
+        <p class="frise-dates">Du lundi 11 au dimanche 17 août 2025</p>
+        <p class="frise-lieu">Salle des Bourguignottes</p>
+        <p class="frise-horaires">10 h 30-12 h 30 et 16 h 30-18 h 30</p>
+        <p class="frise-note">« Couleurs et lumières de l&#39;île »</p>
+      </div>
+      <a class="affiche frise-affiche" href="/assets/images/affiche-2025-1200.webp" data-sans-transition data-affiche="2025" aria-label="Voir l&#39;affiche de l&#39;exposition 2025"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2025-1200.webp" srcset="/assets/images/affiche-2025-320.webp 320w, /assets/images/affiche-2025-640.webp 640w, /assets/images/affiche-2025-1200.webp 1200w" sizes="120px" alt="Affiche de l&#39;exposition de Barbâtre 2025" width="1200" height="1799" loading="lazy" decoding="async">
+  </picture>
+</figure></a>
+    </li><li class="frise-annee" id="expo-2024">
+      <p class="frise-an" data-anime>2024</p>
+      <div class="frise-infos" data-anime>
+        <p class="frise-dates">Du lundi 5 au dimanche 11 août 2024</p>
+        <p class="frise-lieu">Salle des Bourguignottes</p>
+        <p class="frise-horaires">10 h 30-12 h 30 et 16 h 30-19 h</p>
+        <p class="frise-note">« Lumières de l&#39;île »</p>
+      </div>
+      <a class="affiche frise-affiche" href="/assets/images/affiche-2024-1200.webp" data-sans-transition data-affiche="2024" aria-label="Voir l&#39;affiche de l&#39;exposition 2024"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2024-1200.webp" srcset="/assets/images/affiche-2024-320.webp 320w, /assets/images/affiche-2024-640.webp 640w, /assets/images/affiche-2024-1200.webp 1200w" sizes="120px" alt="Affiche de l&#39;exposition de Barbâtre 2024" width="1200" height="1799" loading="lazy" decoding="async">
+  </picture>
+</figure></a>
+    </li><li class="frise-annee" id="expo-2023">
+      <p class="frise-an" data-anime>2023</p>
+      <div class="frise-infos" data-anime>
+        <p class="frise-dates">Du lundi 21 au dimanche 27 août 2023</p>
+        <p class="frise-lieu">Salle des Bourguignottes</p>
+        <p class="frise-horaires">10 h 30-12 h et 16 h 30-19 h</p>
+        <p class="frise-note">« Lumières de l&#39;île »</p>
+      </div>
+      <a class="affiche frise-affiche" href="/assets/images/affiche-2023-1200.webp" data-sans-transition data-affiche="2023" aria-label="Voir l&#39;affiche de l&#39;exposition 2023"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2023-1200.webp" srcset="/assets/images/affiche-2023-320.webp 320w, /assets/images/affiche-2023-640.webp 640w, /assets/images/affiche-2023-1200.webp 1200w" sizes="120px" alt="Affiche de l&#39;exposition de Barbâtre 2023" width="1200" height="1799" loading="lazy" decoding="async">
+  </picture>
+</figure></a>
+    </li><li class="frise-annee" id="expo-2022">
+      <p class="frise-an" data-anime>2022</p>
+      <div class="frise-infos" data-anime>
+        <p class="frise-dates">Du 22 au 28 août 2022</p>
+        <p class="frise-lieu">Les Noures, 15 rue de l&#39;Estacade</p>
+        <p class="frise-horaires">10 h 30-12 h et 16 h 30-19 h</p>
+      </div>
+      <a class="affiche frise-affiche" href="/assets/images/affiche-2022-1200.webp" data-sans-transition data-affiche="2022" aria-label="Voir l&#39;affiche de l&#39;exposition 2022"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2022-1200.webp" srcset="/assets/images/affiche-2022-320.webp 320w, /assets/images/affiche-2022-640.webp 640w, /assets/images/affiche-2022-1200.webp 1200w" sizes="120px" alt="Affiche de l&#39;exposition de Barbâtre 2022" width="1200" height="1697" loading="lazy" decoding="async">
+  </picture>
+</figure></a>
+    </li><li class="frise-annee" id="expo-2021">
+      <p class="frise-an" data-anime>2021</p>
+      <div class="frise-infos" data-anime>
+        <p class="frise-dates">Du lundi 23 au dimanche 29 août 2021</p>
+        <p class="frise-lieu">Salle des Bourguignottes</p>
+        <p class="frise-horaires">10 h 30-12 h et 16 h 30-19 h</p>
+        <p class="frise-note">« Couleurs et lumière de l&#39;île »</p>
+      </div>
+      <a class="affiche frise-affiche" href="/assets/images/affiche-2021-1200.webp" data-sans-transition data-affiche="2021" aria-label="Voir l&#39;affiche de l&#39;exposition 2021"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2021-1200.webp" srcset="/assets/images/affiche-2021-320.webp 320w, /assets/images/affiche-2021-640.webp 640w, /assets/images/affiche-2021-1200.webp 1200w" sizes="120px" alt="Affiche de l&#39;exposition de Barbâtre 2021" width="1200" height="1674" loading="lazy" decoding="async">
+  </picture>
+</figure></a>
+    </li><li class="frise-annee" id="expo-2020">
+      <p class="frise-an" data-anime>2020</p>
+      <div class="frise-infos" data-anime>
+        <p class="frise-dates">Du lundi 24 au dimanche 30 août 2020</p>
+        <p class="frise-lieu">Salle des Bourguignottes</p>
+        <p class="frise-note">« Couleurs et lumière de l&#39;île »</p>
+      </div>
+      <a class="affiche frise-affiche" href="/assets/images/affiche-2020-640.webp" data-sans-transition data-affiche="2020" aria-label="Voir l&#39;affiche de l&#39;exposition 2020"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2020-640.webp" srcset="/assets/images/affiche-2020-320.webp 320w, /assets/images/affiche-2020-640.webp 640w" sizes="120px" alt="Affiche de l&#39;exposition de Barbâtre 2020" width="640" height="905" loading="lazy" decoding="async">
+  </picture>
+</figure></a>
+    </li><li class="frise-annee" id="expo-2019">
+      <p class="frise-an" data-anime>2019</p>
+      <div class="frise-infos" data-anime>
+        <p class="frise-dates">Du 19 au 25 août 2019</p>
+        <p class="frise-lieu">Salle des Bourguignottes</p>
+        <p class="frise-horaires">Tous les jours, 16 h 30-19 h</p>
+      </div>
+      <a class="affiche frise-affiche" href="/assets/images/affiche-2019-1200.webp" data-sans-transition data-affiche="2019" aria-label="Voir l&#39;affiche de l&#39;exposition 2019"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2019-1200.webp" srcset="/assets/images/affiche-2019-320.webp 320w, /assets/images/affiche-2019-640.webp 640w, /assets/images/affiche-2019-1200.webp 1200w" sizes="120px" alt="Affiche de l&#39;exposition de Barbâtre 2019" width="1200" height="1688" loading="lazy" decoding="async">
+  </picture>
+</figure></a>
+    </li><li class="frise-annee" id="expo-2018">
+      <p class="frise-an" data-anime>2018</p>
+      <div class="frise-infos" data-anime>
+        <p class="frise-dates">Du 31 juillet au 7 août 2018</p>
+        <p class="frise-lieu">Les Noures, 15 rue de l&#39;Estacade</p>
+        <p class="frise-horaires">Tous les jours, 16 h 30-19 h</p>
+      </div>
+      <a class="affiche frise-affiche" href="/assets/images/affiche-2018-640.webp" data-sans-transition data-affiche="2018" aria-label="Voir l&#39;affiche de l&#39;exposition 2018"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2018-640.webp" srcset="/assets/images/affiche-2018-320.webp 320w, /assets/images/affiche-2018-640.webp 640w" sizes="120px" alt="Affiche de l&#39;exposition de Barbâtre 2018" width="640" height="896" loading="lazy" decoding="async">
+  </picture>
+</figure></a>
+    </li><li class="frise-annee" id="expo-2017">
+      <p class="frise-an" data-anime>2017</p>
+      <div class="frise-infos" data-anime>
+        <p class="frise-dates">Du 2 au 10 août 2017</p>
+        <p class="frise-lieu">Salle des Bourguignottes (ancienne mairie)</p>
+        <p class="frise-horaires">Tous les jours, 10 h-12 h et 16 h-19 h</p>
+        <p class="frise-note">Avec Aïda Foucault, pastels</p>
+      </div>
+      <a class="affiche frise-affiche" href="/assets/images/affiche-2017-1200.webp" data-sans-transition data-affiche="2017" aria-label="Voir l&#39;affiche de l&#39;exposition 2017"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2017-1200.webp" srcset="/assets/images/affiche-2017-320.webp 320w, /assets/images/affiche-2017-640.webp 640w, /assets/images/affiche-2017-1200.webp 1200w" sizes="120px" alt="Affiche de l&#39;exposition de Barbâtre 2017" width="1200" height="1688" loading="lazy" decoding="async">
+  </picture>
+</figure></a>
+    </li><li class="frise-annee" id="expo-2015">
+      <p class="frise-an" data-anime>2015</p>
+      <div class="frise-infos" data-anime>
+        <p class="frise-dates">Du 15 au 25 août 2015</p>
+        <p class="frise-lieu">Les Noures, 15 rue de l&#39;Estacade</p>
+        <p class="frise-horaires">Tous les jours, 17 h-19 h</p>
+      </div>
+      <a class="affiche frise-affiche" href="/assets/images/affiche-2015-1200.webp" data-sans-transition data-affiche="2015" aria-label="Voir l&#39;affiche de l&#39;exposition 2015"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2015-1200.webp" srcset="/assets/images/affiche-2015-320.webp 320w, /assets/images/affiche-2015-640.webp 640w, /assets/images/affiche-2015-1200.webp 1200w" sizes="120px" alt="Affiche de l&#39;exposition de Barbâtre 2015" width="1200" height="1688" loading="lazy" decoding="async">
+  </picture>
+</figure></a>
+    </li><li class="frise-annee" id="expo-2014">
+      <p class="frise-an" data-anime>2014</p>
+      <div class="frise-infos" data-anime>
+        <p class="frise-dates">Du 13 au 25 août 2014</p>
+        <p class="frise-lieu">Salle Océane, place de l&#39;Église</p>
+        <p class="frise-horaires">Tous les jours, 10 h 30-12 h et 17 h-19 h</p>
+        <p class="frise-note">Exposition collective</p>
+      </div>
+      <a class="affiche frise-affiche" href="/assets/images/affiche-2014-1200.webp" data-sans-transition data-affiche="2014" aria-label="Voir l&#39;affiche de l&#39;exposition 2014"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2014-1200.webp" srcset="/assets/images/affiche-2014-320.webp 320w, /assets/images/affiche-2014-640.webp 640w, /assets/images/affiche-2014-1200.webp 1200w" sizes="120px" alt="Affiche de l&#39;exposition de Barbâtre 2014" width="1200" height="1697" loading="lazy" decoding="async">
+  </picture>
+</figure></a>
+    </li><li class="frise-annee" id="expo-2013">
+      <p class="frise-an" data-anime>2013</p>
+      <div class="frise-infos" data-anime>
+        <p class="frise-dates">Du 1er au 13 août 2013</p>
+        <p class="frise-lieu">Les Noures, 15 rue de l&#39;Estacade</p>
+        <p class="frise-horaires">Tous les jours, 10 h 30-12 h et 16 h-19 h</p>
+      </div>
+      <a class="affiche frise-affiche" href="/assets/images/affiche-2013-1200.webp" data-sans-transition data-affiche="2013" aria-label="Voir l&#39;affiche de l&#39;exposition 2013"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2013-1200.webp" srcset="/assets/images/affiche-2013-320.webp 320w, /assets/images/affiche-2013-640.webp 640w, /assets/images/affiche-2013-1200.webp 1200w" sizes="120px" alt="Affiche de l&#39;exposition de Barbâtre 2013" width="1200" height="1697" loading="lazy" decoding="async">
+  </picture>
+</figure></a>
+    </li><li class="frise-annee" id="expo-2012">
+      <p class="frise-an" data-anime>2012</p>
+      <div class="frise-infos" data-anime>
+        <p class="frise-dates">Du 27 juillet au 9 août 2012</p>
+        <p class="frise-lieu">Les Noures, rue de l&#39;Estacade</p>
+        <p class="frise-horaires">Tous les jours, 10 h 30-12 h 30 et 16 h-19 h</p>
+        <p class="frise-note">Avec Jean-Marie Boret</p>
+      </div>
+      <a class="affiche frise-affiche" href="/assets/images/affiche-2012-1200.webp" data-sans-transition data-affiche="2012" aria-label="Voir l&#39;affiche de l&#39;exposition 2012"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2012-1200.webp" srcset="/assets/images/affiche-2012-320.webp 320w, /assets/images/affiche-2012-640.webp 640w, /assets/images/affiche-2012-1200.webp 1200w" sizes="120px" alt="Affiche de l&#39;exposition de Barbâtre 2012" width="1200" height="1697" loading="lazy" decoding="async">
+  </picture>
+</figure></a>
+    </li><li class="frise-annee" id="expo-2011">
+      <p class="frise-an" data-anime>2011</p>
+      <div class="frise-infos" data-anime>
+        <p class="frise-dates">Du 25 juillet au 7 août 2011</p>
+        <p class="frise-lieu">Salle Océane, place de l&#39;Église</p>
+        <p class="frise-horaires">Tous les jours, 10 h 30-12 h 30 et 16 h-19 h</p>
+        <p class="frise-note">Avec Aïda Foucault et Bernadette Daveau</p>
+      </div>
+      <a class="affiche frise-affiche" href="/assets/images/affiche-2011-1200.webp" data-sans-transition data-affiche="2011" aria-label="Voir l&#39;affiche de l&#39;exposition 2011"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2011-1200.webp" srcset="/assets/images/affiche-2011-320.webp 320w, /assets/images/affiche-2011-640.webp 640w, /assets/images/affiche-2011-1200.webp 1200w" sizes="120px" alt="Affiche de l&#39;exposition de Barbâtre 2011" width="1200" height="1697" loading="lazy" decoding="async">
+  </picture>
+</figure></a>
+    </li><li class="frise-annee" id="expo-2010">
+      <p class="frise-an" data-anime>2010</p>
+      <div class="frise-infos" data-anime>
+        <p class="frise-dates">Du 29 juillet au 11 août 2010</p>
+        <p class="frise-lieu">Salle Océane, place de l&#39;Église</p>
+        <p class="frise-horaires">Tous les jours, 10 h-12 h et 16 h-19 h</p>
+        <p class="frise-note">Avec Maryse Wormser</p>
+      </div>
+      <a class="affiche frise-affiche" href="/assets/images/affiche-2010-1200.webp" data-sans-transition data-affiche="2010" aria-label="Voir l&#39;affiche de l&#39;exposition 2010"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2010-1200.webp" srcset="/assets/images/affiche-2010-320.webp 320w, /assets/images/affiche-2010-640.webp 640w, /assets/images/affiche-2010-1200.webp 1200w" sizes="120px" alt="Affiche de l&#39;exposition de Barbâtre 2010" width="1200" height="1697" loading="lazy" decoding="async">
+  </picture>
+</figure></a>
+    </li><li class="frise-annee" id="expo-2009">
+      <p class="frise-an" data-anime>2009</p>
+      <div class="frise-infos" data-anime>
+        <p class="frise-dates">Du 3 au 16 août 2009</p>
+        <p class="frise-lieu">Salle Océane, près de l&#39;église</p>
+      </div>
+      <a class="affiche frise-affiche" href="/assets/images/affiche-2009-1200.webp" data-sans-transition data-affiche="2009" aria-label="Voir l&#39;affiche de l&#39;exposition 2009"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2009-1200.webp" srcset="/assets/images/affiche-2009-320.webp 320w, /assets/images/affiche-2009-640.webp 640w, /assets/images/affiche-2009-1200.webp 1200w" sizes="120px" alt="Affiche de l&#39;exposition de Barbâtre 2009" width="1200" height="1696" loading="lazy" decoding="async">
+  </picture>
+</figure></a>
+    </li><li class="frise-annee" id="expo-2008">
+      <p class="frise-an" data-anime>2008</p>
+      <div class="frise-infos" data-anime>
+        <p class="frise-dates">Du 28 juillet au 12 août 2008</p>
+        <p class="frise-lieu">Mairie de Barbâtre</p>
+      </div>
+      <a class="affiche frise-affiche" href="/assets/images/affiche-2008-1200.webp" data-sans-transition data-affiche="2008" aria-label="Voir l&#39;affiche de l&#39;exposition 2008"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/affiche-2008-1200.webp" srcset="/assets/images/affiche-2008-320.webp 320w, /assets/images/affiche-2008-640.webp 640w, /assets/images/affiche-2008-1200.webp 1200w" sizes="120px" alt="Affiche de l&#39;exposition de Barbâtre 2008" width="1200" height="1697" loading="lazy" decoding="async">
+  </picture>
+</figure></a>
+    </li>
+  </ol>
+</section>
+<section class="salles-barbatre" id="salles">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Les salles de Barbâtre</h2>
+    <ul class="salles-barbatre-liste" data-anime="cascade">
+      <li class="salle-lieu"><p class="salle-lieu-nom">Salle des Bourguignottes</p><p>L&#39;ancienne mairie de Barbâtre</p><p class="salle-lieu-annees">2017, 2019 à 2021, 2023 à 2026</p></li><li class="salle-lieu"><p class="salle-lieu-nom">Les Noures</p><p>15 rue de l&#39;Estacade, Barbâtre</p><p class="salle-lieu-annees">2012, 2013, 2015, 2018, 2022</p></li><li class="salle-lieu"><p class="salle-lieu-nom">Salle Océane</p><p>Place de l&#39;Église, Barbâtre</p><p class="salle-lieu-annees">2009, 2010, 2011, 2014</p></li>
+    </ul>
+    <p class="salles-barbatre-note" data-anime>Il expose aussi en région parisienne.</p>
+  </div>
+</section>
+<section class="bande-fin bande-fin--sable" id="fin">
+  <div class="conteneur bande-fin-grille">
+    <p class="bande-fin-texte" data-anime>Les dates de la prochaine exposition seront annoncées ici. Écrivez-lui pour être prévenu.</p>
+    <p class="bande-fin-actions" data-anime><a href="/contact?sujet=exposition" class="bouton" data-libelle="Contact">Être prévenu de la prochaine</a><a href="/aquarelles" class="lien-fleche" data-libelle="Aquarelles">Voir les aquarelles</a></p>
+  </div>
+</section>
+<div class="visionneuse visionneuse--affiche" data-affiche-fenetre data-recouvrement role="dialog" aria-modal="true" aria-label="Voir l&#39;affiche de l&#39;exposition" hidden>
+  <div class="visionneuse-scene"><figure class="visionneuse-figure"><div class="visionneuse-cadre"></div><figcaption class="visionneuse-legende"><span class="visionneuse-titre"></span></figcaption></figure></div>
+  <button type="button" class="visionneuse-bouton visionneuse-fermer" data-fermer aria-label="Fermer">✕</button>
+</div>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom" data-effet="signature"><span class="signature-texte">Ph. Ballyot</span><svg class="signature-trait" viewBox="0 0 320 28" aria-hidden="true" focusable="false"><path d="M4 18 C 60 6, 120 26, 180 14 S 280 8, 316 16" /></svg></p>
+      <p>Aquarelles de l&#39;île de Noirmoutier, des Yvelines et de l&#39;Oise. Dix-huit expositions à Barbâtre depuis 2008.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/aquarelles" data-libelle="Aquarelles">Aquarelles</a></li><li><a href="/l-artiste" data-libelle="L&#39;artiste">L&#39;artiste</a></li><li><a href="/expositions" data-libelle="Expositions" aria-current="page">Expositions</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>E-mail</strong></p>
+      <p><a class="pied-email" href="mailto:ballyot@yahoo.fr">ballyot@yahoo.fr</a></p>
+      <p><a href="#haut" data-sans-transition>Retour en haut</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette : les informations marquées « à compléter » seront fournies par l&#39;artiste.</p><p>Mentions légales (à compléter) · Politique de confidentialité (à compléter) · © Philippe Ballyot</p></div>
+</footer>
+<div data-barre-fixe>
+  <a href="/aquarelles" class="bouton bouton--contour" data-libelle="Aquarelles">Voir les aquarelles</a>
+  <a href="/contact" class="bouton" data-libelle="Contact">Lui écrire</a>
+</div>
+</body>
+</html>
