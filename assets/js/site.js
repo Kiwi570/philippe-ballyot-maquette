@@ -3,7 +3,7 @@
    lavis     : une œuvre apparaît par une tache d'eau qui s'étend (masque), puis reste nette, sans filtre.
    signature : le nom se trace (intro) et le trait de pinceau se dessine (pied de page).
    Le reste vient de la bibliothèque du socle, posé par attributs dans les pages. */
-import { demarrer, versObjet, suivre, lacher, bloquerDefilement, debloquerDefilement } from './socle/index.js?v=2';
+import { demarrer, versObjet, boucle, suivre, lacher, bloquerDefilement, debloquerDefilement } from './socle/index.js?v=3';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -12,71 +12,118 @@ const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
 /* ———— Marée basse ———— */
-const PANO = { W: 5900, H: 900, balises: Array.from({ length: 9 }, (_, i) => 1140 + i * 470), ecart: 470 };
+const PANO = { W: 5900, H: 900, balises: Array.from({ length: 9 }, (_, i) => 1140 + i * 470), ecart: 470, route: 712 };
 const lisse = (v) => v * v * (3 - 2 * v);
+const doux = (v) => 0.5 - Math.cos(Math.PI * v) / 2;
 const borne = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 
 function maree() {
   const sec = $('.maree');
   if (!sec || !gsap || !ST) return;
-  const cadre = $('.maree-cadre', sec), piste = $('.maree-piste', sec), eau = $('.maree-eau-corps', sec);
-  const cartes = $$('.maree-carte', sec), tete = $('.maree-tete', sec), fin = $('.maree-fin', sec);
+  const cadre = $('.maree-cadre', sec), piste = $('.maree-piste', sec), eau = $('.maree-eau-corps', sec), houle = $('.maree-houle', sec);
+  const nuages = $('.maree-plan--nuages', sec), large = $('.maree-plan--large', sec), avant = $('.maree-plan--avant', sec);
+  const voiture = $('.maree-voiture', sec), carrosserie = $('.maree-carrosserie', sec), roues = $$('.maree-roue', sec);
+  const bouffees = $$('.maree-bouffee', sec);
+  const cartes = $$('.maree-carte', sec), feuilles = cartes.map((c) => $('.maree-feuille', c));
+  const tete = $('.maree-tete', sec), fin = $('.maree-fin', sec);
   const point = $('.maree-route-point', sec), ligne = $('.maree-route-ligne', sec);
   const m = {};
   const visible = new Map();
+  const etat = { p: 0, X: 0, vitesse: 0, arret: 0 };
 
   function mesurer() {
     const vw = cadre.clientWidth, vh = cadre.clientHeight;
     const s = vh / PANO.H, telephone = vw <= 760;
     m.vw = vw; m.s = s; m.sp = PANO.ecart * s;
-    m.cx = telephone ? vw * 0.5 : vw * 0.6;
+    m.cx = telephone ? vw * 0.62 : vw * 0.6;
     m.xk = PANO.balises.map((b) => b * s - m.cx);
     m.fin = Math.max(m.xk[8] + m.sp * 0.6, PANO.W * s - vw);
     m.ligne = ligne ? ligne.clientWidth : 0;
+    m.vl = 124 * s * (telephone ? 1.15 : 1.25);
+    m.vx = m.cx - 70 * s - m.vl;
+    m.vy = PANO.route * s - m.vl * (52 / 124) - 4 * s;
+    sec.style.setProperty('--s', (m.vl / 124).toFixed(3));
   }
 
   function regler(el, o, extra = {}) {
     const vu = o > 0.01;
-    if (visible.get(el) !== vu) { el.style.visibility = vu ? 'visible' : 'hidden'; visible.set(el, vu); }
+    if (visible.get(el) !== vu) { el.style.visibility = vu ? 'visible' : 'hidden'; el.style.pointerEvents = vu && o > 0.6 ? 'auto' : 'none'; visible.set(el, vu); }
     gsap.set(el, { opacity: o, ...extra });
   }
 
-  /* La caméra s'arrête à chaque balise : l'aquarelle y reste entière pendant la plus grande part de son segment. */
-  const DEBUT = 0.06, FIN_BALISES = 0.86, ARRIVEE = 0.93, MARCHE = 0.3;
+  /* Caméra continue : entre deux balises, un départ et une arrivée en douceur, puis un temps d'arrêt devant l'œuvre. */
+  const DEBUT = 0.06, FIN_BALISES = 0.86, ARRIVEE = 0.93, MARCHE = 0.55;
   function camera(p) {
     if (p <= DEBUT) return 0;
     if (p < FIN_BALISES) {
       const seg = ((p - DEBUT) / (FIN_BALISES - DEBUT)) * 9;
       const k = Math.min(8, Math.floor(seg)), f = seg - k;
       const de = k === 0 ? 0 : m.xk[k - 1], a = m.xk[k];
-      return f < MARCHE ? de + (a - de) * lisse(f / MARCHE) : a;
+      return de + (a - de) * doux(borne(f / MARCHE));
     }
-    return m.xk[8] + (m.fin - m.xk[8]) * lisse(borne((p - FIN_BALISES) / (ARRIVEE - FIN_BALISES)));
+    return m.xk[8] + (m.fin - m.xk[8]) * doux(borne((p - FIN_BALISES) / (ARRIVEE - FIN_BALISES)));
   }
 
   function rendre(p) {
     if (!m.s) mesurer();
-    /* 0 → 0,06 : le titre s'efface ; 0,06 → 0,86 : neuf arrêts, un par balise ; 0,86 → 0,93 : vers Barbâtre ; puis le panneau de fin. */
     const titre = 1 - lisse(borne((p - 0.02) / 0.045));
     const X = camera(p);
+    etat.vitesse = X - etat.X; etat.X = X;
     gsap.set(piste, { x: -X });
+    gsap.set(large, { x: -X * 0.6 });
+    gsap.set(avant, { x: -X * 1.25 });
+    nuages._x = -X * 0.3;
     const foyer = (X + m.cx) / m.s;
     gsap.set(eau, { x: foyer + 170, y: 70 * p });
     regler(tete, titre, { y: (1 - titre) * -24 });
+    /* La voiture entre par la gauche, puis la caméra la suit ; ses roues tournent selon la distance parcourue. */
+    const entree = lisse(borne((p - 0.01) / 0.05));
+    const vxEcran = m.vx - (1 - entree) * (m.vx + m.vl + 60);
+    voiture._x = vxEcran; voiture._monde = X + vxEcran;
+    const angle = (voiture._monde / (11 * m.vl / 124)) * 57.3;
+    gsap.set(roues[0], { rotation: angle, svgOrigin: '31 52' });
+    gsap.set(roues[1], { rotation: angle, svgOrigin: '95 52' });
     cartes.forEach((c, k) => {
-      const d = Math.abs(X - m.xk[k]) / m.sp;
-      const v = lisse(borne(1 - (d - 0.1) / 0.32)) * (1 - titre);
-      regler(c, v, { y: (1 - v) * 34, rotation: (1 - v) * (k % 2 ? 2 : -2) + (k % 2 ? 0.6 : -0.6) });
+      const d = (X - m.xk[k]) / m.sp;
+      const v = lisse(borne(1 - (Math.abs(d) - 0.08) / 0.34)) * (1 - titre);
+      if (d <= 0) {
+        /* Elle arrive : l'eau de l'aquarelle s'étend depuis le centre. */
+        feuilles[k].style.setProperty('--r', (-22 + v * 142).toFixed(1));
+        regler(c, v > 0.01 ? 1 : 0, { y: (1 - v) * 18, rotation: (k % 2 ? 0.6 : -0.6) + (1 - v) * (k % 2 ? 1.5 : -1.5) });
+      } else {
+        /* Elle repart : la feuille s'envole doucement. */
+        feuilles[k].style.setProperty('--r', '120');
+        regler(c, v, { y: -(1 - v) * 70, rotation: (k % 2 ? 0.6 : -0.6) + (1 - v) * (k % 2 ? 5 : -5) });
+      }
     });
     const f = lisse(borne((p - 0.9) / 0.05));
     regler(fin, f, { y: (1 - f) * 24 });
     if (point) gsap.set(point, { x: (X / m.fin) * m.ligne });
   }
 
+  /* Ce qui vit même à l'arrêt : houle, nuages, moteur de la voiture, bouffées quand elle roule. */
+  let prochaine = 0, ib = 0;
+  boucle(cadre, (dt, t) => {
+    if (!m.s) return;
+    if (houle) gsap.set(houle, { x: Math.sin(t * 0.6) * 26, y: Math.sin(t * 0.9) * 3 });
+    gsap.set(nuages, { x: (nuages._x || 0) + Math.sin(t * 0.05) * 40 });
+    const roule = Math.abs(etat.vitesse) > 0.15;
+    etat.arret = roule ? 0 : etat.arret + dt;
+    const tremble = roule ? Math.sin((voiture._monde || 0) / 14) * 1.4 * m.s : Math.sin(t * 38) * 0.55 * m.s;
+    gsap.set(voiture, { x: voiture._x || 0, y: m.vy });
+    gsap.set(carrosserie, { y: tremble, rotation: roule ? Math.sign(etat.vitesse) * -0.8 : 0, svgOrigin: '62 50' });
+    etat.vitesse *= 0.85;
+    if (roule && t > prochaine && bouffees.length) {
+      prochaine = t + 0.16;
+      const b = bouffees[ib++ % bouffees.length];
+      gsap.fromTo(b, { x: -4 * m.s, y: 0, scale: 0.4, opacity: 0.75 }, { x: -46 * m.s, y: -18 * m.s, scale: 1.7, opacity: 0, duration: 0.9, ease: 'power1.out' });
+    }
+  });
+
   const etatMaree = { p: 0 };
   gsap.to(etatMaree, {
     p: 1, ease: 'none',
-    scrollTrigger: { trigger: sec, start: 'top top', end: 'bottom bottom', scrub: 0.5, invalidateOnRefresh: true, onRefresh: () => { mesurer(); rendre(etatMaree.p); } },
+    scrollTrigger: { trigger: sec, start: 'top top', end: 'bottom bottom', scrub: 0.9, invalidateOnRefresh: true, onRefresh: () => { mesurer(); rendre(etatMaree.p); } },
     onUpdate: () => rendre(etatMaree.p),
   });
   mesurer();

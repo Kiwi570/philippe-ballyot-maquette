@@ -1,6 +1,6 @@
 {
   "dossier": "/home/claude/philippe-ballyot-maquette/recu/dessins",
-  "date": "2026-12-03T14:51:43.617Z",
+  "date": "2026-12-03T16:31:01.620Z",
   "detection": "mesures sharp seulement",
   "planches": [
     "planche.jpg"
@@ -69,6 +69,266 @@
       "lisible": null,
       "empreinte": "5c95928586969d17",
       "drapeaux": []
+    },
+    {
+      "fichier": "maree-avant.webp",
+      "nom": "maree-avant",
+      "drapeau": null,
+      "largeur": 7400,
+      "hauteur": 170,
+      "ratio": "43.53",
+      "ratio_valeur": 43.529,
+      "orientation": "paysage",
+      "format": "webp",
+      "poids": 49364,
+      "transparence": true,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        50
+      ],
+      "cadrage_css": "49% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 0,
+        "bruit": 0.07,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "floue"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "0080929a989a9ada",
+      "drapeaux": [
+        "floue"
+      ]
+    },
+    {
+      "fichier": "maree-estran.webp",
+      "nom": "maree-estran",
+      "drapeau": null,
+      "largeur": 5900,
+      "hauteur": 900,
+      "ratio": "6.56",
+      "ratio_valeur": 6.556,
+      "orientation": "paysage",
+      "format": "webp",
+      "poids": 144864,
+      "transparence": true,
+      "sujet": {
+        "x": 3.1,
+        "y": 20,
+        "l": 96.9,
+        "h": 80,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        59
+      ],
+      "cadrage_css": "55% 59%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "gauche",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.8
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 45.5,
+        "bruit": 0.12,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "0000002a2c0803d1",
+      "drapeaux": [
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "maree-large.webp",
+      "nom": "maree-large",
+      "drapeau": null,
+      "largeur": 4400,
+      "hauteur": 130,
+      "ratio": "33.85",
+      "ratio_valeur": 33.846,
+      "orientation": "paysage",
+      "format": "webp",
+      "poids": 11500,
+      "transparence": true,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        50
+      ],
+      "cadrage_css": "49% 50%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 0,
+        "bruit": 0.05,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "floue"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "0000616969690028",
+      "drapeaux": [
+        "floue"
+      ]
+    },
+    {
+      "fichier": "maree-nuages.webp",
+      "nom": "maree-nuages",
+      "drapeau": null,
+      "largeur": 3600,
+      "hauteur": 420,
+      "ratio": "8.57",
+      "ratio_valeur": 8.571,
+      "orientation": "paysage",
+      "format": "webp",
+      "poids": 136378,
+      "transparence": true,
+      "sujet": {
+        "x": 0,
+        "y": 25,
+        "l": 100,
+        "h": 75,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        57
+      ],
+      "cadrage_css": "53% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.82,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "gauche",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "droite",
+          "score": 0.55,
+          "ton": "clair",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "bas",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 8.8,
+        "bruit": 0.06,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "099948630c2c0b00",
+      "drapeaux": [
+        "calme haut"
+      ]
     },
     {
       "fichier": "maree-pano.webp",

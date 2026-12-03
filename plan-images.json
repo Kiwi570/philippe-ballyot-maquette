@@ -1014,8 +1014,47 @@
   "consigne_scene": "An empty wooden field easel standing alone at the end of a weathered wooden jetty at low tide, wet sand and shallow tidal channels all around, a blank white board on the easel with nothing on it, soft Atlantic light, a gentle touch of humour."
  },
  {
-  "source": "recu/dessins/maree-pano.webp",
-  "nom": "maree-pano",
+  "source": "recu/dessins/barbatre-dessin.webp",
+  "nom": "barbatre-dessin",
+  "role": "galerie",
+  "ratio": "1520:560",
+  "largeurs": [
+   760,
+   1520
+  ],
+  "mobile": false,
+  "alt": "Dessin de Barbâtre au bout du passage du Gois : une balise-refuge, les maisons blanches et le clocher",
+  "beaute": 4
+ },
+ {
+  "source": "recu/dessins/maree-nuages.webp",
+  "nom": "maree-nuages",
+  "role": "section-fond",
+  "ratio": "3600:420",
+  "largeurs": [
+   2400,
+   3600
+  ],
+  "mobile": false,
+  "alt": "",
+  "beaute": 4
+ },
+ {
+  "source": "recu/dessins/maree-large.webp",
+  "nom": "maree-large",
+  "role": "section-fond",
+  "ratio": "4400:130",
+  "largeurs": [
+   2933,
+   4400
+  ],
+  "mobile": false,
+  "alt": "",
+  "beaute": 4
+ },
+ {
+  "source": "recu/dessins/maree-estran.webp",
+  "nom": "maree-estran",
   "role": "section-fond",
   "ratio": "5900:900",
   "largeurs": [
@@ -1027,16 +1066,16 @@
   "beaute": 4
  },
  {
-  "source": "recu/dessins/barbatre-dessin.webp",
-  "nom": "barbatre-dessin",
-  "role": "galerie",
-  "ratio": "1520:560",
+  "source": "recu/dessins/maree-avant.webp",
+  "nom": "maree-avant",
+  "role": "section-fond",
+  "ratio": "7400:170",
   "largeurs": [
-   760,
-   1520
+   4933,
+   7400
   ],
   "mobile": false,
-  "alt": "Dessin de Barbâtre au bout du passage du Gois : une balise-refuge, les maisons blanches et le clocher",
+  "alt": "",
   "beaute": 4
  }
 ]

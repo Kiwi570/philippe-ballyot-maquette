@@ -25,9 +25,9 @@ ${salles.map((s, i) => html`<section class="salle salle--${i % 2 ? 'sable' : 'pa
     <h2 id="titre-${s.id}" data-anime="lignes">${s.nom}</h2>
     <p data-anime>${c.t(`aquarelles.intro.${s.id}`)}</p>
   </div>
-  <ul class="conteneur oeuvres" data-anime="cascade">
+  <ul class="conteneur oeuvres">
     ${oeuvres.filter((o) => o.salle === s.id).map((o) => html`<li class="oeuvre oeuvre--${o.orientation}" id="oeuvre-${o.num}">
-      <a class="oeuvre-lien" href="#oeuvre-${o.num}" data-sans-transition data-visionneuse="${o.num}" aria-label="Agrandir l'aquarelle n° ${o.num}, ${o.titre}">
+      <a class="oeuvre-lien" href="#oeuvre-${o.num}" data-sans-transition data-anime data-visionneuse="${o.num}" aria-label="Agrandir l'aquarelle n° ${o.num}, ${o.titre}">
         <span class="feuille oeuvre-feuille">${c.media({ nom: o.nom, alt: o.alt, sizes: '(max-width: 760px) 92vw, (max-width: 1100px) 45vw, 30vw', classe: 'oeuvre-media', ratio: o.ratio })}</span>
       </a>
       <p class="oeuvre-titre"><span>N° ${o.num} · ${o.titre}</span><span class="oeuvre-prix" data-prix>${c.t('aquarelles.prix')}</span></p>

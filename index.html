@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/castoro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/albert-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#F7F4EE">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -140,8 +140,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="maree" id="maree" data-moment data-effet="maree" data-scene data-entete-cache aria-labelledby="maree-titre">
   <div class="maree-cadre" data-collant>
+    <div class="maree-plan maree-plan--nuages"><img src="/assets/images/maree-nuages-3600.webp" srcset="/assets/images/maree-nuages-2400.webp 2400w, /assets/images/maree-nuages-3600.webp 3600w" sizes="400vh" width="3600" height="420" alt="" loading="lazy" decoding="async"></div>
+    <div class="maree-plan maree-plan--large"><img src="/assets/images/maree-large-4400.webp" srcset="/assets/images/maree-large-2933.webp 2933w, /assets/images/maree-large-4400.webp 4400w" sizes="490vh" width="4400" height="130" alt="" loading="lazy" decoding="async"></div>
     <div class="maree-piste">
-      <img class="maree-pano" src="/assets/images/maree-pano-5900.webp" srcset="/assets/images/maree-pano-3933.webp 3933w, /assets/images/maree-pano-5900.webp 5900w" sizes="656vh" width="5900" height="900" alt="" loading="lazy" decoding="async">
+      <img class="maree-pano" src="/assets/images/maree-estran-5900.webp" srcset="/assets/images/maree-estran-3933.webp 3933w, /assets/images/maree-estran-5900.webp 5900w" sizes="656vh" width="5900" height="900" alt="" loading="lazy" decoding="async">
       <svg class="maree-eau" viewBox="0 0 5900 900" preserveAspectRatio="none" aria-hidden="true" focusable="false">
   <defs>
     <linearGradient id="maree-fondu" gradientUnits="userSpaceOnUse" x1="-200" y1="0" x2="520" y2="0">
@@ -154,10 +156,30 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <g class="maree-eau-corps">
     <path fill="url(#maree-fondu)" d="M-200 640 C 100 630, 300 650, 600 638 S 1100 626, 1400 640 S 2000 652, 2400 636 S 3100 626, 3500 640 S 4200 652, 4600 636 S 5400 630, 6800 640 L 6800 900 L -200 900 Z"/>
     <path fill="url(#maree-reflet)" d="M-200 640 C 100 630, 300 650, 600 638 S 1100 626, 1400 640 S 2000 652, 2400 636 S 3100 626, 3500 640 S 4200 652, 4600 636 S 5400 630, 6800 640 L 6800 662 C 5600 654, 4800 662, 4000 656 S 2600 668, 1600 660 S 400 666, -200 664 Z"/>
-    <path fill="none" stroke="#ffffff" stroke-width="3" opacity=".5" d="M700 700 h 160 M1300 760 h 220 M1900 720 h 140 M2500 790 h 260 M3100 712 h 180 M3700 770 h 200 M4300 730 h 160 M4900 800 h 240 M5500 716 h 160"/>
+    <g class="maree-houle"><path fill="none" stroke="#ffffff" stroke-width="3" opacity=".55" d="M700 700 h 160 M1300 760 h 220 M1900 720 h 140 M2500 790 h 260 M3100 712 h 180 M3700 770 h 200 M4300 730 h 160 M4900 800 h 240 M5500 716 h 160 M6100 742 h 180"/>
+    <path fill="none" stroke="#ffffff" stroke-width="2" opacity=".35" d="M500 820 h 120 M1100 690 h 90 M1700 850 h 160 M2300 740 h 110 M2900 830 h 150 M3500 700 h 100 M4100 860 h 170 M4700 760 h 120 M5300 840 h 140 M5900 780 h 120"/></g>
   </g>
 </svg>
     </div>
+    <div class="maree-voiture" aria-hidden="true" data-audit-ignorer>
+  <svg class="maree-voiture-dessin" viewBox="0 0 124 66" focusable="false">
+    <ellipse cx="62" cy="62" rx="52" ry="4" fill="#000" opacity=".16"/>
+    <g class="maree-carrosserie">
+      <path d="M8 46 C 8 38, 13 34, 21 33 L 34 32 C 38 20, 48 13, 62 13 C 78 13, 88 19, 94 31 L 105 33 C 113 34, 117 39, 117 46 L 117 50 L 8 50 Z" fill="#c4623a"/>
+      <path d="M38 24 C 45 16, 53 14, 62 14 C 73 14, 81 17, 88 24 Z" fill="#8f3f22"/>
+      <path d="M41 32 C 44 24, 50 20, 58 20 L 58 32 Z" fill="#d7e6ee"/>
+      <path d="M62 20 C 72 20, 79 24, 84 32 L 62 32 Z" fill="#d7e6ee"/>
+      <path d="M60 33 L 60 49" stroke="#8f3f22" stroke-width="2"/>
+      <circle cx="111" cy="40" r="3.4" fill="#f6e7b0"/>
+      <rect x="8" y="38" width="4" height="5" rx="1" fill="#8f3f22"/>
+      <path d="M6 50 L 119 50" stroke="#3b3a37" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g class="maree-roue"><circle cx="31" cy="52" r="11" fill="#2b2b2b"/><circle cx="31" cy="52" r="5.2" fill="#d9d4c7"/><path d="M31 42 L31 62 M21 52 L41 52" stroke="#2b2b2b" stroke-width="1.6"/></g>
+    <g class="maree-roue"><circle cx="95" cy="52" r="11" fill="#2b2b2b"/><circle cx="95" cy="52" r="5.2" fill="#d9d4c7"/><path d="M95 42 L95 62 M85 52 L105 52" stroke="#2b2b2b" stroke-width="1.6"/></g>
+  </svg>
+  <span class="maree-bouffee"></span><span class="maree-bouffee"></span><span class="maree-bouffee"></span><span class="maree-bouffee"></span><span class="maree-bouffee"></span><span class="maree-bouffee"></span>
+</div>
+    <div class="maree-plan maree-plan--avant"><img src="/assets/images/maree-avant-7400.webp" srcset="/assets/images/maree-avant-4933.webp 4933w, /assets/images/maree-avant-7400.webp 7400w" sizes="822vh" width="7400" height="170" alt="" loading="lazy" decoding="async"></div>
     <div class="maree-tete">
       <h2 id="maree-titre">Marée basse</h2>
       <p>Deux fois par jour, la mer découvre le passage du Gois, la route de 4,2 km qui mène à l&#39;île. Neuf balises-refuges la jalonnent : à chacune, une aquarelle.</p>
@@ -168,63 +190,63 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/aquarelle-09-1600.webp" srcset="/assets/images/aquarelle-09-480.webp 480w, /assets/images/aquarelle-09-960.webp 960w, /assets/images/aquarelle-09-1600.webp 1600w" sizes="(max-width: 760px) 84vw, 46vw" alt="Aquarelle de Philippe Ballyot : chemin de sable entre les dunes, vagues et piquets de bois" width="1600" height="1162" loading="lazy" decoding="async">
   </picture>
 </figure></div>
-      <figcaption><span class="maree-num">N° 09 · Chemin dans la dune</span><span class="maree-salle">Plages et dunes</span></figcaption>
+      <figcaption><span class="maree-num">N° 09 · Chemin dans la dune</span><a class="maree-voir" href="/aquarelles#oeuvre-09" data-libelle="Aquarelles">Voir en grand</a></figcaption>
     </figure><figure class="maree-carte maree-carte--paysage" data-balise="1">
       <div class="maree-feuille"><figure class="media maree-oeuvre" style="--cadrage:50% 50%;aspect-ratio:1858 / 1239">
   <picture>
     <img src="/assets/images/aquarelle-04-1600.webp" srcset="/assets/images/aquarelle-04-480.webp 480w, /assets/images/aquarelle-04-960.webp 960w, /assets/images/aquarelle-04-1600.webp 1600w" sizes="(max-width: 760px) 84vw, 46vw" alt="Aquarelle de Philippe Ballyot : barques au mouillage devant un bourg et son clocher" width="1600" height="1067" loading="lazy" decoding="async">
   </picture>
 </figure></div>
-      <figcaption><span class="maree-num">N° 04 · Barques au mouillage</span><span class="maree-salle">Voiles et ports</span></figcaption>
+      <figcaption><span class="maree-num">N° 04 · Barques au mouillage</span><a class="maree-voir" href="/aquarelles#oeuvre-04" data-libelle="Aquarelles">Voir en grand</a></figcaption>
     </figure><figure class="maree-carte maree-carte--paysage" data-balise="2">
       <div class="maree-feuille"><figure class="media maree-oeuvre" style="--cadrage:50% 50%;aspect-ratio:2000 / 1512">
   <picture>
     <img src="/assets/images/aquarelle-28-1600.webp" srcset="/assets/images/aquarelle-28-480.webp 480w, /assets/images/aquarelle-28-960.webp 960w, /assets/images/aquarelle-28-1600.webp 1600w" sizes="(max-width: 760px) 84vw, 46vw" alt="Aquarelle de Philippe Ballyot : pont de pierre sur un étier, fleurs jaunes et promeneurs" width="1600" height="1210" loading="lazy" decoding="async">
   </picture>
 </figure></div>
-      <figcaption><span class="maree-num">N° 28 · Le pont de pierre</span><span class="maree-salle">Marais et moulins</span></figcaption>
+      <figcaption><span class="maree-num">N° 28 · Le pont de pierre</span><a class="maree-voir" href="/aquarelles#oeuvre-28" data-libelle="Aquarelles">Voir en grand</a></figcaption>
     </figure><figure class="maree-carte maree-carte--paysage" data-balise="3">
       <div class="maree-feuille"><figure class="media maree-oeuvre" style="--cadrage:50% 50%;aspect-ratio:1987 / 1480">
   <picture>
     <img src="/assets/images/aquarelle-20-1600.webp" srcset="/assets/images/aquarelle-20-480.webp 480w, /assets/images/aquarelle-20-960.webp 960w, /assets/images/aquarelle-20-1600.webp 1600w" sizes="(max-width: 760px) 84vw, 46vw" alt="Aquarelle de Philippe Ballyot : chemin sous les pins, ombres et soleil, la mer au bout" width="1600" height="1192" loading="lazy" decoding="async">
   </picture>
 </figure></div>
-      <figcaption><span class="maree-num">N° 20 · Chemin sous les pins</span><span class="maree-salle">Bois et chemins</span></figcaption>
+      <figcaption><span class="maree-num">N° 20 · Chemin sous les pins</span><a class="maree-voir" href="/aquarelles#oeuvre-20" data-libelle="Aquarelles">Voir en grand</a></figcaption>
     </figure><figure class="maree-carte maree-carte--paysage" data-balise="4">
       <div class="maree-feuille"><figure class="media maree-oeuvre" style="--cadrage:50% 50%;aspect-ratio:2000 / 1492">
   <picture>
     <img src="/assets/images/aquarelle-10-1600.webp" srcset="/assets/images/aquarelle-10-480.webp 480w, /assets/images/aquarelle-10-960.webp 960w, /assets/images/aquarelle-10-1600.webp 1600w" sizes="(max-width: 760px) 84vw, 46vw" alt="Aquarelle de Philippe Ballyot : cabanes blanches au bord de l&#39;eau, deux cyclistes" width="1600" height="1194" loading="lazy" decoding="async">
   </picture>
 </figure></div>
-      <figcaption><span class="maree-num">N° 10 · Cabanes et vélos</span><span class="maree-salle">Plages et dunes</span></figcaption>
+      <figcaption><span class="maree-num">N° 10 · Cabanes et vélos</span><a class="maree-voir" href="/aquarelles#oeuvre-10" data-libelle="Aquarelles">Voir en grand</a></figcaption>
     </figure><figure class="maree-carte maree-carte--paysage" data-balise="5">
       <div class="maree-feuille"><figure class="media maree-oeuvre" style="--cadrage:50% 50%;aspect-ratio:1671 / 1304">
   <picture>
     <img src="/assets/images/aquarelle-03-1600.webp" srcset="/assets/images/aquarelle-03-480.webp 480w, /assets/images/aquarelle-03-960.webp 960w, /assets/images/aquarelle-03-1600.webp 1600w" sizes="(max-width: 760px) 84vw, 46vw" alt="Aquarelle de Philippe Ballyot : voiliers anciens aux voiles blanches et rouges, pavillons au vent" width="1600" height="1249" loading="lazy" decoding="async">
   </picture>
 </figure></div>
-      <figcaption><span class="maree-num">N° 03 · Vieux gréements</span><span class="maree-salle">Voiles et ports</span></figcaption>
+      <figcaption><span class="maree-num">N° 03 · Vieux gréements</span><a class="maree-voir" href="/aquarelles#oeuvre-03" data-libelle="Aquarelles">Voir en grand</a></figcaption>
     </figure><figure class="maree-carte maree-carte--portrait" data-balise="6">
       <div class="maree-feuille"><figure class="media maree-oeuvre" style="--cadrage:50% 50%;aspect-ratio:1444 / 2000">
   <picture>
     <img src="/assets/images/aquarelle-29-1600.webp" srcset="/assets/images/aquarelle-29-480.webp 480w, /assets/images/aquarelle-29-960.webp 960w, /assets/images/aquarelle-29-1600.webp 1600w" sizes="(max-width: 760px) 84vw, 46vw" alt="Aquarelle de Philippe Ballyot : maison reflétée dans un canal bordé de roseaux dorés" width="1600" height="2216" loading="lazy" decoding="async">
   </picture>
 </figure></div>
-      <figcaption><span class="maree-num">N° 29 · Reflets dans l&#39;étier</span><span class="maree-salle">Marais et moulins</span></figcaption>
+      <figcaption><span class="maree-num">N° 29 · Reflets dans l&#39;étier</span><a class="maree-voir" href="/aquarelles#oeuvre-29" data-libelle="Aquarelles">Voir en grand</a></figcaption>
     </figure><figure class="maree-carte maree-carte--paysage" data-balise="7">
       <div class="maree-feuille"><figure class="media maree-oeuvre" style="--cadrage:50% 50%;aspect-ratio:1978 / 1319">
   <picture>
     <img src="/assets/images/aquarelle-30-1600.webp" srcset="/assets/images/aquarelle-30-480.webp 480w, /assets/images/aquarelle-30-960.webp 960w, /assets/images/aquarelle-30-1600.webp 1600w" sizes="(max-width: 760px) 84vw, 46vw" alt="Aquarelle de Philippe Ballyot : moulin blanc sur une colline verte" width="1600" height="1067" loading="lazy" decoding="async">
   </picture>
 </figure></div>
-      <figcaption><span class="maree-num">N° 30 · Moulin sur la colline</span><span class="maree-salle">Marais et moulins</span></figcaption>
+      <figcaption><span class="maree-num">N° 30 · Moulin sur la colline</span><a class="maree-voir" href="/aquarelles#oeuvre-30" data-libelle="Aquarelles">Voir en grand</a></figcaption>
     </figure><figure class="maree-carte maree-carte--portrait" data-balise="8">
       <div class="maree-feuille"><figure class="media maree-oeuvre" style="--cadrage:50% 50%;aspect-ratio:1483 / 2000">
   <picture>
     <img src="/assets/images/aquarelle-35-1600.webp" srcset="/assets/images/aquarelle-35-480.webp 480w, /assets/images/aquarelle-35-960.webp 960w, /assets/images/aquarelle-35-1600.webp 1600w" sizes="(max-width: 760px) 84vw, 46vw" alt="Aquarelle de Philippe Ballyot : coucher de soleil, deux silhouettes près d&#39;une balise" width="1600" height="2158" loading="lazy" decoding="async">
   </picture>
 </figure></div>
-      <figcaption><span class="maree-num">N° 35 · La balise au couchant</span><span class="maree-salle">Lumières du soir</span></figcaption>
+      <figcaption><span class="maree-num">N° 35 · La balise au couchant</span><a class="maree-voir" href="/aquarelles#oeuvre-35" data-libelle="Aquarelles">Voir en grand</a></figcaption>
     </figure></div>
     <div class="maree-fin">
       <h3>Au bout du Gois, Barbâtre</h3>
@@ -233,7 +255,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
     <div class="maree-route" aria-hidden="true">
       <span class="maree-route-bout">Continent</span>
-      <span class="maree-route-ligne"><span class="maree-route-balises"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="maree-route-point"></span></span>
+      <span class="maree-route-ligne"><span class="maree-route-balises"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="maree-route-point"><svg viewBox="0 0 124 66" focusable="false"><path d="M8 46 C 8 38, 13 34, 21 33 L 34 32 C 38 20, 48 13, 62 13 C 78 13, 88 19, 94 31 L 105 33 C 113 34, 117 39, 117 46 L 117 50 L 8 50 Z" fill="#c4623a"/><circle cx="31" cy="52" r="11" fill="#2b2b2b"/><circle cx="95" cy="52" r="11" fill="#2b2b2b"/></svg></span></span>
       <span class="maree-route-bout">Barbâtre</span>
     </div>
   </div>

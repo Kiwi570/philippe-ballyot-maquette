@@ -1,5 +1,16 @@
 # Journal des versions
 
+## v3 · 3 décembre 2026
+
+Accueil, scène « Marée basse » refaite (retour sur la v2 : pas assez fluide ni ludique).
+- Décor en quatre plans qui glissent à des vitesses différentes : nuages, large (avec deux voiles rouges), estran et route, premier plan d'herbes et de piquets. Le ciel est un dégradé.
+- Une petite voiture ancienne rouge traverse le Gois : roues qui tournent selon la distance, carrosserie qui penche, bouffées en roulant, moteur qui tremble à l'arrêt devant chaque balise ; elle avance aussi dans la frise du bas.
+- Caméra continue (départ et arrivée en douceur entre deux balises, temps d'arrêt devant l'œuvre) et plus d'inertie au défilement.
+- Les aquarelles apparaissent en lavis puis s'envolent en tournant ; chacune a un lien « Voir en grand » vers la galerie.
+- L'eau miroite et les nuages dérivent même à l'arrêt.
+- Galerie : les liens vers une œuvre (`/aquarelles#oeuvre-09`) arrivent sous le sommaire des salles.
+- Les anciennes images `maree-pano-*.webp` sont retirées.
+
 ## v2 · 3 décembre 2026
 
 Accueil, scène « Marée basse » (retour sur la v1 : les aquarelles disparaissaient trop vite).

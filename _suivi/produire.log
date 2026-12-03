@@ -35,10 +35,7 @@
 = aquarelle-35 inchangée
 = aquarelle-36 inchangée
 = photo-chevalet inchangée
-OK photo-estran-soleil-640.webp 640x360 40 Ko
-OK photo-estran-soleil-1280.webp 1280x720 151 Ko
-OK photo-estran-soleil-mobile-640.webp 640x1138 112 Ko
-   A REGARDER photo-estran-soleil : version téléphone sans 1080 px (source trop petite)
+= photo-estran-soleil inchangée
 = photo-cheval inchangée
 = photo-estran-or inchangée
 = photo-bateau inchangée
@@ -69,23 +66,21 @@ OK photo-estran-soleil-mobile-640.webp 640x1138 112 Ko
 = affiche-2024 inchangée
 = affiche-2025 inchangée
 = affiche-2026 inchangée
-  analyse de recu/grok…
-OK grok/atelier-table-640.webp 640x427 29 Ko
-OK grok/atelier-table-1280.webp 1280x853 93 Ko
-OK grok/atelier-table-1920.webp 1920x1280 156 Ko
-OK grok/atelier-table-mobile-640.webp 640x1138 69 Ko
-OK grok/atelier-table-mobile-1080.webp 1080x1920 141 Ko
-   A REGARDER grok/atelier-table : agrandie 1,11 fois (source de 1728 px après recadrage)
-OK grok/papier-640.webp 640x360 20 Ko
-OK grok/papier-1280.webp 1280x720 113 Ko
-OK grok/papier-1920.webp 1920x1080 211 Ko
-OK grok/papier-2560.webp 2560x1440 234 Ko
-   A REGARDER grok/papier : agrandie 1,43 fois (source de 1792 px après recadrage)
-OK grok/chevalet-vide-640.webp 640x427 23 Ko
-OK grok/chevalet-vide-1280.webp 1280x853 81 Ko
-OK grok/chevalet-vide-1920.webp 1920x1280 141 Ko
-OK grok/chevalet-vide-mobile-640.webp 640x1138 50 Ko
-   A REGARDER grok/chevalet-vide : version téléphone sans 1080 px (source trop petite)
-   A REGARDER grok/chevalet-vide : agrandie 1,11 fois (source de 1728 px après recadrage)
+= grok/atelier-table inchangée
+= grok/papier inchangée
+= grok/chevalet-vide inchangée
+= barbatre-dessin inchangée
+  analyse de recu/dessins…
+OK maree-nuages-2400.webp 2400x280 73 Ko
+OK maree-nuages-3600.webp 3600x420 130 Ko
+OK maree-large-2933.webp 2933x87 13 Ko
+OK maree-large-4400.webp 4400x130 12 Ko
+OK maree-estran-3933.webp 3933x600 109 Ko
+OK maree-estran-5900.webp 5900x900 135 Ko
+OK maree-avant-4933.webp 4933x113 43 Ko
+OK maree-avant-7400.webp 7400x170 49 Ko
+A REGARDER : image(s) trop faibles pour leur emplacement (une ouverture ou un fond veut 4 ou 5 : meilleure photo du client ou image Grok) :
+   maree-large (section-fond, 4/5, faible)
+   maree-avant (section-fond, 4/5, faible)
 
-4 produites, 67 inchangées, 0 en échec. Fiche : donnees/images.json
+4 produites, 72 inchangées, 0 en échec. Fiche : donnees/images.json

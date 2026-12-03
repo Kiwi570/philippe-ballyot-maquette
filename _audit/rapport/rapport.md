@@ -1,15 +1,24 @@
 # Rapport d’audit
 
-Projet : `philippe-ballyot-maquette` · 03/12/2026 17:06:51 · 5 min · 1 page(s) · audit standard ciblé sur /
+Projet : `philippe-ballyot-maquette` · 03/12/2026 17:46:01 · 2 min · 2 page(s) · audit standard ciblé sur /,/aquarelles (étapes : fichiers, parcours)
 
 ## Résumé
 
 - Statut : **tout a tourné, aucun échec**
-- Passe : `20261203-160135-standard-cible` · version ?v=2
+- Passe : `20261203-164332-standard-cible-partiel` · version ?v=3
 - Échecs : **0**
-- À regarder : **2**
-- Non lancé : **1**
-- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), objet d’ouverture (5), intro vers l’objet (1), moment de l’accueil (1), mesures (11), balayage (1), films d’ouverture (2), films de transition (2), bords de l’écran (2), intro accélérable et passable (7), menu (1), clavier (1), liens et boutons (1), liens profonds (12), liens vers la page en cours (1), changements de hauteur (1), fluidité (2), défilement selon l’appareil (5), mouvement (2), effets du plan (3), souris immobile (1), vitesse (1), captures (1)
+- À regarder : **5**
+- Non lancé : **0**
+- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), intro accélérable et passable (7), menu (1), clavier (2), liens et boutons (2), liens profonds (16), liens vers la page en cours (2), changements de hauteur (2)
+
+## Passes de cette version (?v=3)
+
+Chaque passe garde son rapport dans `_audit/passes/` : une relance ciblée ne fait pas disparaître la preuve d’une passe plus large.
+
+| Passe | Niveau | Pages | Étapes | Échecs | À regarder | Non lancé | Statut |
+|---|---|---|---|---:|---:|---:|---|
+| 20261203-163545-standard-cible | standard | / | toutes | 11 | 6 | 1 | échecs |
+| **20261203-164332-standard-cible-partiel** (celle-ci) | standard | /,/aquarelles | fichiers, parcours | 0 | 5 | 0 | complet |
 
 ## Échecs
 
@@ -23,35 +32,25 @@ Aucun.
 
 ### journal du projet (1)
 
-- **journal du projet** — aucune entrée pour la version 2 de donnees/site.json
+- **journal du projet** — aucune entrée pour la version 3 de donnees/site.json
+
+### lien vers une ancre : changement brusque (3)
+
+- **lien vers une ancre : changement brusque** — `/ → /aquarelles#oeuvre-09` — à 1932 ms (différence 61 %) (films/ancre-1366.png) _(1366×768 film)_
+- **lien vers une ancre : changement brusque** — `/ → /aquarelles#oeuvre-09` — à 1949 ms (différence 56 %) (films/ancre-1366.png) _(1366×768 film)_
+- **lien vers une ancre : changement brusque** — `/ → /aquarelles#oeuvre-09` — à 2049 ms (différence 20 %) (films/ancre-1366.png) _(1366×768 film)_
 
 ## Non lancé
 
-- **Safari (WebKit)** : WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)
+Tout a été lancé.
 
-### À vérifier dans Safari sur le Mac (WebKit indisponible ici)
-
-- Ouverture de chaque page : rien qui clignote, intro complète au premier chargement et au rechargement.
-- Changement de page : le voile couvre l’écran, pas de page blanche ; retour arrière sans intro ni voile resté.
-- Défilement : fluide (natif), en-tête qui se cache et revient sans clignoter, sections épinglées entières.
-- Menu sur iPhone (mode Responsive de Safari) : ouverture, fermeture, page bloquée derrière.
-- Polices, images, mention « Illustration générée », formulaires et barre fixe du bas.
 
 ## Repères
 
-- Numéro de version des fichiers : ?v=2
-- Audit standard : étapes lourdes sur /.
+- Numéro de version des fichiers : ?v=3
+- Audit standard : étapes lourdes sur /, /aquarelles.
 - Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.
-- Ouverture / (1366×768) : 2656 ms depuis le premier octet
-- Ouverture / (390×844) : 2650 ms depuis le premier octet
-- Bords de l’écran : 121 images d’intro, 6 de voile et 38 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.
 - Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.
-- Tient dans l'écran / : aucune section épinglée ou plein écran.
-- Fluidité / 1366×768 (molette) : 0 % d'images lentes sur 493, tâche la plus longue 0 ms
-- Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1344, tâche la plus longue 0 ms
-- mouvement / 1366×768 : 6 section(s) sur 6 bougent au défilement
-- mouvement / 390×844 : 6 section(s) sur 6 bougent au défilement
-- Vitesse / : 0.66 s de calcul au chargement (téléphone ralenti).
 
 ## Fichiers
 

@@ -23,24 +23,50 @@ const eau = brut(`<svg class="maree-eau" viewBox="0 0 5900 900" preserveAspectRa
   <g class="maree-eau-corps">
     <path fill="url(#maree-fondu)" d="M-200 640 C 100 630, 300 650, 600 638 S 1100 626, 1400 640 S 2000 652, 2400 636 S 3100 626, 3500 640 S 4200 652, 4600 636 S 5400 630, 6800 640 L 6800 900 L -200 900 Z"/>
     <path fill="url(#maree-reflet)" d="M-200 640 C 100 630, 300 650, 600 638 S 1100 626, 1400 640 S 2000 652, 2400 636 S 3100 626, 3500 640 S 4200 652, 4600 636 S 5400 630, 6800 640 L 6800 662 C 5600 654, 4800 662, 4000 656 S 2600 668, 1600 660 S 400 666, -200 664 Z"/>
-    <path fill="none" stroke="#ffffff" stroke-width="3" opacity=".5" d="M700 700 h 160 M1300 760 h 220 M1900 720 h 140 M2500 790 h 260 M3100 712 h 180 M3700 770 h 200 M4300 730 h 160 M4900 800 h 240 M5500 716 h 160"/>
+    <g class="maree-houle"><path fill="none" stroke="#ffffff" stroke-width="3" opacity=".55" d="M700 700 h 160 M1300 760 h 220 M1900 720 h 140 M2500 790 h 260 M3100 712 h 180 M3700 770 h 200 M4300 730 h 160 M4900 800 h 240 M5500 716 h 160 M6100 742 h 180"/>
+    <path fill="none" stroke="#ffffff" stroke-width="2" opacity=".35" d="M500 820 h 120 M1100 690 h 90 M1700 850 h 160 M2300 740 h 110 M2900 830 h 150 M3500 700 h 100 M4100 860 h 170 M4700 760 h 120 M5300 840 h 140 M5900 780 h 120"/></g>
   </g>
 </svg>`);
+
+
+/* La voiture qui traverse : dessin générique (aucune marque), roues qui tournent, bouffées à l'arrière. */
+const voiture = brut(`<div class="maree-voiture" aria-hidden="true" data-audit-ignorer>
+  <svg class="maree-voiture-dessin" viewBox="0 0 124 66" focusable="false">
+    <ellipse cx="62" cy="62" rx="52" ry="4" fill="#000" opacity=".16"/>
+    <g class="maree-carrosserie">
+      <path d="M8 46 C 8 38, 13 34, 21 33 L 34 32 C 38 20, 48 13, 62 13 C 78 13, 88 19, 94 31 L 105 33 C 113 34, 117 39, 117 46 L 117 50 L 8 50 Z" fill="#c4623a"/>
+      <path d="M38 24 C 45 16, 53 14, 62 14 C 73 14, 81 17, 88 24 Z" fill="#8f3f22"/>
+      <path d="M41 32 C 44 24, 50 20, 58 20 L 58 32 Z" fill="#d7e6ee"/>
+      <path d="M62 20 C 72 20, 79 24, 84 32 L 62 32 Z" fill="#d7e6ee"/>
+      <path d="M60 33 L 60 49" stroke="#8f3f22" stroke-width="2"/>
+      <circle cx="111" cy="40" r="3.4" fill="#f6e7b0"/>
+      <rect x="8" y="38" width="4" height="5" rx="1" fill="#8f3f22"/>
+      <path d="M6 50 L 119 50" stroke="#3b3a37" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g class="maree-roue"><circle cx="31" cy="52" r="11" fill="#2b2b2b"/><circle cx="31" cy="52" r="5.2" fill="#d9d4c7"/><path d="M31 42 L31 62 M21 52 L41 52" stroke="#2b2b2b" stroke-width="1.6"/></g>
+    <g class="maree-roue"><circle cx="95" cy="52" r="11" fill="#2b2b2b"/><circle cx="95" cy="52" r="5.2" fill="#d9d4c7"/><path d="M95 42 L95 62 M85 52 L105 52" stroke="#2b2b2b" stroke-width="1.6"/></g>
+  </svg>
+  ${Array.from({ length: 6 }, () => '<span class="maree-bouffee"></span>').join('')}
+</div>`);
 
 function maree(c) {
   const cartes = MAREE.map((num, i) => {
     const o = oeuvre(c, num);
     return html`<figure class="maree-carte maree-carte--${o.orientation}" data-balise="${i}">
       <div class="maree-feuille">${c.media({ nom: o.nom, alt: o.alt, sizes: '(max-width: 760px) 84vw, 46vw', classe: 'maree-oeuvre', ratio: o.ratio })}</div>
-      <figcaption><span class="maree-num">N° ${o.num} · ${o.titre}</span><span class="maree-salle">${salleNom(c, o.salle)}</span></figcaption>
+      <figcaption><span class="maree-num">N° ${o.num} · ${o.titre}</span><a class="maree-voir" href="${c.url('aquarelles', 'oeuvre-' + o.num)}" data-libelle="${c.libelle('aquarelles')}">${c.t('accueil.maree.voir')}</a></figcaption>
     </figure>`;
   });
   return html`<section class="maree" id="maree" data-moment data-effet="maree" data-scene data-entete-cache aria-labelledby="maree-titre">
   <div class="maree-cadre" data-collant>
+    <div class="maree-plan maree-plan--nuages"><img src="/assets/images/maree-nuages-3600.webp" srcset="/assets/images/maree-nuages-2400.webp 2400w, /assets/images/maree-nuages-3600.webp 3600w" sizes="400vh" width="3600" height="420" alt="" loading="lazy" decoding="async"></div>
+    <div class="maree-plan maree-plan--large"><img src="/assets/images/maree-large-4400.webp" srcset="/assets/images/maree-large-2933.webp 2933w, /assets/images/maree-large-4400.webp 4400w" sizes="490vh" width="4400" height="130" alt="" loading="lazy" decoding="async"></div>
     <div class="maree-piste">
-      <img class="maree-pano" src="/assets/images/maree-pano-5900.webp" srcset="/assets/images/maree-pano-3933.webp 3933w, /assets/images/maree-pano-5900.webp 5900w" sizes="656vh" width="5900" height="900" alt="" loading="lazy" decoding="async">
+      <img class="maree-pano" src="/assets/images/maree-estran-5900.webp" srcset="/assets/images/maree-estran-3933.webp 3933w, /assets/images/maree-estran-5900.webp 5900w" sizes="656vh" width="5900" height="900" alt="" loading="lazy" decoding="async">
       ${eau}
     </div>
+    ${voiture}
+    <div class="maree-plan maree-plan--avant"><img src="/assets/images/maree-avant-7400.webp" srcset="/assets/images/maree-avant-4933.webp 4933w, /assets/images/maree-avant-7400.webp 7400w" sizes="822vh" width="7400" height="170" alt="" loading="lazy" decoding="async"></div>
     <div class="maree-tete">
       <h2 id="maree-titre">${c.t('accueil.maree.titre')}</h2>
       <p>${c.t('accueil.maree.texte')}</p>
@@ -53,7 +79,7 @@ function maree(c) {
     </div>
     <div class="maree-route" aria-hidden="true">
       <span class="maree-route-bout">${c.t('accueil.maree.depart')}</span>
-      <span class="maree-route-ligne"><span class="maree-route-balises">${brut(MAREE.map(() => '<i></i>').join(''))}</span><span class="maree-route-point"></span></span>
+      <span class="maree-route-ligne"><span class="maree-route-balises">${brut(MAREE.map(() => '<i></i>').join(''))}</span><span class="maree-route-point"><svg viewBox="0 0 124 66" focusable="false"><path d="M8 46 C 8 38, 13 34, 21 33 L 34 32 C 38 20, 48 13, 62 13 C 78 13, 88 19, 94 31 L 105 33 C 113 34, 117 39, 117 46 L 117 50 L 8 50 Z" fill="#c4623a"/><circle cx="31" cy="52" r="11" fill="#2b2b2b"/><circle cx="95" cy="52" r="11" fill="#2b2b2b"/></svg></span></span>
       <span class="maree-route-bout">${c.t('accueil.maree.arrivee')}</span>
     </div>
   </div>

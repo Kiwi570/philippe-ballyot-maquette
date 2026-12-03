@@ -94,36 +94,50 @@ html.js[data-arrivee="intro"]:not(.secours) .hero-titre, html.js[data-arrivee="v
 
 /* ———— Le moment : Marée basse sur le passage du Gois ———— */
 .maree { position: relative; height: 880svh; background: #e9e4d6; }
-.maree-cadre { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+.maree-cadre { position: sticky; top: 0; height: 100svh; overflow: hidden; background: linear-gradient(180deg, #c7d9e3 0%, #e4ebec 45%, #f3efe6 58%, #e2d6ba 62%, #cdb992 100%); }
+.maree-plan { position: absolute; left: 0; will-change: transform; pointer-events: none; }
+.maree-plan img { display: block; width: 100%; height: 100%; }
+.maree-plan--nuages { top: 0; height: calc(100% * 420 / 900); aspect-ratio: 3600 / 420; }
+.maree-plan--large { top: calc(100% * 455 / 900); height: calc(100% * 130 / 900); aspect-ratio: 4400 / 130; }
+.maree-plan--avant { top: calc(100% * 750 / 900); height: calc(100% * 170 / 900); aspect-ratio: 7400 / 170; z-index: 3; }
 .maree-piste { position: absolute; top: 0; left: 0; height: 100%; aspect-ratio: 59 / 9; will-change: transform; }
 .maree-pano, .maree-eau { position: absolute; inset: 0; width: 100%; height: 100%; }
 .maree-pano { object-fit: fill; }
 .maree-eau-corps { transform-box: view-box; }
-.maree-tete { position: absolute; left: var(--gouttiere); top: clamp(56px, 10svh, 120px); width: min(34rem, 44vw); }
+.maree-tete { position: absolute; z-index: 4; left: var(--gouttiere); top: clamp(56px, 10svh, 120px); width: min(34rem, 44vw); }
 .maree-tete h2 { font-size: clamp(2.6rem, min(6vw, 10vh), 5.6rem); color: var(--prusse); margin-bottom: .2em; }
 .maree-tete p { font-size: clamp(1.02rem, .95rem + .3vw, 1.2rem); color: var(--encre); }
-.maree-cartes { position: absolute; inset: 0; pointer-events: none; }
+.maree-cartes { position: absolute; inset: 0; pointer-events: none; z-index: 4; }
+.maree-carte[style*="visible"] { pointer-events: auto; }
 .maree-carte { position: absolute; left: var(--carte-x, 6vw); top: clamp(40px, 8svh, 96px); margin: 0; width: min(46vw, calc(56svh * 1.33)); opacity: 0; visibility: hidden; }
 .maree-carte--portrait { width: min(30vw, calc(56svh * .72)); }
-.maree-feuille { background: #fff; padding: clamp(8px, .9vw, 14px); box-shadow: var(--ombre-feuille); }
+.maree-feuille { background: #fff; padding: clamp(8px, .9vw, 14px); box-shadow: var(--ombre-feuille); -webkit-mask-image: radial-gradient(circle at 50% 58%, #000 0, #000 calc(var(--r, 120) * 1%), transparent calc(var(--r, 120) * 1% + 22%)); mask-image: radial-gradient(circle at 50% 58%, #000 0, #000 calc(var(--r, 120) * 1%), transparent calc(var(--r, 120) * 1% + 22%)); }
+.maree-voir { font-weight: 600; color: var(--gois); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; margin-block: -12px; }
+.maree-voir::after { content: ' →'; white-space: pre; }
 .maree-feuille .media { margin: 0; }
 .maree-feuille img { width: 100%; height: 100%; object-fit: contain; }
 .maree-carte figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 16px; margin-top: 0; padding: 8px clamp(10px, .9vw, 14px) 10px; background: var(--papier); box-shadow: var(--ombre-feuille); font-size: .98rem; }
 .maree-num { font-family: var(--police-titres); font-size: 1.15rem; }
 .maree-salle { color: color-mix(in srgb, var(--encre) 78%, var(--papier)); }
-.maree-fin { position: absolute; left: var(--gouttiere); top: clamp(56px, 10svh, 120px); width: min(32rem, 44vw); padding: clamp(20px, 2.4vw, 32px); background: var(--papier); box-shadow: var(--ombre-feuille); opacity: 0; visibility: hidden; }
+.maree-fin { position: absolute; z-index: 5; left: var(--gouttiere); top: clamp(56px, 10svh, 120px); width: min(32rem, 44vw); padding: clamp(20px, 2.4vw, 32px); background: var(--papier); box-shadow: var(--ombre-feuille); opacity: 0; visibility: hidden; }
 .maree-fin h3 { font-size: clamp(1.8rem, 1.3rem + 1.8vw, 3rem); color: var(--prusse); }
 .maree-fin-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; }
-.maree-route { position: absolute; left: var(--gouttiere); right: var(--gouttiere); bottom: calc(14px + var(--barres-h)); display: flex; align-items: center; gap: 12px; padding: 8px 16px; border-radius: 999px; background: color-mix(in srgb, var(--papier) 88%, transparent); font-size: .9rem; font-weight: 600; color: var(--prusse); }
+.maree-route { position: absolute; z-index: 5; left: var(--gouttiere); right: var(--gouttiere); bottom: calc(14px + var(--barres-h)); display: flex; align-items: center; gap: 12px; padding: 8px 16px; border-radius: 999px; background: color-mix(in srgb, var(--papier) 88%, transparent); font-size: .9rem; font-weight: 600; color: var(--prusse); }
 .maree-route-ligne { position: relative; flex: 1; height: 2px; background: color-mix(in srgb, var(--prusse) 35%, transparent); }
 .maree-route-balises { position: absolute; inset: 0; display: flex; justify-content: space-between; padding-inline: 4%; }
 .maree-route-balises i { width: 2px; height: 10px; margin-top: -4px; background: var(--prusse); opacity: .6; }
-.maree-route-point { position: absolute; top: -6px; left: 0; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: var(--tuile); box-shadow: 0 0 0 3px #fff; }
+.maree-route-point { position: absolute; top: -13px; left: 0; width: 34px; height: 18px; margin-left: -17px; }
+.maree-route-point svg { width: 100%; height: 100%; }
+.maree-voiture { position: absolute; left: 0; top: 0; z-index: 2; width: calc(var(--s, 1) * 124px); height: calc(var(--s, 1) * 66px); will-change: transform; pointer-events: none; }
+.maree-voiture-dessin { width: 100%; height: 100%; overflow: visible; }
+
+.maree-bouffee { position: absolute; left: 0; top: 58%; width: calc(var(--s, 1) * 18px); height: calc(var(--s, 1) * 18px); border-radius: 50%; background: radial-gradient(circle at 40% 40%, #fff, rgba(255, 255, 255, .7) 60%, rgba(255, 255, 255, 0) 72%); opacity: 0; pointer-events: none; }
 /* Sans JavaScript ou en secours : une bande de panorama, puis les neuf aquarelles en grille et Barbâtre. */
 html:not(.js) .maree, html.secours .maree { height: auto; padding-bottom: 48px; }
 html:not(.js) .maree-cadre, html.secours .maree-cadre { position: relative; height: auto; overflow: visible; display: grid; gap: 28px; }
 html:not(.js) .maree-piste, html.secours .maree-piste { position: relative; width: 100%; height: auto; aspect-ratio: 59 / 9; }
-html:not(.js) .maree-eau, html.secours .maree-eau, html:not(.js) .maree-route, html.secours .maree-route { display: none; }
+html:not(.js) .maree-eau, html.secours .maree-eau, html:not(.js) .maree-route, html.secours .maree-route, html:not(.js) .maree-plan, html.secours .maree-plan, html:not(.js) .maree-voiture, html.secours .maree-voiture { display: none; }
+html:not(.js) .maree-cadre, html.secours .maree-cadre { background: none; }
 html:not(.js) :is(.maree-tete, .maree-fin), html.secours :is(.maree-tete, .maree-fin) { position: relative; inset: auto; width: auto; margin-inline: var(--gouttiere); opacity: 1; visibility: visible; }
 html:not(.js) .maree-cartes, html.secours .maree-cartes { position: relative; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 24px; padding-inline: var(--gouttiere); }
 html:not(.js) .maree-carte, html.secours .maree-carte { position: relative; left: auto; top: auto; width: auto; opacity: 1; visibility: visible; }
@@ -381,3 +395,4 @@ html:not(.entete-cache) .salles-nav { top: var(--entete-h); }
 html:not(.js) .artiste-tete { min-height: calc(100svh - 140px); }
 @media (max-width: 760px) { html:not(.js) .artiste-tete { min-height: calc(84svh - 140px); } }
 .frise-annee { scroll-margin-top: calc(var(--entete-h) + 28px); }
+.oeuvre { scroll-margin-top: calc(var(--entete-h) + 76px); }

@@ -5073,74 +5073,6 @@
     },
     "media": "c.media({ nom: 'grok/chevalet-vide', alt: \"Chevalet vide sur un ponton à marée basse\", cadrage: '64% 79%', cadrageMobile: '50% 79%', sizes: '100vw' })"
   },
-  "maree-pano": {
-    "nom": "maree-pano",
-    "source": "recu/dessins/maree-pano.webp",
-    "role": "section-fond",
-    "alt": "",
-    "grok": false,
-    "mention": null,
-    "beaute": 4,
-    "empreinte": "4d579a03998c7fbb",
-    "ratio": "5900:900",
-    "largeurs": [
-      3933,
-      5900
-    ],
-    "mobile": null,
-    "cadrage": "55% 52%",
-    "sujet": {
-      "x": 3.1,
-      "y": 0,
-      "l": 96.9,
-      "h": 100
-    },
-    "zones_calmes": [
-      {
-        "cote": "haut",
-        "score": 0.46,
-        "ton": "clair"
-      },
-      {
-        "cote": "gauche",
-        "score": 0.33,
-        "ton": "clair"
-      },
-      {
-        "cote": "bas",
-        "score": 0.3,
-        "ton": "clair"
-      },
-      {
-        "cote": "droite",
-        "score": 0.26,
-        "ton": "clair"
-      }
-    ],
-    "zone_texte": null,
-    "recadrage": {
-      "left": 0,
-      "top": 0,
-      "width": 5900,
-      "height": 900,
-      "source": [
-        5900,
-        900
-      ]
-    },
-    "faible": false,
-    "raisons_faible": [],
-    "avertissements": [],
-    "fichiers": [
-      "maree-pano-3933.webp",
-      "maree-pano-5900.webp"
-    ],
-    "poids": {
-      "maree-pano-3933.webp": 62716,
-      "maree-pano-5900.webp": 98214
-    },
-    "media": "c.media({ nom: 'maree-pano', alt: \"\", cadrage: '55% 52%', sizes: '100vw' })"
-  },
   "barbatre-dessin": {
     "nom": "barbatre-dessin",
     "source": "recu/dessins/barbatre-dessin.webp",
@@ -5208,5 +5140,281 @@
       "barbatre-dessin-1520.webp": 22656
     },
     "media": "c.media({ nom: 'barbatre-dessin', alt: \"Dessin de Barbâtre au bout du passage du Gois : une balise-refuge, les maisons blanches et le clocher\", cadrage: '54% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1520 / 560' })"
+  },
+  "maree-nuages": {
+    "nom": "maree-nuages",
+    "source": "recu/dessins/maree-nuages.webp",
+    "role": "section-fond",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f152604ff4e7ee9b",
+    "ratio": "3600:420",
+    "largeurs": [
+      2400,
+      3600
+    ],
+    "mobile": null,
+    "cadrage": "53% 57%",
+    "sujet": {
+      "x": 0,
+      "y": 25,
+      "l": 100,
+      "h": 75
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.82,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.61,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.55,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.46,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 3600,
+      "height": 420,
+      "source": [
+        3600,
+        420
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "maree-nuages-2400.webp",
+      "maree-nuages-3600.webp"
+    ],
+    "poids": {
+      "maree-nuages-2400.webp": 74630,
+      "maree-nuages-3600.webp": 132656
+    },
+    "media": "c.media({ nom: 'maree-nuages', alt: \"\", cadrage: '53% 57%', sizes: '100vw' })"
+  },
+  "maree-large": {
+    "nom": "maree-large",
+    "source": "recu/dessins/maree-large.webp",
+    "role": "section-fond",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "94829cf142179588",
+    "ratio": "4400:130",
+    "largeurs": [
+      2933,
+      4400
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 4400,
+      "height": 130,
+      "source": [
+        4400,
+        130
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "floue"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "maree-large-2933.webp",
+      "maree-large-4400.webp"
+    ],
+    "poids": {
+      "maree-large-2933.webp": 13540,
+      "maree-large-4400.webp": 11904
+    },
+    "media": "c.media({ nom: 'maree-large', alt: \"\", cadrage: '49% 50%', sizes: '100vw' })"
+  },
+  "maree-estran": {
+    "nom": "maree-estran",
+    "source": "recu/dessins/maree-estran.webp",
+    "role": "section-fond",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f97c4de28c9de5d9",
+    "ratio": "5900:900",
+    "largeurs": [
+      3933,
+      5900
+    ],
+    "mobile": null,
+    "cadrage": "55% 59%",
+    "sujet": {
+      "x": 3.1,
+      "y": 20,
+      "l": 96.9,
+      "h": 80
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.85,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 5900,
+      "height": 900,
+      "source": [
+        5900,
+        900
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "maree-estran-3933.webp",
+      "maree-estran-5900.webp"
+    ],
+    "poids": {
+      "maree-estran-3933.webp": 111584,
+      "maree-estran-5900.webp": 138484
+    },
+    "media": "c.media({ nom: 'maree-estran', alt: \"\", cadrage: '55% 59%', sizes: '100vw' })"
+  },
+  "maree-avant": {
+    "nom": "maree-avant",
+    "source": "recu/dessins/maree-avant.webp",
+    "role": "section-fond",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "554c734de166cd3b",
+    "ratio": "7400:170",
+    "largeurs": [
+      4933,
+      7400
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 7400,
+      "height": 170,
+      "source": [
+        7400,
+        170
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "floue"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "maree-avant-4933.webp",
+      "maree-avant-7400.webp"
+    ],
+    "poids": {
+      "maree-avant-4933.webp": 44460,
+      "maree-avant-7400.webp": 50638
+    },
+    "media": "c.media({ nom: 'maree-avant', alt: \"\", cadrage: '49% 50%', sizes: '100vw' })"
   }
 }
