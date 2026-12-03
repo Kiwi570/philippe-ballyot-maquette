@@ -93,7 +93,7 @@ html.js[data-arrivee="intro"]:not(.secours) .hero-titre, html.js[data-arrivee="v
 @media (max-width: 760px) { .lumiere { grid-template-columns: minmax(0, 1fr); } }
 
 /* ———— Le moment : Marée basse sur le passage du Gois ———— */
-.maree { position: relative; height: 620svh; background: #e9e4d6; }
+.maree { position: relative; height: 880svh; background: #e9e4d6; }
 .maree-cadre { position: sticky; top: 0; height: 100svh; overflow: hidden; }
 .maree-piste { position: absolute; top: 0; left: 0; height: 100%; aspect-ratio: 59 / 9; will-change: transform; }
 .maree-pano, .maree-eau { position: absolute; inset: 0; width: 100%; height: 100%; }
@@ -108,7 +108,7 @@ html.js[data-arrivee="intro"]:not(.secours) .hero-titre, html.js[data-arrivee="v
 .maree-feuille { background: #fff; padding: clamp(8px, .9vw, 14px); box-shadow: var(--ombre-feuille); }
 .maree-feuille .media { margin: 0; }
 .maree-feuille img { width: 100%; height: 100%; object-fit: contain; }
-.maree-carte figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; margin-top: 10px; font-size: .98rem; }
+.maree-carte figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 16px; margin-top: 0; padding: 8px clamp(10px, .9vw, 14px) 10px; background: var(--papier); box-shadow: var(--ombre-feuille); font-size: .98rem; }
 .maree-num { font-family: var(--police-titres); font-size: 1.15rem; }
 .maree-salle { color: color-mix(in srgb, var(--encre) 78%, var(--papier)); }
 .maree-fin { position: absolute; left: var(--gouttiere); top: clamp(56px, 10svh, 120px); width: min(32rem, 44vw); padding: clamp(20px, 2.4vw, 32px); background: var(--papier); box-shadow: var(--ombre-feuille); opacity: 0; visibility: hidden; }

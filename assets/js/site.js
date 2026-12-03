@@ -3,7 +3,7 @@
    lavis     : une œuvre apparaît par une tache d'eau qui s'étend (masque), puis reste nette, sans filtre.
    signature : le nom se trace (intro) et le trait de pinceau se dessine (pied de page).
    Le reste vient de la bibliothèque du socle, posé par attributs dans les pages. */
-import { demarrer, versObjet, suivre, lacher, bloquerDefilement, debloquerDefilement } from './socle/index.js?v=1';
+import { demarrer, versObjet, suivre, lacher, bloquerDefilement, debloquerDefilement } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -41,23 +41,36 @@ function maree() {
     gsap.set(el, { opacity: o, ...extra });
   }
 
+  /* La caméra s'arrête à chaque balise : l'aquarelle y reste entière pendant la plus grande part de son segment. */
+  const DEBUT = 0.06, FIN_BALISES = 0.86, ARRIVEE = 0.93, MARCHE = 0.3;
+  function camera(p) {
+    if (p <= DEBUT) return 0;
+    if (p < FIN_BALISES) {
+      const seg = ((p - DEBUT) / (FIN_BALISES - DEBUT)) * 9;
+      const k = Math.min(8, Math.floor(seg)), f = seg - k;
+      const de = k === 0 ? 0 : m.xk[k - 1], a = m.xk[k];
+      return f < MARCHE ? de + (a - de) * lisse(f / MARCHE) : a;
+    }
+    return m.xk[8] + (m.fin - m.xk[8]) * lisse(borne((p - FIN_BALISES) / (ARRIVEE - FIN_BALISES)));
+  }
+
   function rendre(p) {
     if (!m.s) mesurer();
-    /* 0 → 0,03 : zone morte ; 0,03 → 0,11 : le titre s'efface ; 0,11 → 0,86 : la traversée ; 0,86 → 1 : Barbâtre. */
-    const titre = 1 - lisse(borne((p - 0.05) / 0.06));
-    const t = borne((p - 0.11) / 0.75);
-    const X = t * m.fin;
+    /* 0 → 0,06 : le titre s'efface ; 0,06 → 0,86 : neuf arrêts, un par balise ; 0,86 → 0,93 : vers Barbâtre ; puis le panneau de fin. */
+    const titre = 1 - lisse(borne((p - 0.02) / 0.045));
+    const X = camera(p);
     gsap.set(piste, { x: -X });
     const foyer = (X + m.cx) / m.s;
     gsap.set(eau, { x: foyer + 170, y: 70 * p });
     regler(tete, titre, { y: (1 - titre) * -24 });
     cartes.forEach((c, k) => {
-      const v = lisse(borne(1 - Math.abs(X - m.xk[k]) / (m.sp * 0.56))) * (1 - titre);
+      const d = Math.abs(X - m.xk[k]) / m.sp;
+      const v = lisse(borne(1 - (d - 0.1) / 0.32)) * (1 - titre);
       regler(c, v, { y: (1 - v) * 34, rotation: (1 - v) * (k % 2 ? 2 : -2) + (k % 2 ? 0.6 : -0.6) });
     });
-    const f = lisse(borne((p - 0.87) / 0.06));
+    const f = lisse(borne((p - 0.9) / 0.05));
     regler(fin, f, { y: (1 - f) * 24 });
-    if (point) gsap.set(point, { x: t * m.ligne });
+    if (point) gsap.set(point, { x: (X / m.fin) * m.ligne });
   }
 
   const etatMaree = { p: 0 };

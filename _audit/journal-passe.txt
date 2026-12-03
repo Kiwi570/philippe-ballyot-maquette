@@ -1,12 +1,37 @@
 … fichiers
-  fait en 0 s
+  fait en 1 s
+… ouverture
+  fait en 7 s
 … mesures
-  19/78
-  45/78
-  72/78
-  fait en 99 s
-… mesures:balayage
   fait en 19 s
+… mesures:balayage
+  fait en 6 s
+… films
+  fait en 32 s
+… bords
+  fait en 22 s
+… parcours:intro
+  fait en 18 s
+… parcours:menu
+  fait en 4 s
+… parcours:liens
+  fait en 72 s
+… parcours:hauteur
+  fait en 9 s
+… parcours:projet
+  fait en 0 s
+… ecran
+  fait en 3 s
+… fluidite
+  fait en 51 s
+… mouvement
+  fait en 32 s
+… vitesse
+  fait en 5 s
+… captures
+  fait en 35 s
+… safari
+  fait en 0 s
 
-Échecs : 0 · À regarder : 4 · Non lancé : 0
-Rapport : /home/claude/philippe-ballyot-maquette/_audit/rapport/rapport.md (passe 20261203-153826-complet-cible-partiel)
+Échecs : 0 · À regarder : 2 · Non lancé : 1
+Rapport : /home/claude/philippe-ballyot-maquette/_audit/rapport/rapport.md (passe 20261203-160135-standard-cible)

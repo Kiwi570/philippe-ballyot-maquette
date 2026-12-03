@@ -2,14 +2,37 @@
   "nom": "Philippe Ballyot",
   "adresse": "https://philippe-ballyot-maquette.vercel.app",
   "siteActuel": "ballyot.wixsite.com",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "aquarelles", "l-artiste", "expositions", "contact"],
-  "actionEntete": { "page": "contact", "ancre": "" },
-  "couleurs": { "fond": "#F7F4EE", "texte": "#1B2A33", "voile": "#16344A", "ouverture": "#F7F4EE", "menu": "#16344A", "theme": "#F7F4EE" },
+  "version": 2,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "aquarelles",
+    "l-artiste",
+    "expositions",
+    "contact"
+  ],
+  "actionEntete": {
+    "page": "contact",
+    "ancre": ""
+  },
+  "couleurs": {
+    "fond": "#F7F4EE",
+    "texte": "#1B2A33",
+    "voile": "#16344A",
+    "ouverture": "#F7F4EE",
+    "menu": "#16344A",
+    "theme": "#F7F4EE"
+  },
   "formeVoile": "glisse",
-  "contact": { "email": "ballyot@yahoo.fr" },
-  "polices": ["/assets/polices/castoro-latin-400-normal.woff2", "/assets/polices/albert-sans-latin-400-normal.woff2"],
+  "contact": {
+    "email": "ballyot@yahoo.fr"
+  },
+  "polices": [
+    "/assets/polices/castoro-latin-400-normal.woff2",
+    "/assets/polices/albert-sans-latin-400-normal.woff2"
+  ],
   "imagePartage": "aquarelle-01-1280.webp",
   "curseur": false
 }

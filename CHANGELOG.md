@@ -1,5 +1,12 @@
 # Journal des versions
 
+## v2 · 3 décembre 2026
+
+Accueil, scène « Marée basse » (retour sur la v1 : les aquarelles disparaissaient trop vite).
+- La caméra s'arrête à chacune des neuf balises : l'aquarelle y reste entière et opaque pendant la plus grande part de son passage, puis s'efface avant que la suivante arrive.
+- La scène est plus longue (880 svh au lieu de 620) pour laisser le temps de regarder chaque œuvre.
+- Le numéro et le titre de chaque aquarelle sont posés sur un cartel papier, sous l'œuvre.
+
 ## v1 · 3 décembre 2026
 
 La base de la maquette, direction « Marée basse ».

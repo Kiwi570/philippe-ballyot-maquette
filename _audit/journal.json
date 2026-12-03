@@ -118,6 +118,53 @@
       },
       "effetsRetires": [],
       "notes": "Images du site non téléchargeables depuis la session (static.wixstatic.com refusé) : bloc Terminal envoyé dès le premier message. Audit rapide ciblé des pages intérieures pendant la construction (12 échecs, corrigés). Contact et pages d'onglet écrits ensemble (étape 6 comptée dans l'étape 5)."
+    },
+    {
+      "version": 2,
+      "skill": "v11.2",
+      "perimetre": [
+        "accueil"
+      ],
+      "etapes": [
+        {
+          "etape": "retouche : arrêts de la caméra à chaque balise (retour de l'utilisateur)",
+          "budget": 15,
+          "debut": "2026-12-03T16:56:00+01:00",
+          "fin": "2026-12-03T17:01:00+01:00"
+        },
+        {
+          "etape": "audit ciblé sur l'accueil (toutes les étapes)",
+          "budget": 10,
+          "debut": "2026-12-03T17:01:00+01:00",
+          "fin": "2026-12-03T17:07:00+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-03T17:07:00+01:00",
+          "fin": ""
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 1,
+      "modules": [],
+      "moment": {
+        "famille": "le trajet et le temps qui passe",
+        "phrase": "Le visiteur fait baisser la marée en défilant : la route du Gois sort de l'eau, balise après balise, et une aquarelle de l'île apparaît à chaque balise. Il comprend que tout son travail vient de cette île, qu'il peint depuis plus de trente ans. Il peut ensuite traverser jusqu'à Barbâtre, où il a exposé dix-huit étés depuis 2008, ou ouvrir la galerie.",
+        "forme": "scène épinglée",
+        "minutes": 12
+      },
+      "wouhaou": null,
+      "audit": {
+        "niveau": "standard ciblé sur /",
+        "echecsPremierPassage": 0,
+        "passes": 1,
+        "minutesDePasses": 9,
+        "relances": 0,
+        "corrections": []
+      },
+      "effetsRetires": [],
+      "notes": "Retour de l'utilisateur : les images de la scène du Gois disparaissaient trop vite."
     }
   ]
 }

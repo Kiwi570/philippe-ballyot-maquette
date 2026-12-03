@@ -1,16 +1,13 @@
 {
- "id": "20261203-153826-complet-cible-partiel",
- "date": "2026-12-03T15:40:24.440Z",
- "niveau": "complet",
- "pages": "/,/l-artiste",
- "etapes": [
-  "fichiers",
-  "mesures"
- ],
- "version": "1",
+ "id": "20261203-160135-standard-cible",
+ "date": "2026-12-03T16:06:51.730Z",
+ "niveau": "standard",
+ "pages": "/",
+ "etapes": "toutes",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 4,
- "nonLances": 0,
+ "aRegarder": 2,
+ "nonLances": 1,
  "manquants": 0,
  "statut": "complet"
 }
